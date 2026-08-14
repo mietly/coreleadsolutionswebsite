@@ -571,18 +571,6 @@
       .hero h1 { letter-spacing: 2px; }
     }
 
-    /* ── Zahlenband ── */
-    .stat-band { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--bg-alt); }
-    .stat-row { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 1180px; margin: 0 auto; }
-    .stat-item { padding: 44px 24px; text-align: center; border-left: 1px solid var(--border); }
-    .stat-item:first-child { border-left: none; }
-    .stat-num {
-      font-family: var(--display); font-weight: 400;
-      font-size: clamp(24px, 2.6vw, 36px); letter-spacing: 1px;
-      color: var(--text); margin-bottom: 10px; line-height: 1;
-    }
-    .stat-label { font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-faint); line-height: 1.5; }
-
     /* ── Zwei-Säulen ── */
     .pillar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .pillar-card { background: var(--bg); padding: 56px 52px; }
@@ -727,15 +715,10 @@
       .steps { grid-template-columns: repeat(2, 1fr); }
       .why-grid { grid-template-columns: 1fr; }
       .split { grid-template-columns: 1fr; gap: 48px; }
-      .stat-row { grid-template-columns: repeat(2, 1fr); }
-      .stat-item:nth-child(3) { border-left: none; }
     }
     @media (max-width: 768px) {
       .pillar-grid { grid-template-columns: 1fr; }
       .pillar-card { padding: 40px 28px; }
-      .stat-row { grid-template-columns: repeat(2, 1fr); }
-      .stat-item { padding: 30px 16px; border-left: none; border-top: 1px solid var(--border); }
-      .stat-item:nth-child(1), .stat-item:nth-child(2) { border-top: none; }
       .steps { grid-template-columns: 1fr; }
       .step { padding: 34px 26px; }
       .why-card { padding: 38px 28px; }
@@ -834,16 +817,6 @@
       </div>
     </div>
     <div class="scroll-indicator"><div class="line"></div></div>
-  </section>
-
-  <!-- ── Zahlenband ── -->
-  <section class="stat-band">
-    <div class="stat-row">
-      <div class="stat-item reveal"><div class="stat-num">15+</div><div class="stat-label">Jahre IT-Leitung</div></div>
-      <div class="stat-item reveal reveal-delay-1"><div class="stat-num">1.700</div><div class="stat-label">User verantwortet</div></div>
-      <div class="stat-item reveal reveal-delay-2"><div class="stat-num">Eigenes SaaS</div><div class="stat-label">im Einsatz</div></div>
-      <div class="stat-item reveal reveal-delay-3"><div class="stat-num">100&nbsp;%</div><div class="stat-label">EU-Datenverarbeitung</div></div>
-    </div>
   </section>
 
   <!-- ── Zwei Säulen ── -->
