@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CoreLead | KI-Automatisierung &amp; Informationssicherheit München</title>
-  <meta name="description" content="CoreLead verbindet KI-Agenten, Workflow-Automatisierung und Informationssicherheit für den Mittelstand. Automatisierung, die ein Audit übersteht.">
+  <title>GRC-Software für ISO 27001 &amp; NIS2 | Corelead</title>
+  <meta name="description" content="CompliantDesk ist unser GRC- und ISMS-SaaS für ISO 27001, NIS2 und DSGVO. Dazu Interim IT-Leitung, befristete operative IT-Führung mit definiertem Mandat.">
   <link rel="canonical" href="https://corelead.org/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="CoreLead">
-  <meta property="og:title" content="CoreLead | KI-Automatisierung &amp; Informationssicherheit München">
-  <meta property="og:description" content="CoreLead verbindet KI-Agenten, Workflow-Automatisierung und Informationssicherheit für den Mittelstand. Automatisierung, die ein Audit übersteht.">
+  <meta property="og:site_name" content="Corelead">
+  <meta property="og:title" content="GRC-Software für ISO 27001 &amp; NIS2 | Corelead">
+  <meta property="og:description" content="CompliantDesk ist unser GRC- und ISMS-SaaS für ISO 27001, NIS2 und DSGVO. Dazu Interim IT-Leitung, befristete operative IT-Führung mit definiertem Mandat.">
   <meta property="og:url" content="https://corelead.org/">
   <meta property="og:image" content="https://corelead.org/og-image.png">
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CoreLead | KI-Automatisierung &amp; Informationssicherheit München">
-  <meta name="twitter:description" content="CoreLead verbindet KI-Agenten, Workflow-Automatisierung und Informationssicherheit für den Mittelstand. Automatisierung, die ein Audit übersteht.">
+  <meta name="twitter:title" content="GRC-Software für ISO 27001 &amp; NIS2 | Corelead">
+  <meta name="twitter:description" content="CompliantDesk ist unser GRC- und ISMS-SaaS für ISO 27001, NIS2 und DSGVO. Dazu Interim IT-Leitung, befristete operative IT-Führung mit definiertem Mandat.">
   <meta name="twitter:image" content="https://corelead.org/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -510,25 +510,12 @@
       border: 1px solid transparent; margin-bottom: 48px;
       opacity: 0; animation: fadeInDown 0.8s 0.25s forwards;
     }
-    .hex-stream {
-      position: relative; width: 300px; height: 13px; overflow: hidden;
-      -webkit-mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent);
-              mask-image: linear-gradient(to right, transparent, #000 14%, #000 86%, transparent);
+    .hero-kicker {
+      display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 14px;
+      font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 3.2px;
+      color: var(--text-dim);
     }
-    .hex-stream .track {
-      position: absolute; top: 0; left: 0; height: 100%;
-      display: flex; align-items: center; gap: 12px; white-space: nowrap;
-      font-family: 'SFMono-Regular', ui-monospace, 'Menlo', monospace;
-      font-size: 10px; font-weight: 500; letter-spacing: 0.4px;
-      color: rgba(255,255,255,0.30); will-change: transform;
-    }
-    .hex-stream .track .sep { color: rgba(255,255,255,0.12); }
-    .hex-stream .track b {
-      font-weight: 500; color: rgba(255,255,255,0.85);
-      text-shadow: 0 0 8px rgba(255,255,255,0.30);
-      transition: color 0.4s ease, text-shadow 0.4s ease;
-    }
-    @media (prefers-reduced-motion: reduce) { .hex-stream .track { animation: none !important; } }
+    .hero-kicker .sep { color: var(--text-faint); font-weight: 400; letter-spacing: 0; }
 
     .hero h1 {
       font-family: var(--display); font-weight: 400;
@@ -568,12 +555,15 @@
 
     @media (max-width: 768px) {
       .hero { padding: 130px 24px 90px; }
-      .hero h1 { letter-spacing: 2px; }
+      .hero h1 { font-size: clamp(24px, 7.6vw, 44px); letter-spacing: 1px; }
+      .hero-kicker { font-size: 9.5px; letter-spacing: 2.4px; gap: 10px; }
     }
 
-    /* ── Zwei-Säulen ── */
+    /* ── Leistungs-Karten ── */
     .pillar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
-    .pillar-card { background: var(--bg); padding: 56px 52px; }
+    .pillar-card { background: var(--bg); padding: 56px 52px; display: flex; flex-direction: column; }
+    .pillar-card p { font-size: 14px; color: var(--text-dim); line-height: 1.8; margin-bottom: 30px; }
+    .pillar-card .pillar-link { margin-top: auto; }
     .pillar-card h3 {
       font-family: var(--display); font-weight: 400;
       font-size: clamp(24px, 2.8vw, 32px); letter-spacing: 1px; line-height: 1.1;
@@ -635,40 +625,13 @@
     .uc-arrow { position: relative; z-index: 2; flex-shrink: 0; color: var(--text-faint); transition: color 0.45s ease, transform 0.55s cubic-bezier(0.16,1,0.3,1); }
     .uc-row:hover .uc-arrow, .uc-row:focus-within .uc-arrow { color: var(--text); transform: translateX(7px); }
 
-    /* ── Pinned scroll-story ── */
-    .pin-wrap { position: relative; height: 320vh; background: var(--bg); }
-    .pin-stage { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 80px 48px; }
-    .pin-stage::before {
-      content: ''; position: absolute; inset: 0;
-      background: radial-gradient(circle at 50% 44%, rgba(255,255,255,0.035), transparent 60%);
-      pointer-events: none;
-    }
-    .pin-inner { width: 100%; max-width: 900px; text-align: center; position: relative; z-index: 1; }
-    .pin-count { font-family: var(--display); font-size: 14px; letter-spacing: 4px; color: var(--text-faint); margin-bottom: 30px; }
-    .pin-count #pinNum { color: var(--text); }
-    .pin-panels { position: relative; height: 240px; }
-    .pin-panel {
-      position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      opacity: 0; transform: translateY(26px);
-      transition: opacity 0.6s cubic-bezier(0.16,1,0.3,1), transform 0.6s cubic-bezier(0.16,1,0.3,1);
-      pointer-events: none;
-    }
-    .pin-panel.active { opacity: 1; transform: none; pointer-events: auto; }
-    .pin-panel h3 {
-      font-family: var(--display); font-weight: 400; font-size: clamp(54px, 9vw, 130px);
-      letter-spacing: 3px; line-height: 1; text-transform: uppercase; color: var(--text); margin-bottom: 22px;
-    }
-    .pin-panel p { font-size: 15px; color: var(--text-dim); line-height: 1.8; max-width: 460px; }
-    .pin-rail { margin-top: 44px; }
-    .pin-rail-line { position: relative; height: 1px; background: var(--border); max-width: 640px; margin: 0 auto 26px; }
-    .pin-rail-fill { position: absolute; left: 0; top: 0; height: 100%; width: 0; background: rgba(255,255,255,0.55); transition: width 0.15s linear; }
-    .pin-ticks { display: flex; justify-content: space-between; max-width: 680px; margin: 0 auto; }
-    .pin-tick { background: none; border: none; cursor: pointer; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 11px; flex: 1; }
-    .pin-tick .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-ghost); transition: background 0.35s ease, box-shadow 0.35s ease; }
-    .pin-tick .lbl { font-size: 9.5px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--text-faint); transition: color 0.35s ease; }
-    .pin-tick.done .dot { background: var(--text-dim); }
-    .pin-tick.active .dot { background: var(--text); box-shadow: 0 0 11px rgba(255,255,255,0.45); }
-    .pin-tick.active .lbl { color: var(--text); }
+    /* ── Situations-Karten (Interim) ── */
+    .sit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .sit-card { background: var(--bg); padding: 40px 30px 44px; transition: background 0.4s ease; }
+    .sit-card:hover { background: rgba(255,255,255,0.02); }
+    .sit-card .eyebrow { margin-bottom: 18px; color: var(--text-faint); }
+    .sit-card h3 { font-family: var(--body); font-size: 15.5px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.3px; }
+    .sit-card p { font-size: 12.5px; color: var(--text-dim); line-height: 1.75; }
 
     /* ── Security split ── */
     .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
@@ -687,15 +650,6 @@
     .why-card p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
 
     /* ── CompliantDesk teaser ── */
-    .cd-teaser {
-      border: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.025);
-      padding: 60px 56px; position: relative; overflow: hidden;
-    }
-    .cd-teaser::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.14), transparent); }
-    .cd-teaser h2 { margin-bottom: 20px; }
-    .cd-teaser p { font-size: 15px; color: var(--text-dim); line-height: 1.85; max-width: 680px; margin-bottom: 18px; }
-    .cd-teaser .note { border-left: 1px solid var(--border); }
-    .cd-teaser .hero-actions { justify-content: flex-start; margin-top: 32px; animation: none; opacity: 1; }
 
     /* ── Process steps ── */
     .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
@@ -713,6 +667,7 @@
 
     @media (max-width: 980px) {
       .steps { grid-template-columns: repeat(2, 1fr); }
+      .sit-grid { grid-template-columns: repeat(2, 1fr); }
       .why-grid { grid-template-columns: 1fr; }
       .split { grid-template-columns: 1fr; gap: 48px; }
     }
@@ -729,14 +684,8 @@
       .uc-text h3 { font-size: 17px; }
       .uc-desc { max-height: none; opacity: 1; margin-top: 10px; }
       .uc-arrow { display: none; }
-      .pin-stage { padding: 80px 22px; }
-      .pin-panels { height: 220px; }
-      .pin-panel h3 { font-size: clamp(46px, 15vw, 76px); letter-spacing: 1.5px; }
-      .pin-panel p { font-size: 13.5px; }
-      .pin-tick .lbl { font-size: 8px; letter-spacing: 1px; }
-      .pin-ticks { gap: 4px; }
-      .cd-teaser { padding: 40px 26px; }
-      .cd-teaser .hero-actions { justify-content: center; }
+      .sit-grid { grid-template-columns: 1fr; }
+      .sit-card { padding: 34px 26px; }
     }
 
   </style>
@@ -745,10 +694,10 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Corelead GmbH",
-    "alternateName": "CoreLead",
+    "alternateName": "Corelead",
     "url": "https://corelead.org/",
     "logo": "https://corelead.org/logo-corelead.svg",
-    "description": "CoreLead verbindet KI-Automatisierung und Informationssicherheit für den Mittelstand: KI-Agenten, Workflow-Automatisierung, Individualsoftware, ISMS und CISO as a Service.",
+    "description": "CompliantDesk ist unser GRC- und ISMS-SaaS für ISO 27001, NIS2 und DSGVO. Dazu Interim IT-Leitung, befristete operative IT-Führung mit definiertem Mandat.",
     "email": "hello@corelead.solutions",
     "address": {
       "@type": "PostalAddress",
@@ -762,11 +711,14 @@
 <body>
 
   <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead.svg" alt="CoreLead"></a>
+    <a href="/" class="logo"><img src="logo-corelead.svg" alt="Corelead"></a>
     <nav id="nav">
+      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
+      <a href="informationssicherheit.html" class="nav-link">Informationssicherheit</a>
       <div class="nav-item has-dropdown">
         <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
-          KI-Automatisierung
+          Automatisierung
           <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="dropdown-panel">
@@ -774,23 +726,10 @@
           <a href="workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
           <a href="individualsoftware.html" class="dropdown-link">Individualsoftware</a>
           <a href="use-cases.html" class="dropdown-link">Use Cases</a>
-          <a href="faq.html" class="dropdown-link">FAQ</a>
         </div>
       </div>
-      <div class="nav-item has-dropdown">
-        <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
-          Informationssicherheit
-          <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dropdown-panel">
-          <a href="informationssicherheit.html" class="dropdown-link">ISMS &amp; ISO 27001/NIS2</a>
-          <a href="ciso-as-a-service.html" class="dropdown-link">CISO as a Service</a>
-          <a href="eu-ai-act.html" class="dropdown-link">EU AI Act</a>
-        </div>
-      </div>
-      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a href="blog/index.html" class="nav-link">Blog</a>
       <a href="vorgehen.html" class="nav-link">Vorgehen</a>
+      <a href="blog/index.html" class="nav-link">Blog</a>
       <a href="kontakt.html" class="nav-link">Kontakt</a>
       <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
     </nav>
@@ -802,103 +741,159 @@
   <section class="hero">
     <canvas id="particle-canvas"></canvas>
     <div class="hero-content">
-      <div class="hero-badge" aria-label="KI-Automatisierung und Informationssicherheit">
-        <span class="hex-stream" aria-hidden="true"><span class="track" id="hexTrack"></span></span>
+      <div class="hero-badge">
+        <span class="hero-kicker"><span>CompliantDesk</span><span class="sep" aria-hidden="true">|</span><span>Interim IT-Leitung</span><span class="sep" aria-hidden="true">|</span><span>NIS2</span></span>
       </div>
       <h1>
-        <span class="line">KI-Automatisierung,</span>
-        <span class="line">die ein Audit</span>
-        <span class="line"><span id="heroWord">übersteht.</span></span>
+        <span class="line">IT-Verantwortung</span>
+        <span class="line">auf Zeit,</span>
+        <span class="line">Struktur auf <span id="heroWord">Dauer.</span></span>
       </h1>
-      <p class="hero-sub">Corelead verbindet KI-Agenten, Workflow-Automatisierung und Informationssicherheit für den Mittelstand. Aus einer Hand, aus München, mit Betreiber-Erfahrung statt Beratungsfolien.</p>
+      <p class="hero-sub">Wir übernehmen befristet die operative IT-Führung, wenn eine Organisation sie gerade braucht. Und wir entwickeln CompliantDesk, ein GRC- und ISMS-SaaS, in dem Richtlinien, Risiken, Maßnahmen und Nachweise dauerhaft an einer Stelle liegen.</p>
       <div class="hero-actions">
         <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-        <a href="use-cases.html" class="btn btn-ghost"><span>Leistungen ansehen</span></a>
+        <a href="#leistungen" class="btn btn-ghost"><span>Leistungen ansehen</span></a>
       </div>
     </div>
     <div class="scroll-indicator"><div class="line"></div></div>
   </section>
 
-  <!-- ── Zwei Säulen ── -->
-  <section class="block">
+  <!-- ── Unsere Leistungen ── -->
+  <section class="block" id="leistungen">
     <div class="wrap">
       <div class="section-head center reveal">
-        <span class="eyebrow">Zwei Säulen, eine Verantwortung</span>
-        <h2>Automatisierung und Sicherheit gehören zusammen.</h2>
-        <p>KI-Automatisierung und Informationssicherheit werden meist getrennt eingekauft: hier die Workflows, dort die Dokumentation. Corelead verbindet beides von Anfang an – jeder Workflow entsteht mit Sicherheitskonzept, jede Compliance-Struktur mit echter Umsetzung.</p>
+        <span class="eyebrow">Unsere Leistungen</span>
+        <h2>Zwei Angebote, klar abgegrenzt.</h2>
+        <p>Wir stellen ein Werkzeug für Managementsysteme und übernehmen befristet operative IT-Führung. Was wir nicht tun, sagen wir dazu.</p>
       </div>
       <div class="pillar-grid reveal reveal-delay-1">
         <div class="pillar-card">
-          <span class="eyebrow">Leistung</span>
-          <h3>KI-Automatisierung &amp; Agenten</h3>
-          <ul class="pillar-list">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>KI-Agenten mit Werkzeugzugriff und Freigabe-Prinzip</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Workflow-Automatisierung mit n8n, Power Automate oder individuellem Code</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Individuelle Fachportale und interne Software</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>EU-Datenverarbeitung, Protokollierung und Nachvollziehbarkeit</li>
-          </ul>
-          <a href="use-cases.html" class="pillar-link">Use Cases ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <span class="eyebrow">Produkt</span>
+          <h3>CompliantDesk</h3>
+          <p>Unser eigenes GRC- und ISMS-SaaS für Richtlinien, Risiken, Maßnahmen und Nachweise. Wir stellen die Plattform, den Aufbau verantwortet Ihr Unternehmen oder Ihr Berater.</p>
+          <a href="#compliantdesk" class="pillar-link">CompliantDesk ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
         <div class="pillar-card">
           <span class="eyebrow">Leistung</span>
-          <h3>Informationssicherheit &amp; Compliance</h3>
-          <ul class="pillar-list">
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>ISMS-Aufbau, ISO 27001- und NIS2-Vorbereitung</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>CISO as a Service, externe Security-Verantwortung</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>EU AI Act Readiness für KI-Projekte</li>
-            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Eigenes SaaS-Produkt CompliantDesk, im laufenden Betrieb</li>
-          </ul>
-          <a href="informationssicherheit.html" class="pillar-link">Informationssicherheit ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <h3>Interim IT-Leitung</h3>
+          <p>Temporäre Führung und Stabilisierung der IT-Organisation bei Vakanz, Veränderung oder Übergang. Mit definiertem Mandat und geplanter Übergabe.</p>
+          <a href="#interim" class="pillar-link">Interim IT-Leitung ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ── Use Cases ── -->
-  <section class="block alt" id="use-cases">
+  <!-- ── CompliantDesk ── -->
+  <section class="block alt" id="compliantdesk">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">CompliantDesk</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(30px,4vw,52px);letter-spacing:1.5px;line-height:1.05;margin-bottom:22px;">Das Werkzeug für Ihr Managementsystem.</h2>
+        <p style="font-size:15px;color:var(--text-dim);line-height:1.85;">
+          CompliantDesk bündelt Richtlinien, Risiken, Maßnahmen und Nachweise an einer Stelle. Statt verteilter Excel-Listen und Ordnerstrukturen arbeiten alle Beteiligten in derselben Struktur, mit klarer Zuständigkeit je Aufgabe und nachvollziehbarem Stand.
+        </p>
+        <p style="font-size:15px;color:var(--text-dim);line-height:1.85; margin-top:18px;">
+          Die Struktur bildet die Anforderungen aus ISO 27001, NIS2, DSGVO und dem EU AI Act ab, sodass ein Thema nicht mehrfach gepflegt werden muss.
+        </p>
+        <p class="note">
+          Rollentrennung: Wir stellen die Plattform. Den Aufbau des Managementsystems verantwortet Ihr Unternehmen selbst oder der Berater Ihrer Wahl. Wir übernehmen weder die Rolle des Informationssicherheitsbeauftragten noch die inhaltliche Ausarbeitung Ihrer Richtlinien.
+        </p>
+        <div style="margin-top:32px;">
+          <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="pillar-link">compliantdesk.de ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <ul class="sec-list reveal reveal-delay-1">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Richtlinien und Dokumentenlenkung an einem Ort</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Risikoregister mit Bewertung und Maßnahmen</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Aufgaben und Fristen mit benannter Zuständigkeit</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Nachweise strukturiert sammeln und wiederfinden</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Anforderungen aus ISO 27001, NIS2, DSGVO und EU AI Act in einer Struktur</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Berichte für Geschäftsleitung und Audit-Vorbereitung</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Interim IT-Leitung ── -->
+  <section class="block" id="interim">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Interim IT-Leitung</span>
+        <h2>IT-Führung auf Zeit, mit definiertem Mandat.</h2>
+        <p>Wir übernehmen befristet operative IT-Führungsaufgaben, wenn die Position nicht besetzt ist oder die Organisation eine Veränderung zu tragen hat. Umfang, Zeitraum und Übergabe sind von Anfang an beschrieben.</p>
+      </div>
+      <div class="sit-grid reveal reveal-delay-1">
+        <div class="sit-card">
+          <span class="eyebrow">Vakanz</span>
+          <h3>Position unbesetzt</h3>
+          <p>Die IT-Leitung ist vakant, Betrieb, laufende Projekte und offene Entscheidungen brauchen weiterhin eine verantwortliche Person.</p>
+        </div>
+        <div class="sit-card">
+          <span class="eyebrow">Wachstum</span>
+          <h3>Struktur zieht nicht nach</h3>
+          <p>Die IT-Organisation wächst schneller als ihre Strukturen. Rollen, Prozesse und Verantwortlichkeiten müssen nachgeführt werden.</p>
+        </div>
+        <div class="sit-card">
+          <span class="eyebrow">Reorganisation</span>
+          <h3>Umbau im laufenden Betrieb</h3>
+          <p>Strukturen, Dienstleister oder Systemlandschaft ändern sich. Die Umstellung braucht Führung neben dem Tagesgeschäft.</p>
+        </div>
+        <div class="sit-card">
+          <span class="eyebrow">Übergang</span>
+          <h3>Wechsel in der Führung</h3>
+          <p>Eine neue Führungskraft wird gesucht oder tritt in Kürze an. Wir halten die IT stabil und übergeben geordnet.</p>
+        </div>
+      </div>
+      <div style="margin-top:44px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center;">
+        <p class="note" style="max-width:640px;padding-left:0;padding-top:16px;border-left:none;border-top:1px solid var(--border);">
+          Interim IT-Leitung ist keine Personalüberlassung. Wir übernehmen befristet operative IT-Führungsaufgaben mit definiertem Mandat, klarer Zuständigkeit und einer geplanten Übergabe an die interne Nachfolge.
+        </p>
+        <a href="kontakt.html" class="pillar-link">Interim-Mandat besprechen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NIS2 ── -->
+  <section class="block alt" id="nis2">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="eyebrow">NIS2</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(30px,4vw,52px);letter-spacing:1.5px;line-height:1.05;margin-bottom:22px;">NIS2 als Thema, nicht als Zertifizierungsprojekt.</h2>
+        <p style="font-size:15px;color:var(--text-dim);line-height:1.85;">
+          NIS2 verlangt keine Zertifizierung. Verlangt werden angemessene Maßnahmen, eine Geschäftsleitung, die ihre Pflichten kennt, und die Fähigkeit, Vorfälle zu melden. Wir ordnen ein, was für Ihr Unternehmen daraus folgt und in welcher Reihenfolge es sinnvoll ist.
+        </p>
+        <p style="font-size:15px;color:var(--text-dim);line-height:1.85; margin-top:18px;">
+          Wir arbeiten dabei prinzipienbasiert: Was Ihre Risiken tatsächlich senkt, kommt zuerst. Ein Maßnahmenkatalog abzuarbeiten, ohne die eigene Lage zu kennen, hilft weder im Betrieb noch gegenüber der Behörde.
+        </p>
+        <p class="note">
+          Hinweis: Corelead leistet keine Zertifizierung und keine Rechtsberatung. Bewertung und Zertifizierung erfolgen durch die zuständigen Stellen.
+        </p>
+        <div style="margin-top:32px;">
+          <a href="informationssicherheit.html" class="pillar-link">NIS2 im Detail ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <ul class="sec-list reveal reveal-delay-1">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Betroffenheit nach Sektor und Unternehmensgröße klären</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Pflichten der Geschäftsleitung verständlich machen</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Vorhandene Maßnahmen den Anforderungen gegenüberstellen</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Lücken nach Wirkung priorisieren, nicht nach Katalog</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Melde- und Reaktionswege festlegen und üben</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Dienstleister und Lieferkette einbeziehen</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Automatisierung unter klarer Governance ── -->
+  <section class="block" id="automatisierung">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Use Cases</span>
-        <h2>Konkrete Anwendungsfälle.</h2>
-        <p>Anwendungsfälle, die im Tagesgeschäft Zeit sparen. KI-gestützt, mit kontrollierter Datenhaltung und nachvollziehbaren Ergebnissen.</p>
+        <span class="eyebrow">KI-Automatisierung</span>
+        <h2>Automatisierung unter klarer Governance.</h2>
+        <p>Automatisierung ergänzt unsere Arbeit dort, wo sie Prozesse entlastet. Sie folgt denselben Regeln wie der übrige IT-Betrieb: definierte Datenhaltung, dokumentierte Freigaben und nachvollziehbare Ergebnisse.</p>
       </div>
       <div class="uc-list reveal reveal-delay-1">
         <div class="uc-row" tabindex="0">
           <div class="uc-main">
             <span class="uc-idx">01</span>
-            <div class="uc-text">
-              <span class="uc-tag">Angebote</span>
-              <h3>Angebotsassistent</h3>
-              <p class="uc-desc">Alte Angebote, Leistungsverzeichnisse und technische Unterlagen analysieren. Neue Angebotsentwürfe strukturiert vorbereiten.<span class="uc-security">Sicherheit: Dokumente bleiben in Ihrer Umgebung, jeder Entwurf durchläuft eine Freigabe vor Versand.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">02</span>
-            <div class="uc-text">
-              <span class="uc-tag">Vergabe</span>
-              <h3>Ausschreibungsanalyse</h3>
-              <p class="uc-desc">Anforderungen, Risiken, Fristen und fehlende Informationen aus Ausschreibungsunterlagen extrahieren.<span class="uc-security">Sicherheit: Auswertung ausschließlich in EU-Infrastruktur, Ergebnis wird vor Nutzung geprüft.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">03</span>
-            <div class="uc-text">
-              <span class="uc-tag">Verträge</span>
-              <h3>Vertrags- und Fristenradar</h3>
-              <p class="uc-desc">Verträge, AVVs, Wartungsverträge und Fristen zentral überwachen, mit Erinnerungen statt Excel-Listen.<span class="uc-security">Sicherheit: Zugriff nach Rollenkonzept, jede Änderung wird protokolliert.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">04</span>
             <div class="uc-text">
               <span class="uc-tag">Service-Desk</span>
               <h3>Service-Desk- &amp; Wissensassistent</h3>
@@ -909,73 +904,7 @@
         </div>
         <div class="uc-row" tabindex="0">
           <div class="uc-main">
-            <span class="uc-idx">05</span>
-            <div class="uc-text">
-              <span class="uc-tag">Projekte</span>
-              <h3>Projekt- &amp; Baustellendokumentation</h3>
-              <p class="uc-desc">Berichte, Abnahmen, Nachträge und Projektdokumentation aus vorhandenen Informationen vorbereiten.<span class="uc-security">Sicherheit: Versionsstände nachvollziehbar, Freigabe vor Übergabe an den Kunden.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">06</span>
-            <div class="uc-text">
-              <span class="uc-tag">Fachportal</span>
-              <h3>Fachportal für interne Prozesse</h3>
-              <p class="uc-desc">Rollen, Workflows, Freigaben, Uploads, Dashboards und Exporte als internes SaaS, auf Ihre Prozesse zugeschnitten.<span class="uc-security">Sicherheit: Rollenbasierte Zugriffe, EU-Hosting, vollständiges Audit-Log je Aktion.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">07</span>
-            <div class="uc-text">
-              <span class="uc-tag">Posteingang</span>
-              <h3>E-Mail-Triage &amp; Posteingangs-Agent</h3>
-              <p class="uc-desc">Eingehende E-Mails klassifizieren, Prioritäten setzen und Routineantworten vorschlagen.<span class="uc-security">Sicherheit: Postfach-Zugriff eng begrenzt, jede Antwort verlässt das System erst nach Freigabe.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">08</span>
-            <div class="uc-text">
-              <span class="uc-tag">Buchhaltung</span>
-              <h3>Rechnungs- und Belegverarbeitung</h3>
-              <p class="uc-desc">Belege erfassen, Positionen zuordnen und an DATEV oder Lexoffice übergeben.<span class="uc-security">Sicherheit: Vier-Augen-Freigabe vor Buchung, lückenlose Nachvollziehbarkeit je Beleg.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">09</span>
-            <div class="uc-text">
-              <span class="uc-tag">Vertrieb</span>
-              <h3>Lead-Anreicherung &amp; Vertriebsrecherche</h3>
-              <p class="uc-desc">Öffentlich verfügbare Informationen zu Leads zusammenfassen und für die Vertriebsvorbereitung aufbereiten.<span class="uc-security">Sicherheit: Nur freigegebene Quellen, Ergebnis wird vor CRM-Übernahme geprüft.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">10</span>
-            <div class="uc-text">
-              <span class="uc-tag">Reporting</span>
-              <h3>Automatisierte Reports &amp; Management-Summaries</h3>
-              <p class="uc-desc">Kennzahlen aus mehreren Quellen bündeln und als lesbare Management-Summary aufbereiten.<span class="uc-security">Sicherheit: Datenquellen fest definiert, Report wird vor Verteilung freigegeben.</span></p>
-            </div>
-          </div>
-          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </div>
-        <div class="uc-row" tabindex="0">
-          <div class="uc-main">
-            <span class="uc-idx">11</span>
+            <span class="uc-idx">02</span>
             <div class="uc-text">
               <span class="uc-tag">Personal</span>
               <h3>Onboarding- &amp; Offboarding-Workflows</h3>
@@ -986,123 +915,55 @@
         </div>
         <div class="uc-row" tabindex="0">
           <div class="uc-main">
-            <span class="uc-idx">12</span>
+            <span class="uc-idx">03</span>
             <div class="uc-text">
-              <span class="uc-tag">Meetings</span>
-              <h3>Meeting-Nachbereitung</h3>
-              <p class="uc-desc">Mitschnitte oder Notizen in strukturierte Protokolle und Aufgaben umwandeln.<span class="uc-security">Sicherheit: Verarbeitung in EU-Infrastruktur, Protokoll wird vor Verteilung gegengelesen.</span></p>
+              <span class="uc-tag">Reporting</span>
+              <h3>Automatisierte Reports &amp; Management-Summaries</h3>
+              <p class="uc-desc">Kennzahlen aus mehreren Quellen bündeln und als lesbare Management-Summary aufbereiten.<span class="uc-security">Sicherheit: Datenquellen fest definiert, Report wird vor Verteilung freigegeben.</span></p>
+            </div>
+          </div>
+          <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </div>
+        <div class="uc-row" tabindex="0">
+          <div class="uc-main">
+            <span class="uc-idx">04</span>
+            <div class="uc-text">
+              <span class="uc-tag">Verträge</span>
+              <h3>Vertrags- und Fristenradar</h3>
+              <p class="uc-desc">Verträge, AVVs, Wartungsverträge und Fristen zentral überwachen, mit Erinnerungen statt Excel-Listen.<span class="uc-security">Sicherheit: Zugriff nach Rollenkonzept, jede Änderung wird protokolliert.</span></p>
             </div>
           </div>
           <span class="uc-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ── Pinned scroll-story ── -->
-  <section class="pin-wrap" id="pipeline" aria-label="Vom Dokument zum Prozess">
-    <div class="pin-stage">
-      <div class="pin-inner">
-        <span class="eyebrow">Vom Dokument zum Prozess</span>
-        <div class="pin-count"><span id="pinNum">01</span>&thinsp;/&thinsp;05</div>
-        <div class="pin-panels">
-          <div class="pin-panel active" data-step="0">
-            <h3>Dokument</h3>
-            <p>Verträge, Angebote, Ausschreibungen und Berichte, Ihr vorhandenes Rohmaterial.</p>
-          </div>
-          <div class="pin-panel" data-step="1">
-            <h3>Analyse</h3>
-            <p>KI liest mit: Anforderungen, Fristen, Risiken und Kerndaten werden extrahiert.</p>
-          </div>
-          <div class="pin-panel" data-step="2">
-            <h3>Workflow</h3>
-            <p>Strukturierte Schritte, Regeln und klare Zuständigkeiten greifen automatisch.</p>
-          </div>
-          <div class="pin-panel" data-step="3">
-            <h3>Freigabe</h3>
-            <p>Die menschliche Prüfung bleibt bestehen. Nichts verlässt das System ungesehen.</p>
-          </div>
-          <div class="pin-panel" data-step="4">
-            <h3>Report</h3>
-            <p>Sauberer Output, nachvollziehbarer Nachweis und Übergabe ins Tagesgeschäft.</p>
-          </div>
-        </div>
-        <div class="pin-rail">
-          <div class="pin-rail-line"><span class="pin-rail-fill" id="pinFill"></span></div>
-          <div class="pin-ticks">
-            <button class="pin-tick active" data-go="0" type="button"><span class="dot"></span><span class="lbl">Dokument</span></button>
-            <button class="pin-tick" data-go="1" type="button"><span class="dot"></span><span class="lbl">Analyse</span></button>
-            <button class="pin-tick" data-go="2" type="button"><span class="dot"></span><span class="lbl">Workflow</span></button>
-            <button class="pin-tick" data-go="3" type="button"><span class="dot"></span><span class="lbl">Freigabe</span></button>
-            <button class="pin-tick" data-go="4" type="button"><span class="dot"></span><span class="lbl">Report</span></button>
-          </div>
-        </div>
+      <div style="text-align:center;margin-top:48px;">
+        <a href="use-cases.html" class="pillar-link">Alle Automatisierungsfälle ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-    </div>
-  </section>
-
-  <!-- ── Sicherheit & Compliance als System ── -->
-  <section class="block alt" id="sicherheit">
-    <div class="wrap split">
-      <div class="reveal">
-        <span class="eyebrow">Sicherheit &amp; Compliance</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(30px,4vw,52px);letter-spacing:1.5px;line-height:1.05;margin-bottom:22px;">Sicherheit und Compliance nicht als Anhang, sondern als System.</h2>
-        <p style="font-size:15px;color:var(--text-dim);line-height:1.85;">
-          Wir bringen Struktur in Informationssicherheit und Compliance, auf Ebene von Prozessen, Nachweisen und Verantwortlichkeiten. Managementtauglich aufbereitet und für Audits vorbereitet. Auch die Meldepflichten des Cyber Resilience Act ab September 2026 und die Anforderungen des EU AI Act binden wir in diese Struktur ein.
-        </p>
-        <p class="note">
-          Hinweis: CoreLead leistet keine Zertifizierung und keine Rechtsberatung. Wir schaffen die strukturelle und technische Grundlage. Bewertung und Zertifizierung erfolgen durch die zuständigen Stellen.
-        </p>
-      </div>
-      <ul class="sec-list reveal reveal-delay-1">
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>ISMS-Struktur und Dokumentenlenkung</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>ISO 27001 / NIS2 Vorbereitung</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>CRA-Meldepflichten und Produktsicherheit</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>EU AI Act Readiness für KI-Workflows</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Microsoft-365-Security-Checks</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Risiko- und Maßnahmenmanagement</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Audit-Readiness auf Strukturebene</li>
-      </ul>
     </div>
   </section>
 
   <!-- ── Warum Corelead ── -->
-  <section class="block">
+  <section class="block alt">
     <div class="wrap">
       <div class="section-head center reveal">
         <span class="eyebrow">Warum Corelead</span>
-        <h2>Betreiber-Erfahrung statt Beratungsfolien.</h2>
+        <h2>Aus der Linie, nicht aus der Präsentation.</h2>
       </div>
       <div class="why-grid reveal reveal-delay-1">
         <div class="why-card">
           <div class="why-num">01</div>
-          <h3>Betreiber, nicht nur Berater</h3>
-          <p>Mit CompliantDesk betreiben wir ein eigenes, auditgeprüftes SaaS-Produkt im laufenden Betrieb. Keine Theorie, sondern tägliche Betriebspraxis.</p>
+          <h3>15 Jahre operative IT-Führung</h3>
+          <p>Wir haben IT selbst verantwortet, zuletzt als Head of IT. Budget, Betrieb, Dienstleister und Eskalationen kennen wir aus der Linienverantwortung.</p>
         </div>
         <div class="why-card">
           <div class="why-num">02</div>
-          <h3>Sicherheit eingebaut, nicht angeflanscht</h3>
-          <p>AVV, DSGVO, EU-Hosting und das Freigabe-Prinzip gehören in jeden Workflow, von Anfang an mitgedacht statt nachträglich ergänzt.</p>
+          <h3>Eigenes GRC-Produkt im laufenden Betrieb</h3>
+          <p>Mit CompliantDesk betreiben wir selbst ein GRC- und ISMS-SaaS. Wir kennen die Anforderungen aus der Sicht des Betreibers, nicht aus einer Anforderungsliste.</p>
         </div>
         <div class="why-card">
           <div class="why-num">03</div>
-          <h3>Enterprise-Erfahrung, Mittelstands-Tempo</h3>
-          <p>15+ Jahre IT-Leitung, eine direkte Ansprechperson, keine Junior-Berater im Projekt.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CompliantDesk-Teaser ── -->
-  <section class="block alt">
-    <div class="wrap">
-      <div class="cd-teaser reveal">
-        <span class="eyebrow">Eigenes Produkt</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,40px);letter-spacing:1px;line-height:1.1;">CompliantDesk: unser eigenes GRC-SaaS</h2>
-        <p>CompliantDesk ist ein DACH-natives GRC- und ISMS-SaaS für ISO 27001, NIS2, DSGVO, DORA, TISAX und den EU AI Act, vollständig in EU-Infrastruktur betrieben (Supabase Frankfurt, Vercel fra1, Azure OpenAI Frankfurt). Die Datenverarbeitung findet ausschließlich in der EU statt, Standardvertragsklauseln sind daher nicht erforderlich.</p>
-        <p class="note">CompliantDesk wurde von einem qualifizierten ISO-27001-Auditor unabhängig auf Konformität mit DIN EN ISO/IEC 27001:2024-01 (Klauseln 4 bis 10 und Annex A) bewertet. Diese schriftliche Eignungsbewertung ist keine Zertifizierung.</p>
-        <div class="hero-actions">
-          <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="btn btn-ghost"><span>compliantdesk.de ansehen</span></a>
+          <h3>Umsetzung statt Folien</h3>
+          <p>Wir liefern ein Werkzeug und übernehmen Führung auf Zeit. Was wir zusagen, hat einen Termin, eine zuständige Person und ein Ergebnis.</p>
         </div>
       </div>
     </div>
@@ -1113,29 +974,29 @@
     <div class="wrap">
       <div class="section-head center reveal">
         <span class="eyebrow">Vorgehen</span>
-        <h2>Vom Prozessproblem zum funktionierenden System.</h2>
-        <p>Ein klarer Weg in vier Schritten, pragmatisch, messbar und ohne überzogene Versprechen.</p>
+        <h2>Vom Auftrag zur belastbaren Struktur.</h2>
+        <p>Vier Schritte, in denen Verantwortung, Zeitraum und Ergebnis von Anfang an beschrieben sind.</p>
       </div>
       <div class="steps reveal reveal-delay-1">
         <div class="step">
           <div class="step-num">01</div>
-          <h3>Analyse</h3>
-          <p>Prozess, Datenquellen, Rollen, Risiken und Zielbild klären.</p>
+          <h3>Einordnung</h3>
+          <p>Ausgangslage, Pflichten, Risiken, Systemlandschaft und Zuständigkeiten aufnehmen.</p>
         </div>
         <div class="step">
           <div class="step-num">02</div>
-          <h3>Prototyp</h3>
-          <p>Ein erster Workflow zeigt in 2-3 Wochen, ob Automatisierung wirtschaftlich sinnvoll ist.</p>
+          <h3>Priorisierung</h3>
+          <p>Gemeinsam festlegen, was zuerst trägt: Werkzeug, Nachweise, Betrieb oder Führung.</p>
         </div>
         <div class="step">
           <div class="step-num">03</div>
           <h3>Umsetzung</h3>
-          <p>Portal, Datenbank, KI-Auswertung, Freigaben, Reports und Sicherheit sauber umsetzen.</p>
+          <p>Maßnahmen, Prozesse und technische Umsetzung in die Organisation bringen, mit benannter Zuständigkeit je Schritt.</p>
         </div>
         <div class="step">
           <div class="step-num">04</div>
-          <h3>Betrieb</h3>
-          <p>Wartung, Weiterentwicklung, Backups, Monitoring und Security-Checks bleiben planbar.</p>
+          <h3>Betrieb und Übergabe</h3>
+          <p>Wirksamkeit prüfen, Verantwortung dokumentieren und geordnet an interne Rollen übergeben.</p>
         </div>
       </div>
       <div style="text-align:center;margin-top:48px;">
@@ -1146,9 +1007,9 @@
 
   <!-- ── Closing CTA ── -->
   <section class="cta-final" id="kontakt">
-    <h2 class="reveal">Sie haben einen Prozess, der zu viel Zeit kostet?<br>Oder eine Compliance-Anforderung, die niemand umsetzt?</h2>
+    <h2 class="reveal">Brauchen Sie ein Werkzeug für Ihr Managementsystem oder Führung für Ihre IT?</h2>
     <p class="reveal reveal-delay-1">
-      Dann lohnt sich ein kurzer Austausch. Wir prüfen, ob ein KI-Workflow-System, ein Fachportal oder eine Compliance-Struktur sinnvoll ist.
+      Wir klären, ob CompliantDesk, ein Interim-Mandat, ein NIS2-Thema oder eine Kombination daraus zu Ihrer Situation passt.
     </p>
     <div class="hero-actions reveal reveal-delay-2">
       <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
@@ -1159,17 +1020,21 @@
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="CoreLead"></a>
-        <p>KI-Automatisierung und Informationssicherheit aus einer Hand. München, Deutschland.</p>
+        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+        <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
+        <a href="interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="informationssicherheit.html">Informationssicherheit</a>
         <a href="ki-agenten.html">KI-Agenten</a>
         <a href="workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="informationssicherheit.html">Informationssicherheit</a>
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
+        <a href="individualsoftware.html">Individualsoftware</a>
+        <a href="use-cases.html">Use Cases</a>
+        <a href="eu-ai-act.html">EU AI Act</a>
+        <a href="vorgehen.html">Vorgehen</a>
         <a href="blog/index.html">Blog</a>
         <a href="faq.html">FAQ</a>
-        <a href="vorgehen.html">Vorgehen</a>
         <a href="kontakt.html">Kontakt</a>
         <a href="datenschutz.html">Datenschutz</a>
         <a href="impressum.html">Impressum</a>
@@ -1256,7 +1121,7 @@
     (function() {
       const el = document.getElementById('heroWord');
       if (!el) return;
-      const target = 'übersteht.';
+      const target = 'Dauer.';
       if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = target; return; }
       const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
       const rc = () => CHARS[Math.floor(Math.random() * CHARS.length)];
@@ -1278,51 +1143,6 @@
       setTimeout(() => requestAnimationFrame(tick), 850);
     })();
 
-    // Security-log stream (badge)
-    (function() {
-      const track = document.getElementById('hexTrack');
-      if (!track) return;
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const TOKENS = ['AES-256','sha256','TLS 1.3','ISO 27001','NIS2','RSA-4096','OAuth2','MFA','RBAC','JWT','GDPR','Azure','M365','EU AI Act','audit.log','policy✓','hash✓','200 OK','KI-Agent','encrypt','verify','Security-by-Design'];
-      let ti = Math.floor(Math.random() * TOKENS.length);
-      const nextToken = () => TOKENS[(ti++) % TOKENS.length];
-      function item(text) {
-        const frag = document.createDocumentFragment();
-        const hot = Math.random() < 0.16;
-        const tok = document.createElement(hot ? 'b' : 'span');
-        tok.className = 'tok'; tok.textContent = text;
-        const sep = document.createElement('span');
-        sep.className = 'sep'; sep.textContent = Math.random() < 0.3 ? '→' : '·';
-        frag.appendChild(tok); frag.appendChild(sep);
-        const wrap = document.createElement('span');
-        wrap.style.display = 'inline-flex'; wrap.style.alignItems = 'center'; wrap.style.gap = '12px';
-        wrap.appendChild(frag);
-        return wrap;
-      }
-      for (let i = 0; i < 40; i++) track.appendChild(item(nextToken()));
-      if (reduce) return;
-      let offset = 0;
-      const speed = 0.32;
-      function step() {
-        offset -= speed;
-        const first = track.firstElementChild;
-        if (first) {
-          const w = first.getBoundingClientRect().width + 12;
-          if (-offset >= w) { offset += w; first.remove(); track.appendChild(item(nextToken())); }
-        }
-        track.style.transform = 'translateX(' + offset + 'px)';
-        requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-      setInterval(() => {
-        const toks = track.querySelectorAll('.tok');
-        if (!toks.length) return;
-        const el = toks[Math.floor(Math.random() * Math.min(toks.length, 10))];
-        if (!el) return;
-        el.style.color = 'rgba(255,255,255,0.85)'; el.style.textShadow = '0 0 8px rgba(255,255,255,0.30)';
-        setTimeout(() => { el.style.color = ''; el.style.textShadow = ''; }, 560);
-      }, 1100);
-    })();
   </script>
 
   <script>
@@ -1384,7 +1204,7 @@
     // Headline mask + split-stagger reveal
     (function() {
       const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const targets = document.querySelectorAll('.section-head h2, .cta-final h2, #sicherheit h2, .cd-teaser h2');
+      const targets = document.querySelectorAll('.section-head h2, .cta-final h2, .split h2');
       targets.forEach(el => {
         el.classList.add('reveal-text');
         if (reduce) return;
@@ -1411,47 +1231,6 @@
       targets.forEach(el => obs.observe(el));
     })();
 
-    // Pinned scroll-story
-    (function() {
-      const wrap = document.getElementById('pipeline');
-      if (!wrap) return;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const panels = Array.from(wrap.querySelectorAll('.pin-panel'));
-      const ticks  = Array.from(wrap.querySelectorAll('.pin-tick'));
-      const fill   = document.getElementById('pinFill');
-      const numEl  = document.getElementById('pinNum');
-      const n = panels.length;
-      let cur = -1, ticking = false;
-
-      function update() {
-        const total = wrap.offsetHeight - window.innerHeight;
-        const top = wrap.getBoundingClientRect().top;
-        const scrolled = Math.min(Math.max(-top, 0), total);
-        const prog = total > 0 ? scrolled / total : 0;
-        fill.style.width = (prog * 100) + '%';
-        const idx = Math.min(n - 1, Math.floor(prog * n + 0.00001));
-        if (idx !== cur) {
-          cur = idx;
-          panels.forEach((p, i) => p.classList.toggle('active', i === idx));
-          ticks.forEach((t, i) => {
-            t.classList.toggle('active', i === idx);
-            t.classList.toggle('done', i < idx);
-          });
-          numEl.textContent = String(idx + 1).padStart(2, '0');
-        }
-      }
-      window.addEventListener('scroll', () => {
-        if (!ticking) { requestAnimationFrame(() => { update(); ticking = false; }); ticking = true; }
-      }, { passive: true });
-      window.addEventListener('resize', update);
-      update();
-
-      ticks.forEach((t, i) => t.addEventListener('click', () => {
-        const total = wrap.offsetHeight - window.innerHeight;
-        const y = wrap.offsetTop + ((i + 0.5) / n) * total;
-        window.scrollTo({ top: y, behavior: 'smooth' });
-      }));
-    })();
 
     // Clean URLs (no /index.html, no #hash in the address bar)
     (function() {
