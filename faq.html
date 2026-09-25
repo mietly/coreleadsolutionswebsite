@@ -23,16 +23,16 @@
   <style>
 
     :root {
-      --bg:           #0a0a0a;
-      --bg-alt:       #0f0f0f;
-      --bg-card:      rgba(255,255,255,0.018);
-      --text:         rgba(255,255,255,0.95);
-      --text-soft:    rgba(255,255,255,0.65);
-      --text-dim:     rgba(255,255,255,0.45);
-      --text-faint:   rgba(255,255,255,0.22);
-      --text-ghost:   rgba(255,255,255,0.07);
-      --border:       rgba(255,255,255,0.07);
-      --border-hover: rgba(255,255,255,0.16);
+      --bg:           #fdfdfd;
+      --bg-alt:       #f6f6f6;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #1a1a1a;
+      --text-soft:    #3a3a3a;
+      --text-dim:     #444444;
+      --text-faint:   #555555;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.10);
+      --border-hover: rgba(10,10,10,0.22);
       --display:      'Bebas Neue', sans-serif;
       --body:         'Manrope', system-ui, sans-serif;
     }
@@ -48,7 +48,7 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    ::selection { background: rgba(255,255,255,0.16); color: #fff; }
+    ::selection { background: rgba(10,10,10,0.14); color: #101010; }
 
     .wrap { max-width: 1180px; margin: 0 auto; }
 
@@ -96,7 +96,7 @@
     }
     header.scrolled {
       padding: 15px 48px;
-      background: rgba(10,10,10,0.86);
+      background: rgba(253,253,253,0.90);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
       border-bottom-color: var(--border);
@@ -111,7 +111,7 @@
       font-family: var(--body);
       font-size: 10.5px;
       font-weight: 600;
-      color: rgba(255,255,255,0.58);
+      color: #4a4a4a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2.1px;
@@ -156,7 +156,7 @@
       transform: translateX(-50%) translateY(6px);
       min-width: 240px;
       padding: 10px;
-      background: rgba(10,10,10,0.97);
+      background: rgba(253,253,253,0.98);
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -177,15 +177,15 @@
       padding: 11px 14px;
       font-size: 12px;
       font-weight: 500;
-      color: rgba(255,255,255,0.62);
+      color: #444444;
       text-decoration: none;
       letter-spacing: 0.2px;
       border-radius: 2px;
       transition: background 0.25s ease, color 0.25s ease;
       white-space: nowrap;
     }
-    .dropdown-link:hover  { background: rgba(255,255,255,0.05); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
 
     .nav-cta {
       font-family: var(--body);
@@ -265,7 +265,7 @@
     }
     .btn-primary:hover { color: var(--text); }
     .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(255,255,255,0.24); }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
     .btn-ghost::before {
       content: '';
       position: absolute;
@@ -293,7 +293,7 @@
       bottom: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.12), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
     }
     .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
     .page-hero h1 {
@@ -331,7 +331,7 @@
       top: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.10), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
     }
     .section-head { max-width: 760px; margin-bottom: 64px; }
     .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -369,7 +369,7 @@
       top: 50%; left: 50%;
       transform: translate(-50%,-50%);
       width: 680px; height: 680px;
-      background: radial-gradient(circle, rgba(255,255,255,0.028) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
       pointer-events: none;
     }
     .cta-final h2 {
@@ -488,7 +488,7 @@
     /* ── Problem/Feature cards (3-col numbered) ── */
     .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .why-card { background: var(--bg); padding: 44px 36px; transition: background 0.4s ease; }
-    .why-card:hover { background: rgba(255,255,255,0.02); }
+    .why-card:hover { background: rgba(10,10,10,0.028); }
     .why-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; }
     .why-card h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
     .why-card p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
@@ -501,9 +501,9 @@
     /* ── Use-case cards (up to 4/row) ── */
     .steps { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .step { background: var(--bg); padding: 36px 28px 40px; position: relative; transition: background 0.4s ease; }
-    .step:hover { background: rgba(255,255,255,0.02); }
+    .step:hover { background: rgba(10,10,10,0.028); }
     .step-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; transition: color 0.4s ease; }
-    .step:hover .step-num { color: rgba(255,255,255,0.22); }
+    .step:hover .step-num { color: rgba(10,10,10,0.28); }
     .step h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 10px; letter-spacing: 0.2px; }
     .step p { font-size: 12.5px; color: var(--text-dim); line-height: 1.7; }
 
@@ -632,14 +632,6 @@
     },
     {
       "@type": "Question",
-      "name": "Was macht ein CISO as a Service konkret?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Steuerung Ihrer Informationssicherheit: Management-Reports, Maßnahmenverfolgung, Risikobewertung und Ansprechpartner für Audits, im Umfang von typischerweise 2 bis 3 Tagen im Monat. Mehr auf der Seite CISO as a Service."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Berät Corelead auch rechtlich zu NIS2 oder CRA?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -683,7 +675,7 @@
       "name": "Wie läuft ein Projekt mit Corelead ab?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In vier Schritten: Analyse, Prototyp, Umsetzung, Betrieb. Details auf der Seite Vorgehen."
+        "text": "In vier Schritten: Analyse, Prototyp, Umsetzung, Betrieb."
       }
     },
     {
@@ -725,7 +717,7 @@
 <body>
 
   <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+    <a href="/" class="logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
       <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
@@ -742,7 +734,6 @@
           <a href="use-cases.html" class="dropdown-link">Use Cases</a>
         </div>
       </div>
-      <a href="vorgehen.html" class="nav-link">Vorgehen</a>
       <a href="blog/index.html" class="nav-link">Blog</a>
       <a href="kontakt.html" class="nav-link">Kontakt</a>
       <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
@@ -792,7 +783,6 @@
         <details class="faq-item"><summary>Ist mein Unternehmen von NIS2 betroffen?</summary><p>Das hängt von Branche, Größe und Umsatz ab. Eine erste Einschätzung liefern wir im Rahmen einer Betroffenheitsprüfung, eine rechtsverbindliche Bewertung bleibt Aufgabe einer Rechtsberatung. Mehr auf der Seite <a href="informationssicherheit.html">Informationssicherheit</a>.</p></details>
         <details class="faq-item"><summary>Was ist der Cyber Resilience Act (CRA) und wen betrifft er?</summary><p>Der CRA betrifft Hersteller von Produkten mit digitalen Elementen, inklusive Software. Meldepflichten für aktiv ausgenutzte Schwachstellen und Sicherheitsvorfälle gelten ab dem 11. September 2026.</p></details>
         <details class="faq-item"><summary>Ist CompliantDesk eine ISO-27001-Zertifizierung?</summary><p>Nein. CompliantDesk wurde von einem qualifizierten ISO-27001-Auditor unabhängig auf Konformität mit DIN EN ISO/IEC 27001:2024-01 bewertet. Diese schriftliche Eignungsbewertung ist keine Zertifizierung und keine DAkkS-Akkreditierung.</p></details>
-        <details class="faq-item"><summary>Was macht ein CISO as a Service konkret?</summary><p>Steuerung Ihrer Informationssicherheit: Management-Reports, Maßnahmenverfolgung, Risikobewertung und Ansprechpartner für Audits, im Umfang von typischerweise 2 bis 3 Tagen im Monat. Mehr auf der Seite <a href="ciso-as-a-service.html">CISO as a Service</a>.</p></details>
         <details class="faq-item"><summary>Berät Corelead auch rechtlich zu NIS2 oder CRA?</summary><p>Nein. Wir schaffen die strukturelle und technische Grundlage, für rechtsverbindliche Einordnung empfehlen wir eine spezialisierte Kanzlei.</p></details>
       </div>
     </div>
@@ -824,7 +814,7 @@
         </div>
       </div>
       <div class="faq-list reveal reveal-delay-1" style="max-width:100%;">
-        <details class="faq-item"><summary>Wie läuft ein Projekt mit Corelead ab?</summary><p>In vier Schritten: Analyse, Prototyp, Umsetzung, Betrieb. Details auf der Seite <a href="vorgehen.html">Vorgehen</a>.</p></details>
+        <details class="faq-item"><summary>Wie läuft ein Projekt mit Corelead ab?</summary><p>In vier Schritten: Analyse, Prototyp, Umsetzung, Betrieb.</p></details>
         <details class="faq-item"><summary>Wie lange dauert ein erster Prototyp?</summary><p>Typischerweise 2 bis 3 Wochen, abhängig von Komplexität und Datenlage.</p></details>
         <details class="faq-item"><summary>Was kostet ein Projekt?</summary><p>Das hängt vom Umfang ab. Nach der Analysephase erhalten Sie eine konkrete Einschätzung, bevor größere Investitionen anstehen.</p></details>
         <details class="faq-item"><summary>Wie sieht es mit Datenschutz und AVV aus?</summary><p>Für jede Verarbeitung personenbezogener Daten schließen wir einen Auftragsverarbeitungsvertrag (AVV) ab. Details finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.</p></details>
@@ -841,7 +831,6 @@
       <div class="related-row reveal reveal-delay-1">
         <a href="ki-agenten.html" class="pillar-link">KI-Agenten<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="informationssicherheit.html" class="pillar-link">Informationssicherheit<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="vorgehen.html" class="pillar-link">Vorgehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
@@ -858,7 +847,7 @@
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+        <a href="/" class="footer-logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
         <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
@@ -870,7 +859,6 @@
         <a href="individualsoftware.html">Individualsoftware</a>
         <a href="use-cases.html">Use Cases</a>
         <a href="eu-ai-act.html">EU AI Act</a>
-        <a href="vorgehen.html">Vorgehen</a>
         <a href="blog/index.html">Blog</a>
         <a href="faq.html">FAQ</a>
         <a href="kontakt.html">Kontakt</a>

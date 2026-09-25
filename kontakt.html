@@ -12,16 +12,16 @@
   <style>
 
     :root {
-      --bg:           #0a0a0a;
-      --bg-alt:       #0f0f0f;
-      --bg-card:      rgba(255,255,255,0.018);
-      --text:         rgba(255,255,255,0.95);
-      --text-soft:    rgba(255,255,255,0.65);
-      --text-dim:     rgba(255,255,255,0.45);
-      --text-faint:   rgba(255,255,255,0.22);
-      --text-ghost:   rgba(255,255,255,0.07);
-      --border:       rgba(255,255,255,0.07);
-      --border-hover: rgba(255,255,255,0.16);
+      --bg:           #fdfdfd;
+      --bg-alt:       #f6f6f6;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #1a1a1a;
+      --text-soft:    #3a3a3a;
+      --text-dim:     #444444;
+      --text-faint:   #555555;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.10);
+      --border-hover: rgba(10,10,10,0.22);
       --display:      'Bebas Neue', sans-serif;
       --body:         'Manrope', system-ui, sans-serif;
     }
@@ -37,7 +37,7 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    ::selection { background: rgba(255,255,255,0.16); color: #fff; }
+    ::selection { background: rgba(10,10,10,0.14); color: #101010; }
 
     .wrap { max-width: 1180px; margin: 0 auto; }
 
@@ -85,7 +85,7 @@
     }
     header.scrolled {
       padding: 15px 48px;
-      background: rgba(10,10,10,0.86);
+      background: rgba(253,253,253,0.90);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
       border-bottom-color: var(--border);
@@ -100,7 +100,7 @@
       font-family: var(--body);
       font-size: 10.5px;
       font-weight: 600;
-      color: rgba(255,255,255,0.58);
+      color: #4a4a4a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2.1px;
@@ -145,7 +145,7 @@
       transform: translateX(-50%) translateY(6px);
       min-width: 240px;
       padding: 10px;
-      background: rgba(10,10,10,0.97);
+      background: rgba(253,253,253,0.98);
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -166,15 +166,15 @@
       padding: 11px 14px;
       font-size: 12px;
       font-weight: 500;
-      color: rgba(255,255,255,0.62);
+      color: #444444;
       text-decoration: none;
       letter-spacing: 0.2px;
       border-radius: 2px;
       transition: background 0.25s ease, color 0.25s ease;
       white-space: nowrap;
     }
-    .dropdown-link:hover  { background: rgba(255,255,255,0.05); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
 
     .nav-cta {
       font-family: var(--body);
@@ -254,7 +254,7 @@
     }
     .btn-primary:hover { color: var(--text); }
     .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(255,255,255,0.24); }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
     .btn-ghost::before {
       content: '';
       position: absolute;
@@ -282,7 +282,7 @@
       bottom: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.12), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
     }
     .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
     .page-hero h1 {
@@ -320,7 +320,7 @@
       top: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.10), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
     }
     .section-head { max-width: 760px; margin-bottom: 64px; }
     .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -358,7 +358,7 @@
       top: 50%; left: 50%;
       transform: translate(-50%,-50%);
       width: 680px; height: 680px;
-      background: radial-gradient(circle, rgba(255,255,255,0.028) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
       pointer-events: none;
     }
     .cta-final h2 {
@@ -492,7 +492,7 @@
       color: var(--text-faint); margin-bottom: 8px; display: block;
     }
     .contact-detail a, .contact-detail p {
-      font-size: 15px; font-weight: 400; color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.3s;
+      font-size: 15px; font-weight: 400; color: #3a3a3a; text-decoration: none; transition: color 0.3s;
     }
     .contact-detail a:hover { color: var(--text); }
     .form-group { margin-bottom: 28px; }
@@ -502,16 +502,16 @@
     }
     .form-group input, .form-group textarea {
       width: 100%; padding: 13px 0; background: transparent; border: none;
-      border-bottom: 1px solid rgba(255,255,255,0.1); color: var(--text);
+      border-bottom: 1px solid rgba(10,10,10,0.13); color: var(--text);
       font-family: var(--body); font-size: 15px; font-weight: 400; outline: none;
       transition: border-color 0.3s; -webkit-font-smoothing: antialiased;
     }
-    .form-group input:focus, .form-group textarea:focus { border-bottom-color: rgba(255,255,255,0.38); }
-    .form-group input::placeholder, .form-group textarea::placeholder { color: rgba(255,255,255,0.14); font-family: var(--body); }
+    .form-group input:focus, .form-group textarea:focus { border-bottom-color: rgba(10,10,10,0.494); }
+    .form-group input::placeholder, .form-group textarea::placeholder { color: #6f6f6f; font-family: var(--body); }
     .form-group textarea { resize: vertical; min-height: 120px; }
     .consent { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 36px; }
-    .consent input[type="checkbox"] { margin-top: 3px; accent-color: rgba(255,255,255,0.8); }
-    .consent label { font-size: 11.5px; font-weight: 400; color: rgba(255,255,255,0.3); line-height: 1.65; }
+    .consent input[type="checkbox"] { margin-top: 3px; accent-color: #2f2f2f; }
+    .consent label { font-size: 11.5px; font-weight: 400; color: #555555; line-height: 1.65; }
     .submit-btn {
       display: inline-block; position: relative; background: var(--text); color: var(--bg);
       padding: 16px 44px; font-family: var(--body); font-size: 10.5px; font-weight: 700;
@@ -526,7 +526,7 @@
     .submit-btn span { position: relative; z-index: 1; }
     .submit-btn:hover { color: var(--text); }
     .submit-btn:hover::before { width: 400px; height: 400px; }
-    .form-message { margin-top: 18px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.5); display: none; }
+    .form-message { margin-top: 18px; font-size: 13px; font-weight: 500; color: #4a4a4a; display: none; }
     @media (max-width: 768px) {
       .contact-section { padding: 130px 24px 60px; grid-template-columns: 1fr; gap: 60px; }
     }
@@ -536,7 +536,7 @@
 <body>
 
   <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+    <a href="/" class="logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
       <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
@@ -553,7 +553,6 @@
           <a href="use-cases.html" class="dropdown-link">Use Cases</a>
         </div>
       </div>
-      <a href="vorgehen.html" class="nav-link">Vorgehen</a>
       <a href="blog/index.html" class="nav-link">Blog</a>
       <a href="kontakt.html" class="nav-link active">Kontakt</a>
       <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
@@ -612,7 +611,7 @@
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+        <a href="/" class="footer-logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
         <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
@@ -624,7 +623,6 @@
         <a href="individualsoftware.html">Individualsoftware</a>
         <a href="use-cases.html">Use Cases</a>
         <a href="eu-ai-act.html">EU AI Act</a>
-        <a href="vorgehen.html">Vorgehen</a>
         <a href="blog/index.html">Blog</a>
         <a href="faq.html">FAQ</a>
         <a href="kontakt.html">Kontakt</a>

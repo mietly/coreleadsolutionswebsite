@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Corelead GmbH | Informationssicherheit und Software aus München</title>
+  <meta name="description" content="Informationssicherheit scheitert selten am Wissen, sondern an der Organisation. Die Corelead GmbH aus München liefert dafür Software und Führungserfahrung.">
+  <link rel="canonical" href="https://corelead.org/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corelead">
+  <meta property="og:title" content="Corelead GmbH | Informationssicherheit und Software aus München">
+  <meta property="og:description" content="Informationssicherheit scheitert selten am Wissen, sondern an der Organisation. Die Corelead GmbH aus München liefert dafür Software und Führungserfahrung.">
+  <meta property="og:url" content="https://corelead.org/">
+  <meta property="og:image" content="https://corelead.org/og-image.png">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Corelead GmbH | Informationssicherheit und Software aus München">
+  <meta name="twitter:description" content="Informationssicherheit scheitert selten am Wissen, sondern an der Organisation. Die Corelead GmbH aus München liefert dafür Software und Führungserfahrung.">
+  <meta name="twitter:image" content="https://corelead.org/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+
+    /* ═══ Variante A: Register ═══
+       Bild: ein Prüfvermerk auf warmem Aktenpapier. Gegliedert durch Haarlinien
+       und eine laufende Nummer, nicht durch Kästen. Bebas trägt die Ordnung
+       (Nummern, Namen), Manrope trägt die Sprache. */
+
+    :root {
+      --paper:   #fbfaf7;  --paper:   oklch(0.985 0.004 85);
+      --paper-2: #f5f2ec;  --paper-2: oklch(0.963 0.009 85);
+      --ink:     #1f1915;  --ink:     oklch(0.220 0.012 60);   /* 16.7:1 */
+      --ink-2:   #534c46;  --ink-2:   oklch(0.420 0.013 60);   /*  8.1:1 */
+      --ink-3:   #6a635e;  --ink-3:   oklch(0.505 0.011 60);   /*  5.3:1 */
+      --rule:    #d9d3ce;  --rule:    oklch(0.870 0.009 60);
+      --seal:    #9c3028;  --seal:    oklch(0.470 0.145 28);   /*  7.0:1 */
+      --seal-dp: #7d1c17;  --seal-dp: oklch(0.390 0.132 28);   /*  9.8:1 */
+      --display: 'Bebas Neue', 'Arial Narrow', sans-serif;
+      --body:    'Manrope', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    body {
+      font-family: var(--body);
+      font-size: 17px; line-height: 1.6;
+      color: var(--ink-2); background: var(--paper);
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: var(--seal); color: var(--paper); }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--seal); outline-offset: 3px; }
+
+    .sheet { max-width: 1060px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); }
+
+    /* Die Linie ist das Gliederungsmittel, nicht der Kasten. */
+    .rule-hair  { border-top: 1px solid var(--rule); }
+    .rule-heavy { border-top: 2px solid var(--ink); }
+
+    /* ── Kopf ── */
+    .masthead { padding: clamp(30px, 5vw, 52px) 0 clamp(26px, 4vw, 40px); }
+    .masthead img { height: 27px; width: auto; display: block; }
+    .masthead .place {
+      font-family: var(--display); font-size: 15px; letter-spacing: 4px;
+      color: var(--ink-3); margin-top: 12px;
+    }
+
+    .lede {
+      font-size: clamp(21px, 2.5vw, 31px); font-weight: 500; line-height: 1.36;
+      letter-spacing: -0.25px; color: var(--ink); max-width: 22ch;
+      padding: clamp(26px, 3.5vw, 40px) 0 clamp(30px, 4vw, 46px);
+      max-width: 34ch;
+    }
+    .lede b { font-weight: 500; color: var(--seal); }
+
+    /* ── Register: Nummernspalte links, Inhalt rechts ── */
+    .entry {
+      display: grid; grid-template-columns: clamp(74px, 9vw, 122px) 1fr;
+      gap: clamp(18px, 3vw, 44px);
+      padding: clamp(26px, 3.5vw, 44px) 0;
+    }
+    .entry-no {
+      font-family: var(--display); line-height: 0.82; letter-spacing: 1px;
+      font-size: clamp(40px, 5.5vw, 70px); color: var(--rule);
+    }
+    .entry--lead .entry-no { color: var(--seal); }
+
+    .entry h2 {
+      font-family: var(--display); font-weight: 400; letter-spacing: 1.4px;
+      line-height: 0.92; color: var(--ink);
+      font-size: clamp(34px, 4.6vw, 62px); margin-bottom: 14px;
+    }
+    .entry h3 {
+      font-family: var(--display); font-weight: 400; letter-spacing: 1.2px;
+      line-height: 0.95; color: var(--ink);
+      font-size: clamp(26px, 2.9vw, 37px); margin-bottom: 11px;
+    }
+    .entry p { max-width: 64ch; }
+    .entry p + p { margin-top: 10px; }
+    .entry--lead p { font-size: 18px; }
+    .entry--lead .kicker {
+      display: block; font-family: var(--display); font-size: 14px;
+      letter-spacing: 4.5px; color: var(--seal); margin-bottom: 7px;
+    }
+
+    /* Die beiden kleineren Einträge teilen eine Zeile, bleiben aber im Raster. */
+    .entry--pair { grid-template-columns: clamp(74px, 9vw, 122px) 1fr 1fr; }
+    @media (max-width: 900px) { .entry--pair { grid-template-columns: clamp(74px,9vw,122px) 1fr; gap: 18px clamp(18px,3vw,44px); }
+      .entry--pair > div:last-child { grid-column: 2; padding-top: 26px; border-top: 1px solid var(--rule); } }
+
+    /* ── Aktionen ── */
+    .stamp {
+      display: inline-block; margin-top: 20px; padding: 13px 28px;
+      font-family: var(--display); font-size: 19px; letter-spacing: 2.6px;
+      background: var(--seal); color: var(--paper); text-decoration: none;
+      transition: background 0.18s ease;
+    }
+    .stamp:hover, .stamp:focus-visible { background: var(--seal-dp); }
+    .lnk {
+      display: inline-block; margin-top: 16px;
+      font-family: var(--display); font-size: 17px; letter-spacing: 2.4px;
+      color: var(--seal); text-decoration: none;
+      border-bottom: 2px solid var(--seal); padding-bottom: 2px;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+    .lnk:hover, .lnk:focus-visible { color: var(--seal-dp); border-color: var(--seal-dp); }
+    .vermerk { margin-top: 13px; font-size: 14px; line-height: 1.5; color: var(--ink-3); max-width: 58ch; }
+
+    /* ── Person ── */
+    .person { display: grid; grid-template-columns: 148px 1fr; gap: clamp(20px, 3vw, 40px);
+              align-items: start; padding: clamp(28px, 4vw, 48px) 0; }
+    .person h2 {
+      font-family: var(--display); font-weight: 400; letter-spacing: 1.4px;
+      line-height: 0.92; color: var(--ink); font-size: clamp(30px, 3.4vw, 42px); margin-bottom: 12px;
+    }
+    .person p { max-width: 62ch; }
+    .person p + p { margin-top: 9px; }
+    /* Platzhalter: <img src="david-oberholzner.jpg" alt="David Oberholzner"> hier einsetzen */
+    .portrait { width: 148px; height: 185px; background: var(--paper-2); border: 1px solid var(--rule);
+      display: flex; align-items: flex-end; justify-content: center; padding-bottom: 12px;
+      font-family: var(--display); font-size: 13px; letter-spacing: 2.5px; color: var(--ink-3); }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shelf { display: flex; gap: 16px; margin-top: 22px; flex-wrap: wrap; }
+    .vol { width: 72px; }
+    /* Platzhalter: <img src="cover-…jpg" alt="…"> hier einsetzen */
+    .vol-cover { width: 72px; height: 102px; background: var(--paper-2); border: 1px solid var(--rule);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-size: 11px; letter-spacing: 1.6px; color: var(--ink-3); }
+    .vol-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .vol span { display: block; margin-top: 7px; font-size: 12.5px; line-height: 1.35; color: var(--ink-3); }
+
+    /* ── Kontakt ── */
+    .contact { padding: clamp(30px, 4vw, 50px) 0 clamp(34px, 4.5vw, 56px); }
+    .contact h2 {
+      font-family: var(--display); font-weight: 400; letter-spacing: 4px;
+      color: var(--ink); font-size: clamp(30px, 3.4vw, 42px); margin-bottom: 12px;
+    }
+    .contact p { max-width: 62ch; }
+    .mail {
+      display: inline-block; margin-top: 18px;
+      font-size: clamp(19px, 2.1vw, 25px); font-weight: 600; color: var(--seal);
+      text-decoration: none; border-bottom: 2px solid var(--seal); padding-bottom: 3px;
+      word-break: break-word; transition: color 0.18s ease, border-color 0.18s ease;
+    }
+    .mail:hover, .mail:focus-visible { color: var(--seal-dp); border-color: var(--seal-dp); }
+    .contact .where { margin-top: 18px; font-size: 15px; color: var(--ink-3); }
+
+    /* ── Fuß ── */
+    footer { padding: 22px 0 34px; }
+    .colophon { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; align-items: baseline; }
+    .colophon nav { display: flex; flex-wrap: wrap; gap: 22px; }
+    .colophon a { font-size: 15px; font-weight: 600; color: var(--ink-2); text-decoration: none;
+      border-bottom: 1px solid transparent; padding-bottom: 2px; }
+    .colophon a:hover, .colophon a:focus-visible { color: var(--seal); border-color: var(--seal); }
+    .colophon small { font-size: 14px; color: var(--ink-3); }
+
+    @media (max-width: 640px) {
+      .entry, .person { grid-template-columns: 1fr; gap: 10px; }
+      .entry-no { font-size: 36px; }
+      .lede { max-width: none; }
+      .stamp { display: block; text-align: center; }
+      .colophon { flex-direction: column; }
+    }
+
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Corelead GmbH",
+  "url": "https://corelead.org/",
+  "logo": "https://corelead.org/logo-corelead-dark.svg",
+  "description": "Informationssicherheit scheitert selten am Wissen, sondern an der Organisation. Die Corelead GmbH aus München liefert dafür Software und Führungserfahrung.",
+  "email": "hello@corelead.solutions",
+  "address": { "@type": "PostalAddress", "addressLocality": "München", "addressCountry": "DE" },
+  "sameAs": ["https://www.compliantdesk.de"]
+}
+  </script>
+</head>
+<body>
+
+  <div class="sheet">
+
+    <header class="masthead">
+      <img src="logo-corelead-dark.svg" alt="Corelead">
+      <div class="place">München</div>
+    </header>
+
+    <p class="lede">Informationssicherheit scheitert selten am Wissen, sondern <b>an der Organisation</b>. Die Corelead GmbH liefert dafür Software und Führungserfahrung.</p>
+
+    <main>
+
+      <section class="entry entry--lead rule-heavy">
+        <div class="entry-no">01</div>
+        <div>
+          <span class="kicker">Unser Produkt</span>
+          <h2>CompliantDesk</h2>
+          <p>GRC- und ISMS-Software für ISO 27001, NIS2, CRA und DSGVO. Richtlinien, Risiken, Maßnahmen und Nachweise liegen an einer Stelle, mit benannter Zuständigkeit je Aufgabe und nachvollziehbarem Stand.</p>
+          <p>Sie behalten die Verantwortung für Ihr Managementsystem. Wir liefern das Werkzeug, in dem es entsteht.</p>
+          <a class="stamp" href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk ansehen</a>
+          <p class="vermerk">Von einem qualifizierten ISO-27001-Auditor unabhängig auf Konformität bewertet (keine Zertifizierung).</p>
+        </div>
+      </section>
+
+      <section class="entry entry--pair rule-hair">
+        <div class="entry-no">02<br>03</div>
+        <div>
+          <h3>Interim IT-Leitung</h3>
+          <p>Erfahrene IT-Führung auf Zeit, bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat, klarer Zuständigkeit und geplanter Übergabe.</p>
+          <a class="lnk" href="interim-it-leitung.html">Mandat ansehen</a>
+        </div>
+        <div>
+          <h3>KI-gestützte Automatisierung</h3>
+          <p>Wiederkehrende Abläufe dort automatisieren, wo sie spürbar Zeit kosten: Unterlagen auswerten, Vorgänge vorbereiten, Berichte erzeugen. Jeder Ablauf bekommt eine definierte Datenhaltung und eine Freigabe, bevor ein Ergebnis das Haus verlässt.</p>
+          <a class="lnk" href="#kontakt">Anwendungsfall besprechen</a>
+        </div>
+      </section>
+
+      <section class="person rule-hair">
+        <!-- Portrait: Platzhalter durch <img src="david-oberholzner.jpg" alt="David Oberholzner"> ersetzen -->
+        <div class="portrait">Foto folgt</div>
+        <div>
+          <h2>David Oberholzner</h2>
+          <p>Geschäftsführer der Corelead GmbH, über 15 Jahre IT-Leitung im Enterprise-Umfeld.</p>
+          <p>Autor von „NIS2 Kompakt" und „Compliance ohne Excel-Chaos".</p>
+          <div class="shelf">
+            <!-- Cover: Platzhalter durch <img src="cover-nis2-kompakt.jpg" alt="NIS2 Kompakt"> ersetzen -->
+            <div class="vol"><div class="vol-cover">Cover</div><span>NIS2 Kompakt</span></div>
+            <!-- Cover: Platzhalter durch <img src="cover-compliance-ohne-excel-chaos.jpg" alt="Compliance ohne Excel-Chaos"> ersetzen -->
+            <div class="vol"><div class="vol-cover">Cover</div><span>Compliance ohne Excel-Chaos</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact rule-hair" id="kontakt">
+        <h2>Kontakt</h2>
+        <p>Schreiben Sie uns, worum es geht. Wir melden uns und sagen Ihnen ehrlich, ob wir der richtige Ansprechpartner sind.</p>
+        <a class="mail" href="mailto:hello@corelead.solutions">hello@corelead.solutions</a>
+        <p class="where">Corelead GmbH, München, Deutschland</p>
+      </section>
+
+    </main>
+
+    <footer class="rule-hair">
+      <div class="colophon">
+        <nav>
+          <a href="blog/index.html">Blog</a>
+          <a href="impressum.html">Impressum</a>
+          <a href="datenschutz.html">Datenschutz</a>
+        </nav>
+        <small>&copy; <span id="year">2026</span> Corelead GmbH</small>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

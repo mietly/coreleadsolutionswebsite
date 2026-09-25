@@ -3,19 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CISO as a Service | Corelead München</title>
-  <meta name="description" content="Externe Security-Verantwortung für NIS2-pflichtige Unternehmen ohne eigenen Security-Officer, 2 bis 3 Tage im Monat.">
-  <link rel="canonical" href="https://corelead.org/ciso-as-a-service.html">
-  <meta property="og:type" content="website">
+  <title>n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen | Corelead Blog</title>
+  <meta name="description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
+  <link rel="canonical" href="https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html">
+  <meta property="og:type" content="article">
   <meta property="og:site_name" content="Corelead">
-  <meta property="og:title" content="CISO as a Service | Corelead München">
-  <meta property="og:description" content="Externe Security-Verantwortung für NIS2-pflichtige Unternehmen ohne eigenen Security-Officer, 2 bis 3 Tage im Monat.">
-  <meta property="og:url" content="https://corelead.org/ciso-as-a-service.html">
+  <meta property="og:title" content="n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen">
+  <meta property="og:description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
+  <meta property="og:url" content="https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html">
   <meta property="og:image" content="https://corelead.org/og-image.png">
   <meta property="og:locale" content="de_DE">
+  <meta property="article:published_time" content="2026-06-05">
+  <meta property="article:author" content="David Oberholzner">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="CISO as a Service | Corelead München">
-  <meta name="twitter:description" content="Externe Security-Verantwortung für NIS2-pflichtige Unternehmen ohne eigenen Security-Officer, 2 bis 3 Tage im Monat.">
+  <meta name="twitter:title" content="n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen">
+  <meta name="twitter:description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
   <meta name="twitter:image" content="https://corelead.org/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,16 +25,16 @@
   <style>
 
     :root {
-      --bg:           #0a0a0a;
-      --bg-alt:       #0f0f0f;
-      --bg-card:      rgba(255,255,255,0.018);
-      --text:         rgba(255,255,255,0.95);
-      --text-soft:    rgba(255,255,255,0.65);
-      --text-dim:     rgba(255,255,255,0.45);
-      --text-faint:   rgba(255,255,255,0.22);
-      --text-ghost:   rgba(255,255,255,0.07);
-      --border:       rgba(255,255,255,0.07);
-      --border-hover: rgba(255,255,255,0.16);
+      --bg:           #fdfdfd;
+      --bg-alt:       #f6f6f6;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #1a1a1a;
+      --text-soft:    #3a3a3a;
+      --text-dim:     #444444;
+      --text-faint:   #555555;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.10);
+      --border-hover: rgba(10,10,10,0.22);
       --display:      'Bebas Neue', sans-serif;
       --body:         'Manrope', system-ui, sans-serif;
     }
@@ -48,7 +50,7 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    ::selection { background: rgba(255,255,255,0.16); color: #fff; }
+    ::selection { background: rgba(10,10,10,0.14); color: #101010; }
 
     .wrap { max-width: 1180px; margin: 0 auto; }
 
@@ -96,7 +98,7 @@
     }
     header.scrolled {
       padding: 15px 48px;
-      background: rgba(10,10,10,0.86);
+      background: rgba(253,253,253,0.90);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
       border-bottom-color: var(--border);
@@ -111,7 +113,7 @@
       font-family: var(--body);
       font-size: 10.5px;
       font-weight: 600;
-      color: rgba(255,255,255,0.58);
+      color: #4a4a4a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2.1px;
@@ -156,7 +158,7 @@
       transform: translateX(-50%) translateY(6px);
       min-width: 240px;
       padding: 10px;
-      background: rgba(10,10,10,0.97);
+      background: rgba(253,253,253,0.98);
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -177,15 +179,15 @@
       padding: 11px 14px;
       font-size: 12px;
       font-weight: 500;
-      color: rgba(255,255,255,0.62);
+      color: #444444;
       text-decoration: none;
       letter-spacing: 0.2px;
       border-radius: 2px;
       transition: background 0.25s ease, color 0.25s ease;
       white-space: nowrap;
     }
-    .dropdown-link:hover  { background: rgba(255,255,255,0.05); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
 
     .nav-cta {
       font-family: var(--body);
@@ -265,7 +267,7 @@
     }
     .btn-primary:hover { color: var(--text); }
     .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(255,255,255,0.24); }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
     .btn-ghost::before {
       content: '';
       position: absolute;
@@ -293,7 +295,7 @@
       bottom: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.12), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
     }
     .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
     .page-hero h1 {
@@ -331,7 +333,7 @@
       top: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.10), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
     }
     .section-head { max-width: 760px; margin-bottom: 64px; }
     .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -369,7 +371,7 @@
       top: 50%; left: 50%;
       transform: translate(-50%,-50%);
       width: 680px; height: 680px;
-      background: radial-gradient(circle, rgba(255,255,255,0.028) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
       pointer-events: none;
     }
     .cta-final h2 {
@@ -488,7 +490,7 @@
     /* ── Problem/Feature cards (3-col numbered) ── */
     .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .why-card { background: var(--bg); padding: 44px 36px; transition: background 0.4s ease; }
-    .why-card:hover { background: rgba(255,255,255,0.02); }
+    .why-card:hover { background: rgba(10,10,10,0.028); }
     .why-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; }
     .why-card h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
     .why-card p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
@@ -501,9 +503,9 @@
     /* ── Use-case cards (up to 4/row) ── */
     .steps { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .step { background: var(--bg); padding: 36px 28px 40px; position: relative; transition: background 0.4s ease; }
-    .step:hover { background: rgba(255,255,255,0.02); }
+    .step:hover { background: rgba(10,10,10,0.028); }
     .step-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; transition: color 0.4s ease; }
-    .step:hover .step-num { color: rgba(255,255,255,0.22); }
+    .step:hover .step-num { color: rgba(10,10,10,0.28); }
     .step h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 10px; letter-spacing: 0.2px; }
     .step p { font-size: 12.5px; color: var(--text-dim); line-height: 1.7; }
 
@@ -552,250 +554,278 @@
     }
 
 
+    /* ── Blog grid ── */
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .blog-card {
+      background: var(--bg); padding: 36px 32px; display: flex; flex-direction: column;
+      min-height: 300px; text-decoration: none; transition: background 0.4s ease;
+      position: relative; overflow: hidden;
+    }
+    .blog-card:hover { background: rgba(10,10,10,0.028); }
+    .blog-card-cat { font-size: 9.5px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 18px; }
+    .blog-card h3, .blog-card h2 {
+      font-family: var(--display); font-weight: 400; font-size: 21px; letter-spacing: 0.5px;
+      line-height: 1.2; color: var(--text); margin-bottom: 14px;
+    }
+    .blog-card p { font-size: 13px; color: var(--text-dim); line-height: 1.75; margin-bottom: 20px; flex-grow: 1; }
+    .blog-card-meta {
+      display: flex; gap: 14px; font-size: 10.5px; color: var(--text-faint);
+      letter-spacing: 0.5px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border);
+    }
+    .blog-card-arrow {
+      position: absolute; top: 32px; right: 28px; color: var(--text-faint);
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    .blog-card:hover .blog-card-arrow { color: var(--text); transform: translate(3px,-3px); }
+
+    @media (max-width: 980px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
+
+    /* ── Article ── */
+    .article-hero { padding: 168px 48px 50px; max-width: 780px; margin: 0 auto; text-align: left; }
+    .article-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
+    .article-hero h1 {
+      font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4.6vw, 52px);
+      letter-spacing: 1px; line-height: 1.08; color: var(--text);
+      opacity: 0; animation: fadeInUp 1s 0.3s forwards;
+    }
+    .article-meta-row {
+      display: flex; gap: 20px; flex-wrap: wrap; font-size: 11px; color: var(--text-faint);
+      letter-spacing: 1px; text-transform: uppercase; margin-top: 26px;
+      opacity: 0; animation: fadeInUp 1s 0.5s forwards;
+    }
+    .article-body { max-width: 720px; margin: 0 auto; padding: 10px 48px 70px; }
+    .article-body h2 {
+      font-family: var(--display); font-weight: 400; font-size: clamp(24px, 3vw, 32px);
+      letter-spacing: 0.5px; color: var(--text); margin: 56px 0 20px; line-height: 1.15;
+    }
+    .article-body h3 { font-family: var(--body); font-size: 18px; font-weight: 600; color: var(--text); margin: 36px 0 14px; }
+    .article-body p { font-size: 15.5px; color: var(--text-soft); line-height: 1.95; margin-bottom: 20px; }
+    .article-body ul, .article-body ol { margin: 0 0 24px 22px; }
+    .article-body li { font-size: 15.5px; color: var(--text-soft); line-height: 1.9; margin-bottom: 10px; }
+    .article-body strong { color: #1f1f1f; font-weight: 600; }
+    .article-body a { color: #262626; border-bottom: 1px solid rgba(10,10,10,0.325); text-decoration: none; transition: all 0.3s; }
+    .article-body a:hover { color: #101010; border-bottom-color: #101010; }
+    .article-body blockquote {
+      border-left: 2px solid var(--border-hover); padding-left: 24px; margin: 36px 0;
+      font-family: var(--display); font-size: 21px; font-weight: 400; letter-spacing: 0.3px;
+      color: #333333; line-height: 1.5;
+    }
+    .article-note {
+      font-size: 12.5px; color: var(--text-faint); line-height: 1.7;
+      padding-left: 16px; border-left: 1px solid var(--border); margin: 40px 0;
+    }
+
+    .author-box {
+      display: flex; gap: 18px; align-items: center; max-width: 720px; margin: 56px auto 0;
+      padding: 26px 30px; border: 1px solid var(--border);
+    }
+    .author-avatar {
+      width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border-hover);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-size: 17px; color: var(--text-dim); flex-shrink: 0;
+    }
+    .author-info .name { font-size: 13.5px; font-weight: 600; color: var(--text); }
+    .author-info .role { font-size: 11.5px; color: var(--text-faint); margin-top: 2px; }
+
+    .article-cta {
+      max-width: 720px; margin: 40px auto 0;
+      border: 1px solid rgba(10,10,10,0.117); background: rgba(10,10,10,0.032);
+      padding: 40px 44px; position: relative; overflow: hidden;
+    }
+    .article-cta::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(10,10,10,0.16), transparent); }
+    .article-cta h3 { font-family: var(--display); font-weight: 400; font-size: 22px; letter-spacing: 0.5px; color: var(--text); margin-bottom: 12px; }
+    .article-cta p { font-size: 13.5px; color: var(--text-dim); line-height: 1.8; margin-bottom: 24px; max-width: 560px; }
+    .article-cta .hero-actions { justify-content: flex-start; animation: none; opacity: 1; }
+
+    .related-heading { max-width: 720px; margin: 70px auto 24px; }
+    .related-heading span { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 4px; color: var(--text-faint); }
+
+    @media (max-width: 768px) {
+      .article-hero { padding: 130px 24px 40px; }
+      .article-body { padding: 10px 24px 50px; }
+      .author-box { flex-direction: column; align-items: flex-start; margin: 40px 24px 0; }
+      .article-cta { margin: 32px 24px 0; padding: 32px 26px; }
+      .related-heading { margin: 50px 24px 20px; }
+    }
+
   </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "CISO as a Service",
-  "description": "Externe Security-Verantwortung für NIS2-pflichtige Unternehmen ohne eigenen Security-Officer, 2 bis 3 Tage im Monat.",
-  "provider": {
+  "@type": "Article",
+  "headline": "n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen",
+  "description": "n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.",
+  "author": {
+    "@type": "Person",
+    "name": "David Oberholzner"
+  },
+  "publisher": {
     "@type": "Organization",
     "name": "Corelead GmbH",
-    "url": "https://corelead.org/"
-  },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Deutschland"
-  },
-  "url": "https://corelead.org/ciso-as-a-service.html"
-}
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Was macht ein CISO as a Service konkret?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Steuerung Ihrer Informationssicherheit: Management-Reports, Maßnahmenverfolgung, Risikobewertung und Ansprechpartner für Audits und Kundenanfragen, im vereinbarten monatlichen Umfang."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Ersetzt das eine interne Sicherheitsfunktion vollständig?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Bei kleineren Organisationen häufig ja, bei größeren eher als Ergänzung zu einem internen IT-Team, das die operative Umsetzung übernimmt."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie viel Zeit ist realistisch pro Monat nötig?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In der Praxis meist 2 bis 3 Tage, abhängig von Unternehmensgröße, Risikoprofil und laufenden Projekten."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Übernimmt Corelead auch die Meldung an Behörden?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Wir unterstützen bei der Vorbereitung und Einordnung, die rechtsverbindliche Meldung bleibt Aufgabe der Geschäftsführung beziehungsweise der zuständigen internen Stelle."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Was passiert bei einem Sicherheitsvorfall?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Wir unterstützen bei Einordnung, Kommunikation und Nachbereitung. Die technische Vorfallsbearbeitung selbst ist nicht automatisch Teil des Leistungsumfangs und wird bei Bedarf gesondert vereinbart."
-      }
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://corelead.org/logo-corelead-dark.svg"
     }
-  ]
+  },
+  "datePublished": "2026-06-05",
+  "dateModified": "2026-06-05",
+  "mainEntityOfPage": "https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html",
+  "image": "https://corelead.org/og-image.png"
 }
   </script>
 </head>
 <body>
 
   <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+    <a href="../" class="logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
       <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
-      <a href="informationssicherheit.html" class="nav-link">Informationssicherheit</a>
+      <a href="../interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
+      <a href="../informationssicherheit.html" class="nav-link">Informationssicherheit</a>
       <div class="nav-item has-dropdown">
         <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
           Automatisierung
           <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="dropdown-panel">
-          <a href="ki-agenten.html" class="dropdown-link">KI-Agenten</a>
-          <a href="workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
-          <a href="individualsoftware.html" class="dropdown-link">Individualsoftware</a>
-          <a href="use-cases.html" class="dropdown-link">Use Cases</a>
+          <a href="../ki-agenten.html" class="dropdown-link">KI-Agenten</a>
+          <a href="../workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
+          <a href="../individualsoftware.html" class="dropdown-link">Individualsoftware</a>
+          <a href="../use-cases.html" class="dropdown-link">Use Cases</a>
         </div>
       </div>
-      <a href="vorgehen.html" class="nav-link">Vorgehen</a>
-      <a href="blog/index.html" class="nav-link">Blog</a>
-      <a href="kontakt.html" class="nav-link">Kontakt</a>
-      <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
+      <a href="../blog/index.html" class="nav-link active">Blog</a>
+      <a href="../kontakt.html" class="nav-link">Kontakt</a>
+      <a href="../kontakt.html" class="nav-cta">Projekt besprechen</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </header>
 
-  <section class="page-hero">
-    <span class="eyebrow reveal visible">Informationssicherheit</span>
-    <h1>CISO as a Service</h1>
-    <p>Externe Security-Verantwortung, 2 bis 3 Tage im Monat, statt einer eigenen Vollzeitstelle. Für Unternehmen mit NIS2-Pflichten ohne eigenen Security-Officer.</p>
+  <section class="article-hero">
+    <span class="eyebrow">KI-Automatisierung</span>
+    <h1>n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen</h1>
+    <div class="article-meta-row">
+      <span>David Oberholzner</span>
+      <span>5. Juni 2026</span>
+      <span>5 Min. Lesezeit</span>
+    </div>
+  </section>
+
+  <div class="article-body reveal">
+    <p>„Sollen wir n8n oder Power Automate nehmen?" ist meist die erste Frage in Automatisierungsprojekten, und fast immer die falsche erste Frage. Die Tool-Wahl folgt aus der Analyse, nicht umgekehrt. Wer sie vorschnell trifft, baut häufig auf der falschen Grundlage.</p>
+
+    <h2>Die drei Optionen im Überblick</h2>
+    <p><strong>n8n</strong> ist eine Open-Source-Automatisierungsplattform mit sehr breiter Integrationsbasis. Self-Hosting ist möglich, was volle Datenhoheit bedeutet: Die Workflow-Engine läuft auf einer selbst kontrollierten Infrastruktur, Daten verlassen diese Umgebung nur dort, wo es explizit vorgesehen ist. Das macht n8n besonders attraktiv, wenn Datenhoheit und Flexibilität im Vordergrund stehen.</p>
+    <p><strong>Power Automate</strong> ist Microsofts natives Automatisierungstool und spielt seine Stärken dort aus, wo ein Unternehmen bereits stark in die Microsoft-365-Welt eingebettet ist. Die Anbindung an Teams, Outlook und SharePoint ist unmittelbar, Lizenzierung und Governance lassen sich oft an bestehende M365-Strukturen anschließen.</p>
+    <p><strong>Individueller Code</strong>, etwa in Node oder Python, kommt dort ins Spiel, wo Standardplattformen an ihre Grenzen stoßen: sehr spezifische Geschäftslogik, hohe Performance-Anforderungen oder Integrationen, für die es keinen fertigen Konnektor gibt.</p>
+
+    <h2>Die eigentlichen Entscheidungskriterien</h2>
+    <p>Statt mit der Tool-Frage zu starten, lohnt sich der Blick auf fünf Kriterien:</p>
+    <ul>
+      <li><strong>Datenhoheit.</strong> Wie kritisch ist es, dass Daten eine bestimmte Umgebung nicht verlassen? Das spricht oft für self-hosted n8n.</li>
+      <li><strong>M365-Einbettung.</strong> Wie stark ist der Arbeitsalltag bereits in Microsoft 365 organisiert? Das spricht oft für Power Automate.</li>
+      <li><strong>Komplexität der Logik.</strong> Reicht eine visuelle Workflow-Engine, oder braucht es Code-Ebene für Sonderfälle?</li>
+      <li><strong>Langfristige Betreuung.</strong> Wer wartet das System in zwei Jahren, wenn die ursprünglich zuständige Person nicht mehr verfügbar ist?</li>
+      <li><strong>Sicherheitsanforderungen.</strong> Wie sieht das nötige Berechtigungskonzept aus, wie werden Zugangsdaten verwaltet, wie wird protokolliert?</li>
+    </ul>
+
+    <blockquote>Das größte Risiko liegt selten im gewählten Tool. Es liegt in dem, was um das Tool herum fehlt.</blockquote>
+
+    <h2>Eine grobe Orientierung</h2>
+    <p>Als erste Einordnung, ohne Anspruch auf Allgemeingültigkeit: Wer Datenhoheit und Self-Hosting priorisiert, landet häufig bei n8n. Wer stark in Microsoft 365 arbeitet und Automatisierung eng an Teams, Outlook und SharePoint anbinden will, ist mit Power Automate oft schneller am Ziel. Wer eine sehr spezifische Logik braucht, für die es in keiner Plattform einen passenden Baustein gibt, kommt an individuellem Code selten vorbei. In der Praxis ist auch eine Kombination üblich: Power Automate für M365-nahe Abläufe, n8n für alles, was mehr Flexibilität braucht.</p>
+
+    <h2>Das eigentliche Risiko: fehlende Absicherung</h2>
+    <p>Ob n8n, Power Automate oder Eigenbau: Alle drei Optionen können sicher oder unsicher betrieben werden. Die typischen Probleme sind toolunabhängig: API-Keys im Klartext statt in einem Secrets-Management, Workflows mit Vollzugriff statt einem abgestuften Berechtigungskonzept, keine Protokollierung, die im Ernstfall zeigt, was ein Workflow wann getan hat.</p>
+    <p>Ein Beispiel aus der Praxis, hier bewusst generisch beschrieben: Ein Unternehmen automatisiert die Übergabe von Rechnungsdaten an die Buchhaltungssoftware. Der Workflow funktioniert zuverlässig, technisch ist alles sauber gelöst. Erst bei genauerem Hinsehen zeigt sich, dass die Zugangsdaten zur Buchhaltungssoftware direkt im Workflow hinterlegt sind, für jeden mit Zugriff auf die Automatisierungsplattform einsehbar. Das ist unabhängig vom verwendeten Tool ein Risiko, das behoben werden muss, bevor der Workflow produktiv geht. Wäre an dieser Stelle von Anfang an ein Secrets-Management eingeplant gewesen, hätte sich der Nachbesserungsaufwand kurz vor dem Go-Live vollständig vermeiden lassen.</p>
+
+    <h2>Wie wir vorgehen</h2>
+    <p>Wir wählen die Plattform am Ende der Analysephase, nicht am Anfang. Erst wenn Prozess, Datenquellen, Rollen und Sicherheitsanforderungen klar sind, ergibt sich, ob n8n, Power Automate oder individueller Code die passende Grundlage ist. Unabhängig von der Wahl gehören für uns ein Berechtigungskonzept je Workflow, Secrets-Management statt Klartext-Zugangsdaten und vollständiges Logging jeder Ausführung zum Standardumfang, nicht zur Zusatzleistung.</p>
+    <p>Genauso wichtig wie die Einführung ist der Betrieb danach. Ein Workflow, der niemandem mehr gehört, sobald das Projekt abgeschlossen ist, wird über die Zeit zum Risiko: Integrationen ändern sich, Zugangsdaten laufen ab, Schnittstellen werden von den Anbietern angepasst. Wartung, Monitoring und regelmäßige Security-Checks gehören deshalb für uns zur Automatisierung dazu, nicht als optionale Zusatzbuchung danach.</p>
+    <p>Mehr zu unserem Ansatz für Workflow-Automatisierung, inklusive der typischen Integrationen in M365, CRM und Buchhaltungssysteme, finden Sie auf der Seite <a href="../workflow-automatisierung.html">Workflow-Automatisierung</a>.</p>
+
+    <h2>Eine kurze Sicherheitscheckliste, unabhängig vom Tool</h2>
+    <p>Bevor ein Workflow produktiv geht, lohnt sich unabhängig von der gewählten Plattform ein kurzer Check:</p>
+    <ul>
+      <li>Sind alle Zugangsdaten in einem Secrets-Management hinterlegt, nicht im Klartext im Workflow selbst?</li>
+      <li>Hat jeder Workflow nur die Berechtigungen, die er tatsächlich braucht, statt eines pauschalen Vollzugriffs?</li>
+      <li>Wird protokolliert, welcher Workflow wann welche Aktion ausgeführt hat?</li>
+      <li>Ist dokumentiert, wer im Unternehmen für Wartung und Weiterentwicklung zuständig ist?</li>
+      <li>Gibt es eine Freigabelogik für Schritte mit größerer Tragweite, etwa Zahlungen oder Datenlöschungen?</li>
+    </ul>
+    <p>Wer diese fünf Punkte mit Ja beantworten kann, hat unabhängig vom gewählten Tool eine solide Grundlage. Wer bei mehreren Punkten ins Zögern kommt, sollte das vor dem nächsten größeren Automatisierungsprojekt nachholen, nicht danach.</p>
+
+    <h2>Fazit</h2>
+    <p>Die Tool-Frage lässt sich meist erst am Ende der Analyse sauber beantworten, nicht am Anfang. Wer stattdessen zuerst ein Tool festlegt und die Prozessanalyse danach ausrichtet, riskiert eine Lösung, die zwar funktioniert, aber an den eigentlichen Anforderungen vorbeigeht, sei es bei Datenhoheit, Sicherheit oder langfristiger Wartbarkeit. Nicht das Tool ist die Leistung, sondern der saubere, dokumentierte Prozess dahinter.</p>
+  </div>
+
+  <div class="author-box reveal">
+    <span class="author-avatar">DO</span>
+    <div class="author-info">
+      <div class="name">David Oberholzner</div>
+      <div class="role">Gründer Corelead GmbH &middot; 15+ Jahre IT-Leitung &middot; Autor „NIS2 Kompakt" &amp; „Compliance ohne Excel-Chaos"</div>
+    </div>
+  </div>
+
+  <div class="wrap" style="max-width:720px;">
+  <div class="article-cta reveal">
+    <h3>Ein Projekt, das dazu passt?</h3>
+    <p>Wir prüfen in einem kurzen Austausch, ob und wie sich Ihr Anwendungsfall sicher automatisieren lässt.</p>
     <div class="hero-actions">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="informationssicherheit.html" class="btn btn-ghost"><span>Informationssicherheit ansehen</span></a>
+      <a href="../kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
+      <a href="../use-cases.html" class="btn btn-ghost"><span>Use Cases ansehen</span></a>
     </div>
-  </section>
+  </div>
+  </div>
 
   <section class="block">
+    <div class="related-heading"><span>Weitere Artikel</span></div>
     <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Ausgangslage</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Verantwortung braucht eine Person.</h2>
-        <p>Die Pflicht bleibt bestehen, auch ohne eigene Sicherheitsfunktion im Haus.</p>
+      <div class="blog-grid reveal">
+        <a href="ki-agenten-eu-ai-act-checkliste.html" class="blog-card">
+        <span class="blog-card-cat">KI-Automatisierung</span>
+        <h3>KI-Agenten im Mittelstand: Warum der EU AI Act kein Blocker ist, sondern eine Checkliste</h3>
+        <p>Der EU AI Act klingt nach Blocker für KI-Projekte. Mit der richtigen Checkliste wird er zur Struktur, nicht zur Bremse.</p>
+        <div class="blog-card-meta"><span>20. Juni 2026</span><span>5 Min. Lesezeit</span></div>
+      </a>
+      <a href="ki-agent-vs-chatbot-vs-workflow.html" class="blog-card">
+        <span class="blog-card-cat">KI-Automatisierung</span>
+        <h3>KI-Agent vs. Chatbot vs. Workflow: Was Ihr Unternehmen wirklich braucht</h3>
+        <p>Drei Begriffe, ein Durcheinander: Chatbot, Workflow und Agent sind nicht dasselbe. Was für welchen Anwendungsfall passt.</p>
+        <div class="blog-card-meta"><span>10. Juli 2026</span><span>5 Min. Lesezeit</span></div>
+      </a>
+      <a href="cra-meldepflichten-2026.html" class="blog-card">
+        <span class="blog-card-cat">Informationssicherheit</span>
+        <h3>CRA-Meldepflichten ab 11. September 2026: Was Hersteller jetzt tun müssen</h3>
+        <p>Der Cyber Resilience Act bringt Meldepflichten für Sicherheitsvorfälle. Was Hersteller jetzt konkret vorbereiten sollten.</p>
+        <div class="blog-card-meta"><span>1. Juli 2026</span><span>6 Min. Lesezeit</span></div>
+      </a>
       </div>
-      <div class="why-grid reveal reveal-delay-1">
-        <div class="why-card">
-          <div class="why-num">01</div>
-          <h3>Vollzeitstelle unwirtschaftlich</h3>
-          <p>Ein eigener CISO lohnt sich für viele Mittelständler schlicht nicht, die Aufgabe bleibt trotzdem bestehen.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-num">02</div>
-          <h3>Verantwortung ohne Ansprechperson</h3>
-          <p>Die Geschäftsführung trägt die Verantwortung, ohne eine Fachperson im Haus zu haben.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-num">03</div>
-          <h3>NIS2-Pflichten laufen weiter</h3>
-          <p>Melde- und Nachweispflichten gelten unabhängig davon, ob jemand intern zuständig ist.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Was Corelead liefert</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Feste Ansprechperson, planbarer Aufwand.</h2>
-      </div>
-      <ul class="sec-list reveal reveal-delay-1">
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Feste Ansprechperson, 2 bis 3 Tage im Monat, planbar statt ad hoc</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Management-Reports für Geschäftsführung und Aufsichtsgremien</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Steuerung offener Maßnahmen aus Audits und Risikoanalysen</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Bewertung von Lieferantenrisiken</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Awareness-Maßnahmen für die Belegschaft</li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Ansprechpartner bei Audits und Kundenanfragen zur Informationssicherheit</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Typische Anwendungsfälle</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Wann sich CISO as a Service lohnt.</h2>
-      </div>
-      <div class="steps reveal reveal-delay-1">
-        <div class="step"><div class="step-num">01</div><h3>Übergangslösung</h3><p>Bis eine interne Sicherheitsfunktion aufgebaut oder besetzt ist.</p></div>
-        <div class="step"><div class="step-num">02</div><h3>Ergänzung für kleine IT-Teams</h3><p>Fachliche Steuerung, ohne die IT-Abteilung zusätzlich zu belasten.</p></div>
-        <div class="step"><div class="step-num">03</div><h3>Vorbereitung auf ein erstes Audit</h3><p>Nachweise und Struktur rechtzeitig vor dem Termin aufstellen.</p></div>
-        <div class="step"><div class="step-num">04</div><h3>Lieferantenrisiko-Bewertung</h3><p>Kritische Dienstleister und Zulieferer systematisch einschätzen.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Vorgehen kompakt</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Vier Schritte, keine Überraschungen.</h2>
-      </div>
-      <div class="vorgehen-strip reveal reveal-delay-1">
-        <div class="vs-item"><span class="vs-num">01 · ANALYSE</span><p>Prozess, Datenquellen, Rollen und Risiken klären.</p></div>
-        <div class="vs-item"><span class="vs-num">02 · PROTOTYP</span><p>Erster funktionsfähiger Ablauf, typischerweise in 2-3 Wochen.</p></div>
-        <div class="vs-item"><span class="vs-num">03 · UMSETZUNG</span><p>Sauberer Ausbau inklusive Sicherheits-Check.</p></div>
-        <div class="vs-item"><span class="vs-num">04 · BETRIEB</span><p>Wartung, Monitoring und Weiterentwicklung.</p></div>
-      </div>
-      <div style="margin-top:32px;">
-        <a href="vorgehen.html" class="pillar-link">Vorgehen im Detail ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Häufige Fragen.</h2>
-      </div>
-      <div class="faq-list reveal reveal-delay-1">
-        <details class="faq-item"><summary>Was macht ein CISO as a Service konkret?</summary><p>Steuerung Ihrer Informationssicherheit: Management-Reports, Maßnahmenverfolgung, Risikobewertung und Ansprechpartner für Audits und Kundenanfragen, im vereinbarten monatlichen Umfang.</p></details>
-        <details class="faq-item"><summary>Ersetzt das eine interne Sicherheitsfunktion vollständig?</summary><p>Bei kleineren Organisationen häufig ja, bei größeren eher als Ergänzung zu einem internen IT-Team, das die operative Umsetzung übernimmt.</p></details>
-        <details class="faq-item"><summary>Wie viel Zeit ist realistisch pro Monat nötig?</summary><p>In der Praxis meist 2 bis 3 Tage, abhängig von Unternehmensgröße, Risikoprofil und laufenden Projekten.</p></details>
-        <details class="faq-item"><summary>Übernimmt Corelead auch die Meldung an Behörden?</summary><p>Wir unterstützen bei der Vorbereitung und Einordnung, die rechtsverbindliche Meldung bleibt Aufgabe der Geschäftsführung beziehungsweise der zuständigen internen Stelle.</p></details>
-        <details class="faq-item"><summary>Was passiert bei einem Sicherheitsvorfall?</summary><p>Wir unterstützen bei Einordnung, Kommunikation und Nachbereitung. Die technische Vorfallsbearbeitung selbst ist nicht automatisch Teil des Leistungsumfangs und wird bei Bedarf gesondert vereinbart.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Weiterlesen</span>
-      </div>
-      <div class="related-row reveal reveal-delay-1">
-        <a href="informationssicherheit.html" class="pillar-link">Informationssicherheit<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="eu-ai-act.html" class="pillar-link">EU AI Act Readiness<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="ki-agenten.html" class="pillar-link">KI-Agenten<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-final">
-    <h2 class="reveal">Niemand im Haus, der für Informationssicherheit zuständig ist?</h2>
-    <p class="reveal reveal-delay-1">Dann lohnt sich ein kurzer Austausch, ob CISO as a Service die passende Lösung ist.</p>
-    <div class="hero-actions reveal reveal-delay-2">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="mailto:hello@corelead.solutions" class="btn btn-ghost"><span>E-Mail schreiben</span></a>
     </div>
   </section>
 
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+        <a href="../" class="footer-logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
         <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
         <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
-        <a href="interim-it-leitung.html">Interim IT-Leitung</a>
-        <a href="informationssicherheit.html">Informationssicherheit</a>
-        <a href="ki-agenten.html">KI-Agenten</a>
-        <a href="workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="individualsoftware.html">Individualsoftware</a>
-        <a href="use-cases.html">Use Cases</a>
-        <a href="eu-ai-act.html">EU AI Act</a>
-        <a href="vorgehen.html">Vorgehen</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="faq.html">FAQ</a>
-        <a href="kontakt.html">Kontakt</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="impressum.html">Impressum</a>
+        <a href="../interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="../informationssicherheit.html">Informationssicherheit</a>
+        <a href="../ki-agenten.html">KI-Agenten</a>
+        <a href="../workflow-automatisierung.html">Workflow-Automatisierung</a>
+        <a href="../individualsoftware.html">Individualsoftware</a>
+        <a href="../use-cases.html">Use Cases</a>
+        <a href="../eu-ai-act.html">EU AI Act</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="../impressum.html">Impressum</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -859,13 +889,6 @@
 
     // Year
     document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <script>
-    // Headline mask reveal (section headers only, page-hero h1 already animates via CSS)
-    (function() {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduce) return;
-    })();
   </script>
 </body>
 </html>

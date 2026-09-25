@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interim IT-Leitung | Corelead München</title>
+  <meta name="description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <link rel="canonical" href="https://corelead.org/interim-it-leitung.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Corelead">
+  <meta property="og:title" content="Interim IT-Leitung | Corelead München">
+  <meta property="og:description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <meta property="og:url" content="https://corelead.org/interim-it-leitung.html">
+  <meta property="og:image" content="https://corelead.org/og-image.png">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Interim IT-Leitung | Corelead München">
+  <meta name="twitter:description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <meta name="twitter:image" content="https://corelead.org/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+
+    :root {
+      --bg:           #ffffff;
+      --bg-alt:       #fafafa;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #0a0a0a;
+      --text-soft:    #3d3d3d;
+      --text-dim:     #4f4f4f;
+      --text-faint:   #6e6e6e;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.13);
+      --border-hover: rgba(10,10,10,0.28);
+      --display:      'Bebas Neue', sans-serif;
+      --body:         'Manrope', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+
+    body {
+      font-family: var(--body);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: rgba(10,10,10,0.14); color: #0a0a0a; }
+
+    .wrap { max-width: 1180px; margin: 0 auto; }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      color: var(--text-faint);
+      margin-bottom: 26px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1),
+                  transform 0.9s cubic-bezier(0.16,1,0.3,1);
+    }
+    .reveal.visible  { opacity: 1; transform: none; }
+    .reveal-delay-1  { transition-delay: 0.08s; }
+    .reveal-delay-2  { transition-delay: 0.16s; }
+    .reveal-delay-3  { transition-delay: 0.24s; }
+    .reveal-delay-4  { transition-delay: 0.32s; }
+    .reveal-delay-5  { transition-delay: 0.40s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after { animation-duration: 0.001s !important; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* ── Header ── */
+    header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 26px 48px;
+      border-bottom: 1px solid transparent;
+      transition: padding 0.4s ease, background 0.4s ease,
+                  backdrop-filter 0.4s ease, border-color 0.4s ease;
+    }
+    header.scrolled {
+      padding: 15px 48px;
+      background: rgba(255,255,255,0.90);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border-bottom-color: var(--border);
+    }
+
+    .logo { display: inline-flex; align-items: center; text-decoration: none; line-height: 1; }
+    .logo img { height: 26px; width: auto; }
+
+    nav { display: flex; gap: 28px; align-items: center; }
+
+    nav a.nav-link, .dropdown-trigger {
+      font-family: var(--body);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #474747;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 2.1px;
+      transition: color 0.3s;
+      position: relative;
+      white-space: nowrap;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    nav a.nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 0; height: 1px;
+      background: var(--text);
+      transition: width 0.3s ease;
+    }
+    nav a.nav-link:hover        { color: var(--text); }
+    nav a.nav-link:hover::after { width: 100%; }
+    nav a.nav-link.active       { color: var(--text); }
+    nav a.nav-link.active::after{ width: 100%; }
+
+    .nav-external { display: inline-flex; align-items: center; gap: 6px; }
+    .nav-external svg { opacity: 0.55; transition: opacity 0.3s, transform 0.3s; }
+    .nav-external:hover svg { opacity: 1; transform: translate(1px,-1px); }
+
+    /* ── Dropdown ── */
+    .nav-item { position: relative; display: flex; align-items: center; }
+    .dropdown-trigger { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; }
+    .dropdown-trigger .chev { transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); flex-shrink: 0; }
+    .nav-item:hover .dropdown-trigger,
+    .nav-item.open .dropdown-trigger,
+    .dropdown-trigger:focus-visible { color: var(--text); }
+    .nav-item:hover .chev, .nav-item.open .chev { transform: rotate(180deg); }
+    .nav-item.current > .dropdown-trigger { color: var(--text); }
+
+    .dropdown-panel {
+      position: absolute;
+      top: calc(100% + 22px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      min-width: 240px;
+      padding: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.16,1,0.3,1), visibility 0s linear 0.3s;
+      z-index: 999;
+    }
+    .nav-item:hover .dropdown-panel,
+    .nav-item.open .dropdown-panel,
+    .nav-item:focus-within .dropdown-panel {
+      opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0);
+      pointer-events: auto; transition-delay: 0s;
+    }
+    .dropdown-link {
+      display: block;
+      padding: 11px 14px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #414141;
+      text-decoration: none;
+      letter-spacing: 0.2px;
+      border-radius: 2px;
+      transition: background 0.25s ease, color 0.25s ease;
+      white-space: nowrap;
+    }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.055); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.045); }
+
+    .nav-cta {
+      font-family: var(--body);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--text);
+      padding: 10px 22px;
+      border: 1px solid var(--border-hover);
+      position: relative;
+      overflow: hidden;
+      transition: color 0.4s ease, border-color 0.4s ease;
+      white-space: nowrap;
+    }
+    .nav-cta::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%; height: 100%;
+      background: var(--text);
+      transition: left 0.4s cubic-bezier(0.16,1,0.3,1);
+      z-index: -1;
+    }
+    .nav-cta:hover { color: var(--bg); border-color: var(--text); }
+    .nav-cta:hover::before { left: 0; }
+
+    /* ── Mobile menu toggle ── */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      z-index: 1100;
+    }
+    .menu-toggle span {
+      width: 24px; height: 1.5px;
+      background: var(--text);
+      transition: transform 0.35s ease, opacity 0.3s ease;
+    }
+    body.menu-open .menu-toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    body.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
+    body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-block;
+      position: relative;
+      font-family: var(--body);
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      text-decoration: none;
+      padding: 16px 40px;
+      border: 1px solid var(--text);
+      overflow: hidden;
+      cursor: pointer;
+      transition: color 0.4s ease, border-color 0.4s ease;
+    }
+    .btn span { position: relative; z-index: 1; }
+    .btn-primary { background: var(--text); color: var(--bg); }
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 0; height: 0;
+      background: var(--bg);
+      border-radius: 50%;
+      transform: translate(-50%,-50%);
+      transition: width 0.55s ease, height 0.55s ease;
+      z-index: 0;
+    }
+    .btn-primary:hover { color: var(--text); }
+    .btn-primary:hover::before { width: 620px; height: 620px; }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.32); }
+    .btn-ghost::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%; height: 100%;
+      background: var(--text);
+      transition: left 0.45s cubic-bezier(0.16,1,0.3,1);
+      z-index: 0;
+    }
+    .btn-ghost:hover { color: var(--bg); border-color: var(--text); }
+    .btn-ghost:hover::before { left: 0; }
+
+    @keyframes fadeInUp   { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+
+    /* ── Page Hero (subpages) ── */
+    .page-hero {
+      padding: 168px 48px 96px;
+      text-align: center;
+      position: relative;
+    }
+    .page-hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 1px; height: 60px;
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
+    }
+    .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
+    .page-hero h1 {
+      font-family: var(--display);
+      font-size: clamp(32px, 4.5vw, 56px);
+      font-weight: 400;
+      color: var(--text);
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+      opacity: 0;
+      animation: fadeInUp 1s 0.3s forwards;
+    }
+    .page-hero p {
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--text-dim);
+      max-width: 620px;
+      margin: 0 auto;
+      line-height: 1.85;
+      opacity: 0;
+      animation: fadeInUp 1s 0.5s forwards;
+    }
+    .page-hero .hero-actions {
+      margin-top: 40px;
+      display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
+      opacity: 0; animation: fadeInUp 1s 0.65s forwards;
+    }
+
+    /* ── Section base ── */
+    section.block { padding: 130px 48px; position: relative; }
+    .block.alt { background: var(--bg-alt); }
+    .block.alt::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 1px; height: 58px;
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
+    }
+    .section-head { max-width: 760px; margin-bottom: 64px; }
+    .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+    .section-head h2 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(30px, 4vw, 52px);
+      letter-spacing: 1.5px;
+      line-height: 1.05;
+      color: var(--text);
+      margin-bottom: 22px;
+    }
+    .section-head p { font-size: 15px; color: var(--text-dim); line-height: 1.85; max-width: 600px; }
+    .section-head.center p { margin: 0 auto; }
+
+    .placeholder-note {
+      font-size: 12px;
+      color: var(--text-faint);
+      border: 1px dashed var(--border-hover);
+      padding: 18px 22px;
+      max-width: 620px;
+    }
+
+    /* ── Closing CTA ── */
+    .cta-final {
+      background: var(--bg-alt);
+      padding: 150px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-final::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 680px; height: 680px;
+      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cta-final h2 {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(30px, 4.4vw, 58px);
+      letter-spacing: 1.5px;
+      line-height: 1.05;
+      margin-bottom: 20px;
+      position: relative;
+      max-width: 820px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .cta-final p {
+      font-size: 15px;
+      color: var(--text-dim);
+      max-width: 560px;
+      margin: 0 auto 46px;
+      line-height: 1.85;
+      position: relative;
+    }
+    .cta-final .hero-actions { animation: none; opacity: 1; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 64px 48px 40px;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 48px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+    .footer-brand { max-width: 320px; }
+    .footer-brand .footer-logo { display: inline-block; margin-bottom: 18px; opacity: 0.85; }
+    .footer-brand .footer-logo img { height: 22px; width: auto; }
+    .footer-brand p { font-size: 13px; color: var(--text-dim); line-height: 1.7; }
+    .footer-links { display: flex; gap: 28px; flex-wrap: wrap; }
+    .footer-links a {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--text-faint);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--text-soft); }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .footer-bottom small { font-size: 11px; color: var(--text-faint); letter-spacing: 0.3px; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      header, header.scrolled { padding: 16px 24px; }
+
+      nav {
+        position: fixed;
+        top: 0; right: 0; bottom: 0; left: 0;
+        width: 100%; height: 100vh;
+        z-index: 1050;
+        flex-direction: column;
+        justify-content: center;
+        gap: 22px;
+        background: var(--bg);
+        transform: translateX(100%);
+        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
+        overflow-y: auto;
+        padding: 100px 24px 40px;
+      }
+      body.menu-open { overflow: hidden; }
+      body.menu-open nav { transform: translateX(0); }
+      nav a.nav-link, .dropdown-trigger { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
+      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
+      .menu-toggle { display: flex; }
+
+      .nav-item { flex-direction: column; align-items: center; width: 100%; }
+      .dropdown-trigger { justify-content: center; width: 100%; padding: 8px 0; }
+      .dropdown-panel {
+        position: static;
+        transform: none;
+        opacity: 1; visibility: visible; pointer-events: auto;
+        min-width: 0; width: 100%;
+        max-height: 0; overflow: hidden;
+        padding: 0; margin: 0;
+        background: none; border: none; backdrop-filter: none;
+        transition: max-height 0.4s cubic-bezier(0.16,1,0.3,1);
+      }
+      .nav-item.open .dropdown-panel { max-height: 300px; padding-top: 6px; }
+      .dropdown-link { text-align: center; font-size: 13px; padding: 10px 0; }
+
+      .page-hero { padding: 130px 24px 72px; }
+      section.block { padding: 90px 24px; }
+      .section-head { margin-bottom: 44px; }
+      .cta-final { padding: 100px 24px; }
+      .cta-final .hero-actions, .page-hero .hero-actions { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; margin-left: auto; margin-right: auto; }
+      .btn { text-align: center; }
+
+      footer { padding: 48px 24px 32px; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+
+    /* ── Problem/Feature cards (3-col numbered) ── */
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .why-card { background: var(--bg); padding: 44px 36px; transition: background 0.4s ease; }
+    .why-card:hover { background: rgba(10,10,10,0.03); }
+    .why-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; }
+    .why-card h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
+    .why-card p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
+
+    /* ── Checklist ── */
+    .sec-list { list-style: none; display: flex; flex-direction: column; border-top: 1px solid var(--border); }
+    .sec-list li { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border); font-size: 14px; color: var(--text-soft); }
+    .sec-list li svg { flex-shrink: 0; margin-top: 2px; color: var(--text-dim); }
+
+    /* ── Use-case cards (up to 4/row) ── */
+    .steps { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .step { background: var(--bg); padding: 36px 28px 40px; position: relative; transition: background 0.4s ease; }
+    .step:hover { background: rgba(10,10,10,0.03); }
+    .step-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; transition: color 0.4s ease; }
+    .step:hover .step-num { color: rgba(10,10,10,0.30); }
+    .step h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 10px; letter-spacing: 0.2px; }
+    .step p { font-size: 12.5px; color: var(--text-dim); line-height: 1.7; }
+
+    /* ── Vorgehen kompakt (inline strip) ── */
+    .vorgehen-strip { display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .vorgehen-strip .vs-item { flex: 1; min-width: 180px; padding: 26px 24px; border-left: 1px solid var(--border); }
+    .vorgehen-strip .vs-item:first-child { border-left: none; }
+    .vs-item .vs-num { font-family: var(--display); font-size: 11px; letter-spacing: 2px; color: var(--text-faint); margin-bottom: 8px; display: block; }
+    .vs-item p { font-size: 13px; color: var(--text-soft); line-height: 1.6; }
+
+    /* ── FAQ ── */
+    .faq-list { border-top: 1px solid var(--border); max-width: 820px; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 22px 0; }
+    .faq-item summary {
+      cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center;
+      font-family: var(--body); font-size: 15px; font-weight: 600; color: var(--text); gap: 20px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+'; font-family: var(--display); font-size: 22px; color: var(--text-faint);
+      transition: transform 0.3s ease; flex-shrink: 0;
+    }
+    .faq-item[open] summary::after { transform: rotate(45deg); }
+    .faq-item p { margin-top: 14px; font-size: 13.5px; color: var(--text-dim); line-height: 1.8; max-width: 700px; }
+
+    /* ── Related links row ── */
+    .related-row { display: flex; flex-wrap: wrap; gap: 16px 36px; }
+    .pillar-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 10.5px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--text); text-decoration: none; transition: gap 0.3s ease;
+    }
+    .pillar-link:hover { gap: 12px; }
+
+    @media (max-width: 980px) {
+      .steps { --cols: 2; }
+      .why-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .steps { --cols: 1; }
+      .step { padding: 30px 26px; }
+      .why-card { padding: 34px 26px; }
+      .vorgehen-strip { flex-direction: column; }
+      .vorgehen-strip .vs-item { border-left: none; border-top: 1px solid var(--border); }
+      .vorgehen-strip .vs-item:first-child { border-top: none; }
+    }
+
+
+    /* ── Interim IT-Leitung ── */
+    .note { margin-top: 30px; font-size: 12.5px; color: var(--text-faint); line-height: 1.7; max-width: 560px; padding-left: 16px; border-left: 1px solid var(--border); }
+    .steps.two { grid-template-columns: repeat(2, 1fr); }
+    .prose p { font-size: 15px; color: var(--text-dim); line-height: 1.85; max-width: 720px; margin-bottom: 18px; }
+    .prose p strong { color: var(--text-soft); font-weight: 600; }
+    @media (max-width: 768px) { .steps.two { grid-template-columns: 1fr; } }
+
+    /* ── Helle Variante: Lesbarkeit fuer Geschaeftsfuehrer 50+ ── */
+    body { font-size: 18px; line-height: 1.7; }
+    .page-hero p { font-size: 19px; line-height: 1.7; }
+    .section-head p, .prose p, .faq-item p, .why-card p, .step p,
+    .sec-list li, .vs-item p, .legal-card p, .legal-card li,
+    .legal-card ul li, .related-row a { font-size: 18px; line-height: 1.7; }
+    .note { font-size: 16px; line-height: 1.65; }
+    .faq-item summary { font-size: 18px; }
+    .eyebrow { font-size: 12px; letter-spacing: 3px; }
+    .why-card h3, .step h3 { font-size: 19px; }
+    .vs-item .vs-num { font-size: 13px; }
+    .footer-brand p, .footer-links a { font-size: 16px; }
+    .footer-bottom small { font-size: 14px; }
+    nav a.nav-link { font-size: 13px; letter-spacing: 1.8px; }
+    .nav-cta { font-size: 12px; }
+    .btn { font-size: 15px; }
+    .pillar-link, .related-row .pillar-link { font-size: 13px; }
+
+    /* Keine Scroll-Effekte: Inhalte sind sofort sichtbar */
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+    /* ── Akzentfarbe, abgestimmt auf CompliantDesk ── */
+    :root { --accent: #1d4ed8; --accent-dark: #1e40af; }
+    .eyebrow { color: var(--accent); }
+    .pillar-link { color: var(--accent); }
+    .pillar-link:hover { color: var(--accent-dark); }
+    .btn-primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .btn-primary::before { display: none; }
+    .btn-primary:hover { background: var(--accent-dark); color: #ffffff; }
+    .btn-ghost { color: var(--accent); border-color: var(--accent); }
+    .btn-ghost::before { display: none; }
+    .btn-ghost:hover { background: rgba(29,78,216,0.08); color: var(--accent-dark); border-color: var(--accent-dark); }
+    .nav-cta { color: var(--accent); border-color: var(--accent); }
+    .nav-cta::before { display: none; }
+    .nav-cta:hover { background: rgba(29,78,216,0.08); color: var(--accent-dark); }
+    nav a.nav-link.active { color: var(--accent); }
+    nav a.nav-link::after { background: var(--accent); }
+    .footer-links a:hover { color: var(--accent); }
+    .legal-card a { color: var(--accent); }
+    .legal-card a:hover { color: var(--accent-dark); }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Interim IT-Leitung",
+  "description": "Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Corelead GmbH",
+    "url": "https://corelead.org/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Deutschland"
+  },
+  "url": "https://corelead.org/interim-it-leitung.html"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ist Interim IT-Leitung dasselbe wie Personalüberlassung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Wir werden nicht in Ihre Aufbauorganisation eingegliedert, sondern übernehmen als Dienstleister befristet beschriebene Führungsaufgaben. Umfang, Befugnisse und Berichtswege stehen vor Beginn schriftlich fest. Die konkrete Vertragsgestaltung stimmen wir je Mandat ab."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie lange läuft ein Mandat typischerweise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Reorganisationsmandat mit dem Abschluss der Umstellung. Der Zeitraum wird zu Beginn festgelegt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mit welchem Zeitanteil sind Sie im Unternehmen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Das hängt vom Mandat ab. Übliche Modelle reichen von zwei Tagen pro Woche bis zu einem nahezu vollen Einsatz in der Anfangsphase. Der Umfang wird vereinbart und nicht laufend nachverhandelt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Übernehmen Sie auch Personalverantwortung für das IT-Team?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fachliche Führung ja, im vereinbarten Rahmen. Disziplinarische Personalverantwortung bleibt bei der Geschäftsführung oder der dafür vorgesehenen internen Stelle. Wo die Grenze verläuft, halten wir vor Beginn fest."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bauen Sie im Mandat auch ein ISMS auf?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Wir übernehmen keinen ISMS-Aufbau als Dienstleistung und keine CISO-Funktion. Wenn Informationssicherheit Teil der IT-Führung ist, steuern wir das Thema und benennen die zuständigen Rollen. Die inhaltliche Ausarbeitung verantwortet Ihr Unternehmen oder Ihr Berater. Als Werkzeug dafür entwickeln wir CompliantDesk."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+
+  <header id="header">
+    <a href="index.html" class="logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
+    <nav id="nav">
+      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="interim-it-leitung.html" class="nav-link active">Interim IT-Leitung</a>
+      <a href="blog/index.html" class="nav-link">Blog</a>
+      <a href="index.html#kontakt" class="nav-cta">Kontakt</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <section class="page-hero">
+    <span class="eyebrow reveal visible">Interim IT-Leitung</span>
+    <h1>Interim IT-Leitung</h1>
+    <p>Befristete Übernahme operativer IT-Führungsaufgaben, mit definiertem Mandat, klarer Zuständigkeit und geplanter Übergabe.</p>
+    <div class="hero-actions">
+      <a href="index.html#kontakt" class="btn btn-primary"><span>Kontakt aufnehmen</span></a>
+      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="btn btn-ghost"><span>CompliantDesk ansehen</span></a>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Einordnung</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Führung auf Zeit, mit beschriebenem Auftrag.</h2>
+        <p>Ein Interim-Mandat ist keine zusätzliche Beratungsstimme im Raum. Wir übernehmen befristet operative Führungsaufgaben in der IT und sind für deren Ergebnis ansprechbar.</p>
+      </div>
+      <div class="why-grid reveal reveal-delay-1">
+        <div class="why-card">
+          <div class="why-num">01</div>
+          <h3>Befristet von Anfang an</h3>
+          <p>Start, Dauer und Endpunkt stehen bei Beginn fest. Ein Mandat ist darauf angelegt, wieder zu enden, nicht darauf, sich zu verlängern.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">02</div>
+          <h3>Verantwortung statt Empfehlung</h3>
+          <p>Wir entscheiden im vereinbarten Rahmen und tragen die Entscheidung mit. Ein Konzeptpapier zur Umsetzung durch andere ist nicht der Zweck.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-num">03</div>
+          <h3>Definiertes Mandat</h3>
+          <p>Welche Aufgaben, welche Befugnisse, welche Berichtswege: das steht vor dem ersten Tag schriftlich fest und ist damit überprüfbar.</p>
+        </div>
+      </div>
+      <p class="note">
+        Interim IT-Leitung ist keine Personalüberlassung. Wir werden nicht in Ihre Aufbauorganisation eingegliedert, sondern übernehmen als Dienstleister befristet beschriebene Führungsaufgaben. Die konkrete Vertragsgestaltung stimmen wir je Mandat ab.
+      </p>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Anlässe</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Vier Situationen, in denen ein Mandat trägt.</h2>
+        <p>Der Anlass bestimmt Zuschnitt und Dauer. Diese vier begegnen uns am häufigsten.</p>
+      </div>
+      <div class="steps two reveal reveal-delay-1">
+        <div class="step">
+          <div class="step-num">01</div>
+          <h3>Vakanz</h3>
+          <p>Die IT-Leitung ist unbesetzt und die Nachbesetzung dauert. In der Zwischenzeit laufen Betrieb, Verträge und Projekte weiter und brauchen Entscheidungen. Wir halten den Betrieb stabil, treffen die anstehenden Entscheidungen und dokumentieren sie so, dass die neue Leitung daran anknüpfen kann statt von vorn zu beginnen.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <h3>Wachstum</h3>
+          <p>Die Organisation wächst schneller als ihre Strukturen. Zuständigkeiten sind historisch gewachsen, Abläufe hängen an einzelnen Personen, Wissen steht in keinem Dokument. Wir ziehen Rollen, Prozesse und Dokumentation nach, ohne den laufenden Betrieb dafür anzuhalten.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <h3>Reorganisation</h3>
+          <p>Systemlandschaft, Dienstleister oder der Zuschnitt der Abteilung ändern sich. Solche Umstellungen scheitern selten an der Technik, sondern an fehlender Führung neben dem Tagesgeschäft. Genau die stellen wir für den Zeitraum bereit, mit klarer Priorisierung und belastbarem Statusbild.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <h3>Übergang</h3>
+          <p>Eine neue Führungskraft ist gefunden oder wird noch gesucht. Wir überbrücken den Zeitraum, halten offene Themen entscheidungsreif und bereiten die Übergabe so vor, dass die Nachfolge mit einem geordneten Stand einsteigt.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Leistungsumfang</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Was wir im Mandat übernehmen.</h2>
+        <p>Der genaue Zuschnitt wird je Mandat vereinbart. Diese Aufgaben bilden den Kern.</p>
+      </div>
+      <ul class="sec-list reveal reveal-delay-1">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>IT-Betrieb: Verfügbarkeit, Störungen, Wartungsfenster und Betriebsrisiken</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Dienstleistersteuerung: Verträge, Leistungsnachweise, Eskalationen und Wechsel</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Budget: Planung, laufende Kontrolle und Entscheidungsvorlagen für die Geschäftsführung</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Projekte: Priorisierung, Steuerung und belastbare Statusberichte</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Eskalationen: Ansprechperson für Störungen mit Auswirkung auf das Geschäft</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Berichtswege: regelmäßige, verständliche Berichte an die Geschäftsführung</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Team: fachliche Führung, Aufgabenverteilung und Entwicklung im vereinbarten Rahmen</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ablauf</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Wie ein Mandat abläuft.</h2>
+      </div>
+      <div class="vorgehen-strip reveal reveal-delay-1">
+        <div class="vs-item"><span class="vs-num">01 &middot; KLÄRUNG</span><p>Anlass, Umfang, Befugnisse, Dauer und Berichtsweg schriftlich festlegen.</p></div>
+        <div class="vs-item"><span class="vs-num">02 &middot; ÜBERNAHME</span><p>Bestandsaufnahme von Betrieb, Verträgen, Projekten und offenen Punkten.</p></div>
+        <div class="vs-item"><span class="vs-num">03 &middot; FÜHRUNG</span><p>Laufende Verantwortung im vereinbarten Rahmen, mit festem Berichtsrhythmus.</p></div>
+        <div class="vs-item"><span class="vs-num">04 &middot; ÜBERGABE</span><p>Geordnete Übergabe an die interne Nachfolge, vorbereitet ab Beginn.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Übergabe</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Die Übergabe beginnt am ersten Tag.</h2>
+        <p>Ein Mandat ist erst abgeschlossen, wenn die Nachfolge arbeitsfähig ist. Deshalb entsteht die Übergabe laufend und nicht in der letzten Woche.</p>
+      </div>
+      <ul class="sec-list reveal reveal-delay-1">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Dokumentierter Stand von Betrieb, Verträgen und Projekten</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Offene Entscheidungen mit Sachstand und Empfehlung</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Risiken und bekannte Schwachstellen, benannt statt verschwiegen</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Dienstleister, Ansprechpartner und Eskalationswege</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Budgetstand und laufende Verpflichtungen</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Gemeinsame Übergabephase mit der neuen Leitung, sofern zeitlich möglich</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Abgrenzung</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Was nicht Teil eines Mandats ist.</h2>
+        <p>Wir sagen vorher, was wir nicht übernehmen, damit im Mandat keine Erwartung offen bleibt.</p>
+      </div>
+      <div class="prose reveal reveal-delay-1">
+        <p><strong>Kein ISMS-Aufbau als Dienstleistung.</strong> Wir bauen kein Informationssicherheits-Managementsystem für Sie auf und schreiben Ihre Richtlinien nicht. Steht das Thema im Mandat an, steuern wir es als Führungsaufgabe und benennen die zuständigen Rollen. Als Werkzeug dafür entwickeln wir CompliantDesk, den Aufbau verantwortet Ihr Unternehmen oder Ihr Berater.</p>
+        <p><strong>Keine CISO-Funktion.</strong> Wir übernehmen die Rolle des Informationssicherheitsbeauftragten nicht, weder benannt noch faktisch. Wo Informationssicherheit eine eigene Verantwortung braucht, gehört sie in eine eigene Rolle und nicht in ein Interim-Mandat für die IT-Leitung.</p>
+        <p class="note">
+          Hinweis: Corelead leistet keine Zertifizierung und keine Rechtsberatung. Bewertung und Zertifizierung erfolgen durch die zuständigen Stellen.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Häufige Fragen.</h2>
+      </div>
+      <div class="faq-list reveal reveal-delay-1">
+        <details class="faq-item"><summary>Ist Interim IT-Leitung dasselbe wie Personalüberlassung?</summary><p>Nein. Wir werden nicht in Ihre Aufbauorganisation eingegliedert, sondern übernehmen als Dienstleister befristet beschriebene Führungsaufgaben. Umfang, Befugnisse und Berichtswege stehen vor Beginn schriftlich fest. Die konkrete Vertragsgestaltung stimmen wir je Mandat ab.</p></details>
+        <details class="faq-item"><summary>Wie lange läuft ein Mandat typischerweise?</summary><p>Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Reorganisationsmandat mit dem Abschluss der Umstellung. Der Zeitraum wird zu Beginn festgelegt.</p></details>
+        <details class="faq-item"><summary>Mit welchem Zeitanteil sind Sie im Unternehmen?</summary><p>Das hängt vom Mandat ab. Übliche Modelle reichen von zwei Tagen pro Woche bis zu einem nahezu vollen Einsatz in der Anfangsphase. Der Umfang wird vereinbart und nicht laufend nachverhandelt.</p></details>
+        <details class="faq-item"><summary>Übernehmen Sie auch Personalverantwortung für das IT-Team?</summary><p>Fachliche Führung ja, im vereinbarten Rahmen. Disziplinarische Personalverantwortung bleibt bei der Geschäftsführung oder der dafür vorgesehenen internen Stelle. Wo die Grenze verläuft, halten wir vor Beginn fest.</p></details>
+        <details class="faq-item"><summary>Bauen Sie im Mandat auch ein ISMS auf?</summary><p>Nein. Wir übernehmen keinen ISMS-Aufbau als Dienstleistung und keine CISO-Funktion. Wenn Informationssicherheit Teil der IT-Führung ist, steuern wir das Thema und benennen die zuständigen Rollen. Die inhaltliche Ausarbeitung verantwortet Ihr Unternehmen oder Ihr Berater. Als Werkzeug dafür entwickeln wir CompliantDesk.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Weiterlesen</span>
+      </div>
+      <div class="related-row reveal reveal-delay-1">
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="pillar-link">CompliantDesk<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="blog/index.html" class="pillar-link">Blog<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="index.html#kontakt" class="pillar-link">Kontakt<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2 class="reveal">Ihre IT braucht Führung für einen begrenzten Zeitraum?</h2>
+    <p class="reveal reveal-delay-1">Dann lohnt sich ein kurzer Austausch über Anlass, Umfang und Zeitraum eines Mandats.</p>
+    <div class="hero-actions reveal reveal-delay-2">
+      <a href="index.html#kontakt" class="btn btn-primary"><span>Kontakt aufnehmen</span></a>
+      <a href="mailto:hello@corelead.solutions" class="btn btn-ghost"><span>E-Mail schreiben</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
+        <p>Software für Informationssicherheit und IT-Führung auf Zeit. München, Deutschland.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
+        <a href="interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="blog/index.html">Blog</a>
+        <a href="index.html#kontakt">Kontakt</a>
+        <a href="datenschutz.html">Datenschutz</a>
+        <a href="impressum.html">Impressum</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>&copy; <span id="year"></span> Corelead GmbH &middot; München, Deutschland</small>
+      <small>hello@corelead.solutions</small>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky header
+    window.addEventListener('scroll', () => {
+      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    (function() {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('nav');
+      function close() {
+        document.body.classList.remove('menu-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        document.querySelectorAll('.nav-item.open').forEach(i => i.classList.remove('open'));
+      }
+      toggle.addEventListener('click', () => {
+        const open = document.body.classList.toggle('menu-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.querySelectorAll(':scope > a').forEach(a => a.addEventListener('click', close));
+      nav.querySelectorAll('.dropdown-link').forEach(a => a.addEventListener('click', close));
+    })();
+
+    // Dropdown nav (hover on desktop via CSS; click/tap toggle for touch + mobile accordion)
+    (function() {
+      const items = Array.from(document.querySelectorAll('.nav-item.has-dropdown'));
+      items.forEach(item => {
+        const trigger = item.querySelector('.dropdown-trigger');
+        trigger.addEventListener('click', (e) => {
+          e.preventDefault();
+          const willOpen = !item.classList.contains('open');
+          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
+          if (willOpen) { item.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); }
+        });
+      });
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.nav-item.has-dropdown')) {
+          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
+        }
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
+        }
+      });
+    })();
+
+    // Scroll reveal
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    // Headline mask reveal (section headers only, page-hero h1 already animates via CSS)
+    (function() {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) return;
+    })();
+  </script>
+</body>
+</html>

@@ -3,19 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vorgehen | Corelead München</title>
-  <meta name="description" content="Vom Prozessproblem zum funktionierenden System: Analyse, Prototyp, Umsetzung, Betrieb, mit Sicherheits-Check in jeder Phase.">
-  <link rel="canonical" href="https://corelead.org/vorgehen.html">
-  <meta property="og:type" content="website">
+  <title>NIS2 in Deutschland: Betroffenheit in 10 Minuten selbst prüfen | Corelead Blog</title>
+  <meta name="description" content="Ist Ihr Unternehmen von NIS2 betroffen? Eine strukturierte Selbstprüfung in wenigen Schritten, ohne Rechtsabteilung.">
+  <link rel="canonical" href="https://corelead.org/blog/nis2-betroffenheit-pruefen.html">
+  <meta property="og:type" content="article">
   <meta property="og:site_name" content="Corelead">
-  <meta property="og:title" content="Vorgehen | Corelead München">
-  <meta property="og:description" content="Vom Prozessproblem zum funktionierenden System: Analyse, Prototyp, Umsetzung, Betrieb, mit Sicherheits-Check in jeder Phase.">
-  <meta property="og:url" content="https://corelead.org/vorgehen.html">
+  <meta property="og:title" content="NIS2 in Deutschland: Betroffenheit in 10 Minuten selbst prüfen">
+  <meta property="og:description" content="Ist Ihr Unternehmen von NIS2 betroffen? Eine strukturierte Selbstprüfung in wenigen Schritten, ohne Rechtsabteilung.">
+  <meta property="og:url" content="https://corelead.org/blog/nis2-betroffenheit-pruefen.html">
   <meta property="og:image" content="https://corelead.org/og-image.png">
   <meta property="og:locale" content="de_DE">
+  <meta property="article:published_time" content="2026-07-14">
+  <meta property="article:author" content="David Oberholzner">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vorgehen | Corelead München">
-  <meta name="twitter:description" content="Vom Prozessproblem zum funktionierenden System: Analyse, Prototyp, Umsetzung, Betrieb, mit Sicherheits-Check in jeder Phase.">
+  <meta name="twitter:title" content="NIS2 in Deutschland: Betroffenheit in 10 Minuten selbst prüfen">
+  <meta name="twitter:description" content="Ist Ihr Unternehmen von NIS2 betroffen? Eine strukturierte Selbstprüfung in wenigen Schritten, ohne Rechtsabteilung.">
   <meta name="twitter:image" content="https://corelead.org/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,16 +25,16 @@
   <style>
 
     :root {
-      --bg:           #0a0a0a;
-      --bg-alt:       #0f0f0f;
-      --bg-card:      rgba(255,255,255,0.018);
-      --text:         rgba(255,255,255,0.95);
-      --text-soft:    rgba(255,255,255,0.65);
-      --text-dim:     rgba(255,255,255,0.45);
-      --text-faint:   rgba(255,255,255,0.22);
-      --text-ghost:   rgba(255,255,255,0.07);
-      --border:       rgba(255,255,255,0.07);
-      --border-hover: rgba(255,255,255,0.16);
+      --bg:           #fdfdfd;
+      --bg-alt:       #f6f6f6;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #1a1a1a;
+      --text-soft:    #3a3a3a;
+      --text-dim:     #444444;
+      --text-faint:   #555555;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.10);
+      --border-hover: rgba(10,10,10,0.22);
       --display:      'Bebas Neue', sans-serif;
       --body:         'Manrope', system-ui, sans-serif;
     }
@@ -48,7 +50,7 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    ::selection { background: rgba(255,255,255,0.16); color: #fff; }
+    ::selection { background: rgba(10,10,10,0.14); color: #101010; }
 
     .wrap { max-width: 1180px; margin: 0 auto; }
 
@@ -96,7 +98,7 @@
     }
     header.scrolled {
       padding: 15px 48px;
-      background: rgba(10,10,10,0.86);
+      background: rgba(253,253,253,0.90);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
       border-bottom-color: var(--border);
@@ -111,7 +113,7 @@
       font-family: var(--body);
       font-size: 10.5px;
       font-weight: 600;
-      color: rgba(255,255,255,0.58);
+      color: #4a4a4a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2.1px;
@@ -156,7 +158,7 @@
       transform: translateX(-50%) translateY(6px);
       min-width: 240px;
       padding: 10px;
-      background: rgba(10,10,10,0.97);
+      background: rgba(253,253,253,0.98);
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -177,15 +179,15 @@
       padding: 11px 14px;
       font-size: 12px;
       font-weight: 500;
-      color: rgba(255,255,255,0.62);
+      color: #444444;
       text-decoration: none;
       letter-spacing: 0.2px;
       border-radius: 2px;
       transition: background 0.25s ease, color 0.25s ease;
       white-space: nowrap;
     }
-    .dropdown-link:hover  { background: rgba(255,255,255,0.05); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
 
     .nav-cta {
       font-family: var(--body);
@@ -265,7 +267,7 @@
     }
     .btn-primary:hover { color: var(--text); }
     .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(255,255,255,0.24); }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
     .btn-ghost::before {
       content: '';
       position: absolute;
@@ -293,7 +295,7 @@
       bottom: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.12), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
     }
     .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
     .page-hero h1 {
@@ -331,7 +333,7 @@
       top: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.10), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
     }
     .section-head { max-width: 760px; margin-bottom: 64px; }
     .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -369,7 +371,7 @@
       top: 50%; left: 50%;
       transform: translate(-50%,-50%);
       width: 680px; height: 680px;
-      background: radial-gradient(circle, rgba(255,255,255,0.028) 0%, transparent 65%);
+      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
       pointer-events: none;
     }
     .cta-final h2 {
@@ -488,7 +490,7 @@
     /* ── Problem/Feature cards (3-col numbered) ── */
     .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .why-card { background: var(--bg); padding: 44px 36px; transition: background 0.4s ease; }
-    .why-card:hover { background: rgba(255,255,255,0.02); }
+    .why-card:hover { background: rgba(10,10,10,0.028); }
     .why-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; }
     .why-card h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
     .why-card p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
@@ -501,9 +503,9 @@
     /* ── Use-case cards (up to 4/row) ── */
     .steps { display: grid; grid-template-columns: repeat(var(--cols, 4), 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .step { background: var(--bg); padding: 36px 28px 40px; position: relative; transition: background 0.4s ease; }
-    .step:hover { background: rgba(255,255,255,0.02); }
+    .step:hover { background: rgba(10,10,10,0.028); }
     .step-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; transition: color 0.4s ease; }
-    .step:hover .step-num { color: rgba(255,255,255,0.22); }
+    .step:hover .step-num { color: rgba(10,10,10,0.28); }
     .step h3 { font-family: var(--body); font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 10px; letter-spacing: 0.2px; }
     .step p { font-size: 12.5px; color: var(--text-dim); line-height: 1.7; }
 
@@ -552,240 +554,276 @@
     }
 
 
-    .vorgehen-detail { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); }
-    .vd-item { background: var(--bg); padding: 44px 48px; display: grid; grid-template-columns: 70px 1fr; gap: 28px; }
-    .vd-num { font-family: var(--display); font-size: 38px; color: var(--text-ghost); line-height: 1; }
-    .vd-duration {
-      display: inline-block; font-size: 9.5px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
-      color: var(--text-faint); border: 1px solid var(--border-hover); padding: 5px 12px; margin-bottom: 16px;
+    /* ── Blog grid ── */
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .blog-card {
+      background: var(--bg); padding: 36px 32px; display: flex; flex-direction: column;
+      min-height: 300px; text-decoration: none; transition: background 0.4s ease;
+      position: relative; overflow: hidden;
     }
-    .vd-body h3 { font-family: var(--body); font-size: 19px; font-weight: 600; color: var(--text); margin-bottom: 14px; }
-    .vd-body p.vd-text { font-size: 14px; color: var(--text-dim); line-height: 1.85; margin-bottom: 20px; max-width: 640px; }
-    .vd-deliverables { list-style: none; max-width: 640px; }
-    .vd-deliverables li { font-size: 13px; color: var(--text-soft); padding: 10px 0; border-top: 1px solid var(--border); display: flex; gap: 10px; }
-    .vd-deliverables li:last-child { border-bottom: 1px solid var(--border); }
-    .vd-deliverables li svg { flex-shrink: 0; margin-top: 2px; color: var(--text-dim); }
-    .cross-cutting {
-      border: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.025);
-      padding: 40px 44px; margin-top: 40px; position: relative; overflow: hidden;
+    .blog-card:hover { background: rgba(10,10,10,0.028); }
+    .blog-card-cat { font-size: 9.5px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--text-faint); margin-bottom: 18px; }
+    .blog-card h3, .blog-card h2 {
+      font-family: var(--display); font-weight: 400; font-size: 21px; letter-spacing: 0.5px;
+      line-height: 1.2; color: var(--text); margin-bottom: 14px;
     }
-    .cross-cutting::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.14), transparent); }
-    .cross-cutting h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 10px; }
-    .cross-cutting p { font-size: 13.5px; color: var(--text-dim); line-height: 1.8; max-width: 680px; }
+    .blog-card p { font-size: 13px; color: var(--text-dim); line-height: 1.75; margin-bottom: 20px; flex-grow: 1; }
+    .blog-card-meta {
+      display: flex; gap: 14px; font-size: 10.5px; color: var(--text-faint);
+      letter-spacing: 0.5px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border);
+    }
+    .blog-card-arrow {
+      position: absolute; top: 32px; right: 28px; color: var(--text-faint);
+      transition: color 0.3s ease, transform 0.3s ease;
+    }
+    .blog-card:hover .blog-card-arrow { color: var(--text); transform: translate(3px,-3px); }
+
+    @media (max-width: 980px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }
+
+    /* ── Article ── */
+    .article-hero { padding: 168px 48px 50px; max-width: 780px; margin: 0 auto; text-align: left; }
+    .article-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
+    .article-hero h1 {
+      font-family: var(--display); font-weight: 400; font-size: clamp(30px, 4.6vw, 52px);
+      letter-spacing: 1px; line-height: 1.08; color: var(--text);
+      opacity: 0; animation: fadeInUp 1s 0.3s forwards;
+    }
+    .article-meta-row {
+      display: flex; gap: 20px; flex-wrap: wrap; font-size: 11px; color: var(--text-faint);
+      letter-spacing: 1px; text-transform: uppercase; margin-top: 26px;
+      opacity: 0; animation: fadeInUp 1s 0.5s forwards;
+    }
+    .article-body { max-width: 720px; margin: 0 auto; padding: 10px 48px 70px; }
+    .article-body h2 {
+      font-family: var(--display); font-weight: 400; font-size: clamp(24px, 3vw, 32px);
+      letter-spacing: 0.5px; color: var(--text); margin: 56px 0 20px; line-height: 1.15;
+    }
+    .article-body h3 { font-family: var(--body); font-size: 18px; font-weight: 600; color: var(--text); margin: 36px 0 14px; }
+    .article-body p { font-size: 15.5px; color: var(--text-soft); line-height: 1.95; margin-bottom: 20px; }
+    .article-body ul, .article-body ol { margin: 0 0 24px 22px; }
+    .article-body li { font-size: 15.5px; color: var(--text-soft); line-height: 1.9; margin-bottom: 10px; }
+    .article-body strong { color: #1f1f1f; font-weight: 600; }
+    .article-body a { color: #262626; border-bottom: 1px solid rgba(10,10,10,0.325); text-decoration: none; transition: all 0.3s; }
+    .article-body a:hover { color: #101010; border-bottom-color: #101010; }
+    .article-body blockquote {
+      border-left: 2px solid var(--border-hover); padding-left: 24px; margin: 36px 0;
+      font-family: var(--display); font-size: 21px; font-weight: 400; letter-spacing: 0.3px;
+      color: #333333; line-height: 1.5;
+    }
+    .article-note {
+      font-size: 12.5px; color: var(--text-faint); line-height: 1.7;
+      padding-left: 16px; border-left: 1px solid var(--border); margin: 40px 0;
+    }
+
+    .author-box {
+      display: flex; gap: 18px; align-items: center; max-width: 720px; margin: 56px auto 0;
+      padding: 26px 30px; border: 1px solid var(--border);
+    }
+    .author-avatar {
+      width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border-hover);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--display); font-size: 17px; color: var(--text-dim); flex-shrink: 0;
+    }
+    .author-info .name { font-size: 13.5px; font-weight: 600; color: var(--text); }
+    .author-info .role { font-size: 11.5px; color: var(--text-faint); margin-top: 2px; }
+
+    .article-cta {
+      max-width: 720px; margin: 40px auto 0;
+      border: 1px solid rgba(10,10,10,0.117); background: rgba(10,10,10,0.032);
+      padding: 40px 44px; position: relative; overflow: hidden;
+    }
+    .article-cta::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, rgba(10,10,10,0.16), transparent); }
+    .article-cta h3 { font-family: var(--display); font-weight: 400; font-size: 22px; letter-spacing: 0.5px; color: var(--text); margin-bottom: 12px; }
+    .article-cta p { font-size: 13.5px; color: var(--text-dim); line-height: 1.8; margin-bottom: 24px; max-width: 560px; }
+    .article-cta .hero-actions { justify-content: flex-start; animation: none; opacity: 1; }
+
+    .related-heading { max-width: 720px; margin: 70px auto 24px; }
+    .related-heading span { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 4px; color: var(--text-faint); }
+
     @media (max-width: 768px) {
-      .vd-item { grid-template-columns: 1fr; gap: 14px; padding: 32px 26px; }
-      .cross-cutting { padding: 30px 26px; }
+      .article-hero { padding: 130px 24px 40px; }
+      .article-body { padding: 10px 24px 50px; }
+      .author-box { flex-direction: column; align-items: flex-start; margin: 40px 24px 0; }
+      .article-cta { margin: 32px 24px 0; padding: 32px 26px; }
+      .related-heading { margin: 50px 24px 20px; }
     }
 
   </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Wie schnell bekomme ich ein erstes Ergebnis?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ein erster Prototyp entsteht typischerweise in 2 bis 3 Wochen, abhängig von Komplexität und Datenlage."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Was kostet ein Projekt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Das hängt vom Umfang ab. Nach der Analysephase erhalten Sie eine konkrete Einschätzung, bevor größere Investitionen anstehen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Muss ich mich auf ein Tool festlegen, bevor wir starten?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nein. Die passende Plattform oder Architektur ergibt sich aus der Analysephase, nicht umgekehrt."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie läuft die Zusammenarbeit ab, wenn das System live ist?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Über die Betriebsphase hinweg bleiben Wartung, Monitoring und Security-Checks Teil der laufenden Zusammenarbeit, mit einer festen Ansprechperson."
-      }
+  "@type": "Article",
+  "headline": "NIS2 in Deutschland: Betroffenheit in 10 Minuten selbst prüfen",
+  "description": "Ist Ihr Unternehmen von NIS2 betroffen? Eine strukturierte Selbstprüfung in wenigen Schritten, ohne Rechtsabteilung.",
+  "author": {
+    "@type": "Person",
+    "name": "David Oberholzner"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Corelead GmbH",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://corelead.org/logo-corelead-dark.svg"
     }
-  ]
+  },
+  "datePublished": "2026-07-14",
+  "dateModified": "2026-07-14",
+  "mainEntityOfPage": "https://corelead.org/blog/nis2-betroffenheit-pruefen.html",
+  "image": "https://corelead.org/og-image.png"
 }
   </script>
 </head>
 <body>
 
   <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+    <a href="../" class="logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
       <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
-      <a href="informationssicherheit.html" class="nav-link">Informationssicherheit</a>
+      <a href="../interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
+      <a href="../informationssicherheit.html" class="nav-link">Informationssicherheit</a>
       <div class="nav-item has-dropdown">
         <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
           Automatisierung
           <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="dropdown-panel">
-          <a href="ki-agenten.html" class="dropdown-link">KI-Agenten</a>
-          <a href="workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
-          <a href="individualsoftware.html" class="dropdown-link">Individualsoftware</a>
-          <a href="use-cases.html" class="dropdown-link">Use Cases</a>
+          <a href="../ki-agenten.html" class="dropdown-link">KI-Agenten</a>
+          <a href="../workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
+          <a href="../individualsoftware.html" class="dropdown-link">Individualsoftware</a>
+          <a href="../use-cases.html" class="dropdown-link">Use Cases</a>
         </div>
       </div>
-      <a href="vorgehen.html" class="nav-link active">Vorgehen</a>
-      <a href="blog/index.html" class="nav-link">Blog</a>
-      <a href="kontakt.html" class="nav-link">Kontakt</a>
-      <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
+      <a href="../blog/index.html" class="nav-link active">Blog</a>
+      <a href="../kontakt.html" class="nav-link">Kontakt</a>
+      <a href="../kontakt.html" class="nav-cta">Projekt besprechen</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </header>
 
-  <section class="page-hero">
-    <span class="eyebrow reveal visible">Vorgehen</span>
-    <h1>Vorgehen in vier Schritten</h1>
-    <p>Analyse, Prototyp, Umsetzung, Betrieb. Ein klarer Weg, pragmatisch und messbar. Sicherheits-Check gehört in jede Phase.</p>
+  <section class="article-hero">
+    <span class="eyebrow">Informationssicherheit</span>
+    <h1>NIS2 in Deutschland: Betroffenheit in 10 Minuten selbst prüfen</h1>
+    <div class="article-meta-row">
+      <span>David Oberholzner</span>
+      <span>14. Juli 2026</span>
+      <span>6 Min. Lesezeit</span>
+    </div>
+  </section>
+
+  <div class="article-body reveal">
+    <p>„Sind wir eigentlich von NIS2 betroffen?" ist eine Frage, die in vielen Geschäftsführungen erst gestellt wird, wenn ein Kunde plötzlich einen Fragebogen dazu schickt. Dabei lässt sich eine erste, belastbare Einschätzung in wenigen Minuten selbst erarbeiten, ohne dass gleich die Rechtsabteilung eingeschaltet werden muss.</p>
+
+    <h2>Was NIS2 grundsätzlich regelt</h2>
+    <p>NIS2 ist eine EU-Richtlinie zur Netzwerk- und Informationssicherheit, die in nationales Recht umgesetzt wird. Ziel ist ein höheres, europaweit einheitlicheres Sicherheitsniveau für Unternehmen, die für Wirtschaft und Gesellschaft eine wichtige Rolle spielen. Betroffene Unternehmen müssen Risikomanagement betreiben, Sicherheitsvorfälle melden und in bestimmten Fällen auch Nachweise über getroffene Maßnahmen erbringen können.</p>
+    <p>Die Richtlinie unterscheidet zwei Kategorien: <strong>wesentliche Einrichtungen</strong> (etwa Energie, Verkehr, Bankwesen, Gesundheitswesen, digitale Infrastruktur, öffentliche Verwaltung) und <strong>wichtige Einrichtungen</strong> (etwa Post- und Kurierdienste, Abfallwirtschaft, Chemie, Lebensmittelproduktion, verarbeitendes Gewerbe, digitale Dienste, Forschung). Für beide Kategorien gelten grundsätzlich ähnliche Pflichten, mit Unterschieden bei Aufsicht und Sanktionen.</p>
+
+    <h2>Die 10-Minuten-Selbstprüfung</h2>
+    <p>Fünf Fragen, die eine erste Einordnung ermöglichen:</p>
+    <ul>
+      <li><strong>1. Sektor.</strong> Lässt sich Ihr Unternehmen einem der NIS2-Sektoren zuordnen, etwa Energie, Gesundheitswesen, digitale Infrastruktur, verarbeitendes Gewerbe, Chemie, Lebensmittel oder digitale Dienste?</li>
+      <li><strong>2. Größe.</strong> Beschäftigt Ihr Unternehmen mindestens 50 Mitarbeitende oder erzielt es mindestens 10 Millionen Euro Jahresumsatz? Das ist die grobe Schwelle, ab der die Größenkriterien greifen.</li>
+      <li><strong>3. Alleinstellung.</strong> Sind Sie in Ihrer Region der einzige oder ein besonders kritischer Anbieter einer bestimmten Dienstleistung? Dann kann eine Einstufung auch unabhängig von der Größe erfolgen.</li>
+      <li><strong>4. Lieferkette.</strong> Beliefern Sie als Zulieferer ein Unternehmen, das selbst unter NIS2 fällt? Dann werden Sicherheitsanforderungen häufig vertraglich an Sie weitergegeben, auch ohne eigene direkte Pflicht.</li>
+      <li><strong>5. Signale von außen.</strong> Haben Sie bereits eine Anfrage, einen Fragebogen oder eine Auditforderung eines Kunden zum Thema NIS2 erhalten? Das ist oft das erste konkrete Anzeichen für eine faktische Betroffenheit.</li>
+    </ul>
+    <p>Wer bei Frage 1 und 2 zweimal mit Ja antwortet, ist mit hoher Wahrscheinlichkeit direkt betroffen. Wer bei Frage 4 oder 5 mit Ja antwortet, sollte sich unabhängig von der eigenen Größe auf steigende Sicherheitsanforderungen einstellen, weil der Druck über die Lieferkette kommt.</p>
+
+    <blockquote>Die eigentliche Betroffenheit ist oft breiter als die formal-juristische. Wer Zulieferer eines NIS2-Unternehmens ist, bekommt die Anforderungen vertraglich, nicht gesetzlich, aber genauso verbindlich.</blockquote>
+
+    <h2>Was aus „betroffen" konkret folgt</h2>
+    <p>Wer unter NIS2 fällt, muss unter anderem ein Risikomanagement für Informationssicherheit betreiben, Sicherheitsvorfälle innerhalb enger Fristen melden, Lieferkettenrisiken bewerten und in der Regel auch Schulungen für die Geschäftsleitung nachweisen. Die Geschäftsführung trägt dabei persönliche Verantwortung für die Umsetzung, das lässt sich nicht vollständig delegieren.</p>
+    <p>Praktisch bedeutet das für die meisten Unternehmen: eine dokumentierte Risikobewertung, klare Zuständigkeiten für Informationssicherheit, ein Prozess für den Umgang mit Sicherheitsvorfällen und die Fähigkeit, auf Nachfrage zu belegen, dass diese Punkte nicht nur behauptet, sondern tatsächlich gelebt werden.</p>
+
+    <h2>Häufige Missverständnisse</h2>
+    <ul>
+      <li><strong>„Wir sind zu klein, das betrifft uns nicht."</strong> Die Größenkriterien sind eine grobe Richtschnur, keine Garantie. Wer in einer kritischen Lieferkette steht oder in einer Nische eine Alleinstellung hat, kann auch unterhalb der üblichen Schwellen relevant sein.</li>
+      <li><strong>„Wir haben noch nichts gehört, also sind wir wohl nicht betroffen."</strong> Behörden und Kunden fragen nicht immer proaktiv nach. Fehlende Anfragen sind kein verlässliches Zeichen für fehlende Betroffenheit.</li>
+      <li><strong>„Ein Zertifikat reicht als Nachweis."</strong> Ein Zertifikat kann Teil des Nachweises sein, ersetzt aber nicht die eigentlichen Prozesse dahinter. Auditoren prüfen, ob etwas tatsächlich funktioniert, nicht nur, ob ein Dokument existiert.</li>
+    </ul>
+
+    <h2>Und wenn ich nicht direkt betroffen bin?</h2>
+    <p>Auch dann lohnt sich ein zweiter Blick. Viele Unternehmen, die formal nicht unter NIS2 fallen, spüren die Wirkung trotzdem, weil ihre Kunden es tun und entsprechende Nachweise einfordern. Wer als Zulieferer oder Dienstleister für ein NIS2-pflichtiges Unternehmen arbeitet, tut gut daran, sich frühzeitig mit den gängigen Anforderungen vertraut zu machen, unabhängig von der eigenen formalen Einstufung.</p>
+
+    <h2>Was, wenn die Einschätzung unklar bleibt?</h2>
+    <p>Nicht jede Selbstprüfung führt zu einem eindeutigen Ergebnis. Grenzfälle sind normal, etwa wenn ein Unternehmen knapp unter den Größenschwellen liegt, aber in mehreren Lieferketten kritischer Kunden eine Rolle spielt. In solchen Fällen ist eine vorsichtige, strukturkonservative Herangehensweise sinnvoller als das Aussitzen der Unsicherheit: Wer die grundlegenden Prozesse ohnehin aufbaut, verliert im Zweifel wenig, gewinnt aber Handlungsfähigkeit, sobald die Betroffenheit doch bestätigt wird oder ein Kunde danach fragt.</p>
+
+    <h2>Der nächste Schritt</h2>
+    <p>Eine Selbstprüfung ersetzt keine rechtsverbindliche Einordnung, gibt aber eine solide erste Orientierung. Fällt die Einschätzung eher in Richtung „wahrscheinlich betroffen" oder "faktisch betroffen über die Lieferkette", lohnt sich der nächste Schritt: eine strukturierte Betroffenheitsprüfung, gefolgt vom Aufbau der nötigen Prozesse, statt einer Reaktion erst unter Zeitdruck.</p>
+    <p>Für den Aufbau der Struktur, Richtlinien und Nachweise setzen wir <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a> ein, unser eigenes GRC-SaaS im laufenden Betrieb.</p>
+    <p>Wer die Selbstprüfung mehrfach durchgeht, etwa einmal jährlich oder bei größeren organisatorischen Änderungen, behält auch dann den Überblick, wenn sich Geschäftsmodell, Kundenstruktur oder Lieferkette verschieben. Betroffenheit ist kein einmaliger Status, sondern kann sich mit dem Unternehmen weiterentwickeln.</p>
+
+    <p class="article-note">Hinweis: Dieser Beitrag ersetzt keine Rechtsberatung. Die rechtsverbindliche Einordnung Ihrer NIS2-Betroffenheit sollten Sie mit einer spezialisierten Kanzlei klären.</p>
+  </div>
+
+  <div class="author-box reveal">
+    <span class="author-avatar">DO</span>
+    <div class="author-info">
+      <div class="name">David Oberholzner</div>
+      <div class="role">Gründer Corelead GmbH &middot; 15+ Jahre IT-Leitung &middot; Autor „NIS2 Kompakt" &amp; „Compliance ohne Excel-Chaos"</div>
+    </div>
+  </div>
+
+  <div class="wrap" style="max-width:720px;">
+  <div class="article-cta reveal">
+    <h3>Compliance-Struktur statt Excel-Chaos</h3>
+    <p>CompliantDesk ist unser eigenes GRC-SaaS für ISO 27001, NIS2, DSGVO, DORA, TISAX und den EU AI Act, im laufenden Betrieb, mit unabhängiger Eignungsbewertung nach DIN EN ISO/IEC 27001:2024-01. Und wenn Sie zusätzlich Unterstützung beim Aufbau brauchen: Wir übernehmen auch die Umsetzung.</p>
     <div class="hero-actions">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="use-cases.html" class="btn btn-ghost"><span>Use Cases ansehen</span></a>
+      <a href="../kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
+      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="btn btn-ghost"><span>compliantdesk.de ansehen</span></a>
     </div>
-  </section>
+  </div>
+  </div>
 
   <section class="block">
+    <div class="related-heading"><span>Weitere Artikel</span></div>
     <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Die vier Schritte</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Pragmatisch, messbar, ohne Überraschungen.</h2>
+      <div class="blog-grid reveal">
+        <a href="cra-meldepflichten-2026.html" class="blog-card">
+        <span class="blog-card-cat">Informationssicherheit</span>
+        <h3>CRA-Meldepflichten ab 11. September 2026: Was Hersteller jetzt tun müssen</h3>
+        <p>Der Cyber Resilience Act bringt Meldepflichten für Sicherheitsvorfälle. Was Hersteller jetzt konkret vorbereiten sollten.</p>
+        <div class="blog-card-meta"><span>1. Juli 2026</span><span>6 Min. Lesezeit</span></div>
+      </a>
+      <a href="schatten-ki-mittelstand.html" class="blog-card">
+        <span class="blog-card-cat">Informationssicherheit</span>
+        <h3>Schatten-KI im Mittelstand: Wenn Mitarbeiter ChatGPT heimlich nutzen</h3>
+        <p>ChatGPT im Browser-Tab nebenan: Warum unkontrollierte KI-Nutzung ein Sicherheits- und Compliance-Risiko ist, und was dagegen hilft.</p>
+        <div class="blog-card-meta"><span>8. Juli 2026</span><span>6 Min. Lesezeit</span></div>
+      </a>
+      <a href="ki-agenten-eu-ai-act-checkliste.html" class="blog-card">
+        <span class="blog-card-cat">KI-Automatisierung</span>
+        <h3>KI-Agenten im Mittelstand: Warum der EU AI Act kein Blocker ist, sondern eine Checkliste</h3>
+        <p>Der EU AI Act klingt nach Blocker für KI-Projekte. Mit der richtigen Checkliste wird er zur Struktur, nicht zur Bremse.</p>
+        <div class="blog-card-meta"><span>20. Juni 2026</span><span>5 Min. Lesezeit</span></div>
+      </a>
       </div>
-      <div class="vorgehen-detail reveal reveal-delay-1">
-        <div class="vd-item">
-          <span class="vd-num">01</span>
-          <div class="vd-body">
-            <span class="vd-duration">Dauer: 3 bis 5 Tage</span>
-            <h3>Analyse</h3>
-            <p class="vd-text">Wir klären Prozess, Datenquellen, Rollen, Risiken und Zielbild. Dabei prüfen wir auch, welche Berechtigungen und Sicherheitsanforderungen der Prozess mit sich bringt, nicht erst am Ende.</p>
-            <ul class="vd-deliverables">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Prozess- und Datenquellen-Aufnahme</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Rollen- und Berechtigungsskizze</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Erste Risikoeinschätzung</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Konkretes Zielbild inklusive Machbarkeitseinschätzung</li>
-            </ul>
-          </div>
-        </div>
-        <div class="vd-item">
-          <span class="vd-num">02</span>
-          <div class="vd-body">
-            <span class="vd-duration">Dauer: typischerweise 2 bis 3 Wochen</span>
-            <h3>Prototyp</h3>
-            <p class="vd-text">Ein erster funktionsfähiger Workflow oder Portal-Ausschnitt zeigt, ob Automatisierung wirtschaftlich sinnvoll ist, bevor größere Investitionen anstehen.</p>
-            <ul class="vd-deliverables">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Funktionsfähiger Prototyp für den zentralen Anwendungsfall</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Erste Berechtigungs- und Freigabelogik</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Gemeinsame Bewertung: weiterbauen oder anpassen</li>
-            </ul>
-          </div>
-        </div>
-        <div class="vd-item">
-          <span class="vd-num">03</span>
-          <div class="vd-body">
-            <span class="vd-duration">Dauer: je nach Umfang, 3 bis 8 Wochen</span>
-            <h3>Umsetzung</h3>
-            <p class="vd-text">Portal, Datenbank, KI-Auswertung, Freigaben, Reports und Sicherheit werden sauber ausgebaut. Secrets-Management, Protokollierung und Rollenkonzept sind Teil der Umsetzung, nicht nachträgliche Ergänzung.</p>
-            <ul class="vd-deliverables">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Vollständig ausgebautes System oder Workflow</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Berechtigungskonzept und Secrets-Management produktiv</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Dokumentation für Betrieb und Nachweise</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Abnahme gemeinsam mit Ihrem Team</li>
-            </ul>
-          </div>
-        </div>
-        <div class="vd-item">
-          <span class="vd-num">04</span>
-          <div class="vd-body">
-            <span class="vd-duration">Dauer: laufend</span>
-            <h3>Betrieb</h3>
-            <p class="vd-text">Wartung, Weiterentwicklung, Backups, Monitoring und Security-Checks bleiben planbar. Ein System, das läuft, braucht weiterhin eine verantwortliche Ansprechperson.</p>
-            <ul class="vd-deliverables">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Laufendes Monitoring und Backups</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Regelmäßige Security-Checks</li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-11"/></svg>Weiterentwicklung nach Bedarf</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="cross-cutting reveal reveal-delay-2">
-        <h3>Sicherheits-Check gehört in jede Phase.</h3>
-        <p>Kein separates Nachgelagertes-Sicherheitsprojekt: Berechtigungen, Datenhaltung, Protokollierung und Freigaben werden in Analyse, Prototyp, Umsetzung und Betrieb jeweils mitgedacht, nicht erst am Ende geprüft.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">FAQ</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Häufige Fragen.</h2>
-      </div>
-      <div class="faq-list reveal reveal-delay-1">
-        <details class="faq-item"><summary>Wie schnell bekomme ich ein erstes Ergebnis?</summary><p>Ein erster Prototyp entsteht typischerweise in 2 bis 3 Wochen, abhängig von Komplexität und Datenlage.</p></details>
-        <details class="faq-item"><summary>Was kostet ein Projekt?</summary><p>Das hängt vom Umfang ab. Nach der Analysephase erhalten Sie eine konkrete Einschätzung, bevor größere Investitionen anstehen.</p></details>
-        <details class="faq-item"><summary>Muss ich mich auf ein Tool festlegen, bevor wir starten?</summary><p>Nein. Die passende Plattform oder Architektur ergibt sich aus der Analysephase, nicht umgekehrt.</p></details>
-        <details class="faq-item"><summary>Wie läuft die Zusammenarbeit ab, wenn das System live ist?</summary><p>Über die Betriebsphase hinweg bleiben Wartung, Monitoring und Security-Checks Teil der laufenden Zusammenarbeit, mit einer festen Ansprechperson.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Weiterlesen</span>
-      </div>
-      <div class="related-row reveal reveal-delay-1">
-        <a href="use-cases.html" class="pillar-link">Use Cases<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="ki-agenten.html" class="pillar-link">KI-Agenten<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="informationssicherheit.html" class="pillar-link">Informationssicherheit<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-final">
-    <h2 class="reveal">Bereit für den ersten Schritt?</h2>
-    <p class="reveal reveal-delay-1">Eine Analyse zeigt in der Regel schnell, ob und wie sich Ihr Prozess automatisieren lässt.</p>
-    <div class="hero-actions reveal reveal-delay-2">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="mailto:hello@corelead.solutions" class="btn btn-ghost"><span>E-Mail schreiben</span></a>
     </div>
   </section>
 
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead.svg" alt="Corelead"></a>
+        <a href="../" class="footer-logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
         <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
         <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
-        <a href="interim-it-leitung.html">Interim IT-Leitung</a>
-        <a href="informationssicherheit.html">Informationssicherheit</a>
-        <a href="ki-agenten.html">KI-Agenten</a>
-        <a href="workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="individualsoftware.html">Individualsoftware</a>
-        <a href="use-cases.html">Use Cases</a>
-        <a href="eu-ai-act.html">EU AI Act</a>
-        <a href="vorgehen.html">Vorgehen</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="faq.html">FAQ</a>
-        <a href="kontakt.html">Kontakt</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="impressum.html">Impressum</a>
+        <a href="../interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="../informationssicherheit.html">Informationssicherheit</a>
+        <a href="../ki-agenten.html">KI-Agenten</a>
+        <a href="../workflow-automatisierung.html">Workflow-Automatisierung</a>
+        <a href="../individualsoftware.html">Individualsoftware</a>
+        <a href="../use-cases.html">Use Cases</a>
+        <a href="../eu-ai-act.html">EU AI Act</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="../impressum.html">Impressum</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -849,13 +887,6 @@
 
     // Year
     document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <script>
-    // Headline mask reveal (section headers only, page-hero h1 already animates via CSS)
-    (function() {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduce) return;
-    })();
   </script>
 </body>
 </html>

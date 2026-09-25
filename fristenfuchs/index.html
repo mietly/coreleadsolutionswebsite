@@ -23,21 +23,21 @@
   <style>
 
     :root {
-      --bg:           #0a0a0a;
-      --bg-alt:       #0f0f0f;
-      --bg-card:      rgba(255,255,255,0.018);
-      --text:         rgba(255,255,255,0.95);
-      --text-soft:    rgba(255,255,255,0.65);
-      --text-dim:     rgba(255,255,255,0.45);
-      --text-faint:   rgba(255,255,255,0.22);
-      --text-ghost:   rgba(255,255,255,0.07);
-      --border:       rgba(255,255,255,0.07);
-      --border-hover: rgba(255,255,255,0.16);
+      --bg:           #fdfdfd;
+      --bg-alt:       #f6f6f6;
+      --bg-card:      rgba(10,10,10,0.025);
+      --text:         #1a1a1a;
+      --text-soft:    #3a3a3a;
+      --text-dim:     #444444;
+      --text-faint:   #555555;
+      --text-ghost:   rgba(10,10,10,0.13);
+      --border:       rgba(10,10,10,0.10);
+      --border-hover: rgba(10,10,10,0.22);
       --display:      'Bebas Neue', sans-serif;
       --body:         'Manrope', system-ui, sans-serif;
-      --accent:       #E8622C;
-      --accent-soft:  rgba(232,98,44,0.14);
-      --accent-faint: rgba(232,98,44,0.06);
+      --accent:       #c2410c;
+      --accent-soft:  rgba(194,65,12,0.14);
+      --accent-faint: rgba(194,65,12,0.07);
     }
 
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -51,7 +51,7 @@
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
     }
-    ::selection { background: var(--accent-soft); color: #fff; }
+    ::selection { background: var(--accent-soft); color: #101010; }
 
     .wrap { max-width: 1180px; margin: 0 auto; }
 
@@ -99,7 +99,7 @@
     }
     header.scrolled {
       padding: 15px 48px;
-      background: rgba(10,10,10,0.86);
+      background: rgba(253,253,253,0.90);
       backdrop-filter: blur(24px);
       -webkit-backdrop-filter: blur(24px);
       border-bottom-color: var(--border);
@@ -114,7 +114,7 @@
       font-family: var(--body);
       font-size: 10.5px;
       font-weight: 600;
-      color: rgba(255,255,255,0.58);
+      color: #4a4a4a;
       text-decoration: none;
       text-transform: uppercase;
       letter-spacing: 2.1px;
@@ -159,7 +159,7 @@
       transform: translateX(-50%) translateY(6px);
       min-width: 240px;
       padding: 10px;
-      background: rgba(10,10,10,0.97);
+      background: rgba(253,253,253,0.98);
       border: 1px solid var(--border);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
@@ -180,15 +180,15 @@
       padding: 11px 14px;
       font-size: 12px;
       font-weight: 500;
-      color: rgba(255,255,255,0.62);
+      color: #444444;
       text-decoration: none;
       letter-spacing: 0.2px;
       border-radius: 2px;
       transition: background 0.25s ease, color 0.25s ease;
       white-space: nowrap;
     }
-    .dropdown-link:hover  { background: rgba(255,255,255,0.05); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(255,255,255,0.04); }
+    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
+    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
 
     .nav-cta {
       font-family: var(--body);
@@ -254,7 +254,7 @@
       transition: color 0.4s ease, border-color 0.4s ease;
     }
     .btn span { position: relative; z-index: 1; }
-    .btn-primary { background: var(--accent); color: #0a0a0a; border-color: var(--accent); }
+    .btn-primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
     .btn-primary::before {
       content: '';
       position: absolute;
@@ -268,7 +268,7 @@
     }
     .btn-primary:hover { color: var(--accent); }
     .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(255,255,255,0.24); }
+    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
     .btn-ghost::before {
       content: '';
       position: absolute;
@@ -313,7 +313,7 @@
       bottom: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.12), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
     }
     .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
     .page-hero h1 {
@@ -366,7 +366,7 @@
       top: 0; left: 50%;
       transform: translateX(-50%);
       width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(255,255,255,0.10), transparent);
+      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
     }
     .section-head { max-width: 760px; margin-bottom: 64px; }
     .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
@@ -514,7 +514,7 @@
     /* ── Feature cards (3-col numbered) ── */
     .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
     .why-card { background: var(--bg); padding: 44px 36px; transition: background 0.4s ease; }
-    .why-card:hover { background: rgba(255,255,255,0.02); }
+    .why-card:hover { background: rgba(10,10,10,0.028); }
     .why-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--accent); opacity: 0.55; line-height: 1; margin-bottom: 20px; transition: opacity 0.4s ease; }
     .why-card:hover .why-num { opacity: 1; }
     .why-card h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
@@ -545,7 +545,7 @@
 <body>
 
   <header id="header">
-    <a href="../" class="logo"><img src="../logo-corelead.svg" alt="Corelead"></a>
+    <a href="../" class="logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
       <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="../interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
@@ -562,7 +562,6 @@
           <a href="../use-cases.html" class="dropdown-link">Use Cases</a>
         </div>
       </div>
-      <a href="../vorgehen.html" class="nav-link">Vorgehen</a>
       <a href="../blog/index.html" class="nav-link">Blog</a>
       <a href="../kontakt.html" class="nav-link">Kontakt</a>
       <a href="../kontakt.html" class="nav-cta">Projekt besprechen</a>
@@ -631,14 +630,14 @@
 
   <section class="block">
     <div class="wrap">
-      <p style="font-size:13px;color:var(--text-dim);line-height:1.8;max-width:680px;">Fristenfuchs bietet keine Rechtsberatung. Die App unterstützt bei der Berechnung gesetzlicher Regelfristen, ersetzt aber keine individuelle rechtliche Prüfung im Einzelfall. Fristenfuchs ist eine App der Corelead GmbH, München. Impressum und rechtliche Angaben finden Sie unter <a href="../impressum.html" style="color:rgba(255,255,255,0.75);">corelead.org/impressum</a>.</p>
+      <p style="font-size:13px;color:var(--text-dim);line-height:1.8;max-width:680px;">Fristenfuchs bietet keine Rechtsberatung. Die App unterstützt bei der Berechnung gesetzlicher Regelfristen, ersetzt aber keine individuelle rechtliche Prüfung im Einzelfall. Fristenfuchs ist eine App der Corelead GmbH, München. Impressum und rechtliche Angaben finden Sie unter <a href="../impressum.html" style="color:#363636;">corelead.org/impressum</a>.</p>
     </div>
   </section>
 
   <footer>
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="../" class="footer-logo"><img src="../logo-corelead.svg" alt="Corelead"></a>
+        <a href="../" class="footer-logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
         <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
       </div>
       <div class="footer-links">
@@ -652,7 +651,6 @@
         <a href="../individualsoftware.html">Individualsoftware</a>
         <a href="../use-cases.html">Use Cases</a>
         <a href="../eu-ai-act.html">EU AI Act</a>
-        <a href="../vorgehen.html">Vorgehen</a>
         <a href="../blog/index.html">Blog</a>
         <a href="../faq.html">FAQ</a>
         <a href="../kontakt.html">Kontakt</a>
