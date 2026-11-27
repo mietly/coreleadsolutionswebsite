@@ -6,5 +6,6 @@ Disallow: /stille/datenschutz/
 Disallow: /fristenfuchs/datenschutz/
 Disallow: /neustart31/datenschutz/
 Disallow: /spar52/datenschutz/
+Disallow: /kauffrei/datenschutz/
 
 Sitemap: https://corelead.org/sitemap.xml
