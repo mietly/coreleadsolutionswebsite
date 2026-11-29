@@ -8,5 +8,6 @@ Disallow: /neustart31/datenschutz/
 Disallow: /spar52/datenschutz/
 Disallow: /kauffrei/datenschutz/
 Disallow: /schulkind/datenschutz/
+Disallow: /babynamen/datenschutz/
 
 Sitemap: https://corelead.org/sitemap.xml
