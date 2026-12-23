@@ -1,713 +1,24 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interim IT-Leitung München und IT-Security-Check | Corelead</title>
-  <meta name="description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
-  <link rel="canonical" href="https://corelead.org/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Corelead">
-  <meta property="og:title" content="Interim IT-Leitung München und IT-Security-Check | Corelead">
-  <meta property="og:description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
-  <meta property="og:url" content="https://corelead.org/">
-  <meta property="og:image" content="https://corelead.org/og-image.png">
-  <meta property="og:locale" content="de_DE">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Interim IT-Leitung München und IT-Security-Check | Corelead">
-  <meta name="twitter:description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
-  <meta name="twitter:image" content="https://corelead.org/og-image.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-
-    :root {
-      --bg:           #fdfdfd;
-      --bg-alt:       #f6f6f6;
-      --bg-card:      rgba(10,10,10,0.025);
-      --text:         #1a1a1a;
-      --text-soft:    #3a3a3a;
-      --text-dim:     #444444;
-      --text-faint:   #555555;
-      --text-ghost:   rgba(10,10,10,0.13);
-      --border:       rgba(10,10,10,0.10);
-      --border-hover: rgba(10,10,10,0.22);
-      --display:      'Bebas Neue', sans-serif;
-      --body:         'Manrope', system-ui, sans-serif;
-    }
-
-    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
-
-    body {
-      font-family: var(--body);
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.6;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-    }
-    ::selection { background: rgba(10,10,10,0.14); color: #101010; }
-
-    .wrap { max-width: 1180px; margin: 0 auto; }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      color: var(--text-faint);
-      margin-bottom: 26px;
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1),
-                  transform 0.9s cubic-bezier(0.16,1,0.3,1);
-    }
-    .reveal.visible  { opacity: 1; transform: none; }
-    .reveal-delay-1  { transition-delay: 0.08s; }
-    .reveal-delay-2  { transition-delay: 0.16s; }
-    .reveal-delay-3  { transition-delay: 0.24s; }
-    .reveal-delay-4  { transition-delay: 0.32s; }
-    .reveal-delay-5  { transition-delay: 0.40s; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; transition: none; }
-      *, *::before, *::after { animation-duration: 0.001s !important; }
-      html { scroll-behavior: auto; }
-    }
-
-    /* ── Header ── */
-    header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 26px 48px;
-      border-bottom: 1px solid transparent;
-      transition: padding 0.4s ease, background 0.4s ease,
-                  backdrop-filter 0.4s ease, border-color 0.4s ease;
-    }
-    header.scrolled {
-      padding: 15px 48px;
-      background: rgba(253,253,253,0.90);
-      backdrop-filter: blur(24px);
-      -webkit-backdrop-filter: blur(24px);
-      border-bottom-color: var(--border);
-    }
-
-    .logo { display: inline-flex; align-items: center; text-decoration: none; line-height: 1; }
-    .logo img { height: 26px; width: auto; }
-
-    nav { display: flex; gap: 28px; align-items: center; }
-
-    nav a.nav-link, .dropdown-trigger {
-      font-family: var(--body);
-      font-size: 10.5px;
-      font-weight: 600;
-      color: #4a4a4a;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 2.1px;
-      transition: color 0.3s;
-      position: relative;
-      white-space: nowrap;
-      background: none;
-      border: none;
-      cursor: pointer;
-    }
-    nav a.nav-link::after {
-      content: '';
-      position: absolute;
-      bottom: -4px; left: 0;
-      width: 0; height: 1px;
-      background: var(--text);
-      transition: width 0.3s ease;
-    }
-    nav a.nav-link:hover        { color: var(--text); }
-    nav a.nav-link:hover::after { width: 100%; }
-    nav a.nav-link.active       { color: var(--text); }
-    nav a.nav-link.active::after{ width: 100%; }
-
-    .nav-external { display: inline-flex; align-items: center; gap: 6px; }
-    .nav-external svg { opacity: 0.55; transition: opacity 0.3s, transform 0.3s; }
-    .nav-external:hover svg { opacity: 1; transform: translate(1px,-1px); }
-
-    /* ── Dropdown ── */
-    .nav-item { position: relative; display: flex; align-items: center; }
-    .dropdown-trigger { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; }
-    .dropdown-trigger .chev { transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); flex-shrink: 0; }
-    .nav-item:hover .dropdown-trigger,
-    .nav-item.open .dropdown-trigger,
-    .dropdown-trigger:focus-visible { color: var(--text); }
-    .nav-item:hover .chev, .nav-item.open .chev { transform: rotate(180deg); }
-    .nav-item.current > .dropdown-trigger { color: var(--text); }
-
-    .dropdown-panel {
-      position: absolute;
-      top: calc(100% + 22px);
-      left: 50%;
-      transform: translateX(-50%) translateY(6px);
-      min-width: 240px;
-      padding: 10px;
-      background: rgba(253,253,253,0.98);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.16,1,0.3,1), visibility 0s linear 0.3s;
-      z-index: 999;
-    }
-    .nav-item:hover .dropdown-panel,
-    .nav-item.open .dropdown-panel,
-    .nav-item:focus-within .dropdown-panel {
-      opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0);
-      pointer-events: auto; transition-delay: 0s;
-    }
-    .dropdown-link {
-      display: block;
-      padding: 11px 14px;
-      font-size: 12px;
-      font-weight: 500;
-      color: #444444;
-      text-decoration: none;
-      letter-spacing: 0.2px;
-      border-radius: 2px;
-      transition: background 0.25s ease, color 0.25s ease;
-      white-space: nowrap;
-    }
-    .dropdown-link:hover  { background: rgba(10,10,10,0.058); color: var(--text); }
-    .dropdown-link.active { color: var(--text); background: rgba(10,10,10,0.048); }
-
-    .nav-cta {
-      font-family: var(--body);
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2.2px;
-      text-transform: uppercase;
-      text-decoration: none;
-      color: var(--text);
-      padding: 10px 22px;
-      border: 1px solid var(--border-hover);
-      position: relative;
-      overflow: hidden;
-      transition: color 0.4s ease, border-color 0.4s ease;
-      white-space: nowrap;
-    }
-    .nav-cta::before {
-      content: '';
-      position: absolute;
-      top: 0; left: -100%;
-      width: 100%; height: 100%;
-      background: var(--text);
-      transition: left 0.4s cubic-bezier(0.16,1,0.3,1);
-      z-index: -1;
-    }
-    .nav-cta:hover { color: var(--bg); border-color: var(--text); }
-    .nav-cta:hover::before { left: 0; }
-
-    /* ── Mobile menu toggle ── */
-    .menu-toggle {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 6px;
-      z-index: 1100;
-    }
-    .menu-toggle span {
-      width: 24px; height: 1.5px;
-      background: var(--text);
-      transition: transform 0.35s ease, opacity 0.3s ease;
-    }
-    body.menu-open .menu-toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-    body.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
-    body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
-
-    /* ── Buttons ── */
-    .btn {
-      display: inline-block;
-      position: relative;
-      font-family: var(--body);
-      font-size: 10.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      text-decoration: none;
-      padding: 16px 40px;
-      border: 1px solid var(--text);
-      overflow: hidden;
-      cursor: pointer;
-      transition: color 0.4s ease, border-color 0.4s ease;
-    }
-    .btn span { position: relative; z-index: 1; }
-    .btn-primary { background: var(--text); color: var(--bg); }
-    .btn-primary::before {
-      content: '';
-      position: absolute;
-      top: 50%; left: 50%;
-      width: 0; height: 0;
-      background: var(--bg);
-      border-radius: 50%;
-      transform: translate(-50%,-50%);
-      transition: width 0.55s ease, height 0.55s ease;
-      z-index: 0;
-    }
-    .btn-primary:hover { color: var(--text); }
-    .btn-primary:hover::before { width: 620px; height: 620px; }
-    .btn-ghost { background: transparent; color: var(--text); border-color: rgba(10,10,10,0.312); }
-    .btn-ghost::before {
-      content: '';
-      position: absolute;
-      top: 0; left: -100%;
-      width: 100%; height: 100%;
-      background: var(--text);
-      transition: left 0.45s cubic-bezier(0.16,1,0.3,1);
-      z-index: 0;
-    }
-    .btn-ghost:hover { color: var(--bg); border-color: var(--text); }
-    .btn-ghost:hover::before { left: 0; }
-
-    @keyframes fadeInUp   { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
-    @keyframes fadeInDown { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
-
-    /* ── Page Hero (subpages) ── */
-    .page-hero {
-      padding: 168px 48px 96px;
-      text-align: center;
-      position: relative;
-    }
-    .page-hero::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 50%;
-      transform: translateX(-50%);
-      width: 1px; height: 60px;
-      background: linear-gradient(to bottom, rgba(10,10,10,0.14), transparent);
-    }
-    .page-hero .eyebrow { opacity: 0; animation: fadeInDown 0.8s 0.15s forwards; }
-    .page-hero h1 {
-      font-family: var(--display);
-      font-size: clamp(32px, 4.5vw, 56px);
-      font-weight: 400;
-      color: var(--text);
-      letter-spacing: 2px;
-      margin-bottom: 24px;
-      opacity: 0;
-      animation: fadeInUp 1s 0.3s forwards;
-    }
-    .page-hero p {
-      font-size: 15px;
-      font-weight: 400;
-      color: var(--text-dim);
-      max-width: 620px;
-      margin: 0 auto;
-      line-height: 1.85;
-      opacity: 0;
-      animation: fadeInUp 1s 0.5s forwards;
-    }
-    .page-hero .hero-actions {
-      margin-top: 40px;
-      display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
-      opacity: 0; animation: fadeInUp 1s 0.65s forwards;
-    }
-
-    /* ── Section base ── */
-    section.block { padding: 130px 48px; position: relative; }
-    .block.alt { background: var(--bg-alt); }
-    .block.alt::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 50%;
-      transform: translateX(-50%);
-      width: 1px; height: 58px;
-      background: linear-gradient(to bottom, rgba(10,10,10,0.12), transparent);
-    }
-    .section-head { max-width: 760px; margin-bottom: 64px; }
-    .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
-    .section-head h2 {
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: clamp(30px, 4vw, 52px);
-      letter-spacing: 1.5px;
-      line-height: 1.05;
-      color: var(--text);
-      margin-bottom: 22px;
-    }
-    .section-head p { font-size: 15px; color: var(--text-dim); line-height: 1.85; max-width: 600px; }
-    .section-head.center p { margin: 0 auto; }
-
-    .placeholder-note {
-      font-size: 12px;
-      color: var(--text-faint);
-      border: 1px dashed var(--border-hover);
-      padding: 18px 22px;
-      max-width: 620px;
-    }
-
-    /* ── Closing CTA ── */
-    .cta-final {
-      background: var(--bg-alt);
-      padding: 150px 48px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .cta-final::before {
-      content: '';
-      position: absolute;
-      top: 50%; left: 50%;
-      transform: translate(-50%,-50%);
-      width: 680px; height: 680px;
-      background: radial-gradient(circle, rgba(10,10,10,0.035) 0%, transparent 65%);
-      pointer-events: none;
-    }
-    .cta-final h2 {
-      font-family: var(--display);
-      font-weight: 400;
-      font-size: clamp(30px, 4.4vw, 58px);
-      letter-spacing: 1.5px;
-      line-height: 1.05;
-      margin-bottom: 20px;
-      position: relative;
-      max-width: 820px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .cta-final p {
-      font-size: 15px;
-      color: var(--text-dim);
-      max-width: 560px;
-      margin: 0 auto 46px;
-      line-height: 1.85;
-      position: relative;
-    }
-    .cta-final .hero-actions { animation: none; opacity: 1; display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
-
-    /* ── Footer ── */
-    footer {
-      background: var(--bg);
-      border-top: 1px solid var(--border);
-      padding: 64px 48px 40px;
-    }
-    .footer-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 48px;
-      flex-wrap: wrap;
-      margin-bottom: 48px;
-    }
-    .footer-brand { max-width: 320px; }
-    .footer-brand .footer-logo { display: inline-block; margin-bottom: 18px; opacity: 0.85; }
-    .footer-brand .footer-logo img { height: 22px; width: auto; }
-    .footer-brand p { font-size: 13px; color: var(--text-dim); line-height: 1.7; }
-    .footer-links { display: flex; gap: 28px; flex-wrap: wrap; }
-    .footer-links a {
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--text-faint);
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      transition: color 0.3s;
-    }
-    .footer-links a:hover { color: var(--text-soft); }
-    .footer-bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      padding-top: 28px;
-      border-top: 1px solid var(--border);
-    }
-    .footer-bottom small { font-size: 11px; color: var(--text-faint); letter-spacing: 0.3px; }
-
-    /* ── Responsive ── */
-    @media (max-width: 768px) {
-      header, header.scrolled { padding: 16px 24px; }
-
-      nav {
-        position: fixed;
-        top: 0; right: 0; bottom: 0; left: 0;
-        width: 100%; height: 100vh;
-        z-index: 1050;
-        flex-direction: column;
-        justify-content: center;
-        gap: 22px;
-        background: var(--bg);
-        transform: translateX(100%);
-        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
-        overflow-y: auto;
-        padding: 100px 24px 40px;
-      }
-      body.menu-open { overflow: hidden; }
-      body.menu-open nav { transform: translateX(0); }
-      nav a.nav-link, .dropdown-trigger { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
-      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
-      .menu-toggle { display: flex; }
-
-      .nav-item { flex-direction: column; align-items: center; width: 100%; }
-      .dropdown-trigger { justify-content: center; width: 100%; padding: 8px 0; }
-      .dropdown-panel {
-        position: static;
-        transform: none;
-        opacity: 1; visibility: visible; pointer-events: auto;
-        min-width: 0; width: 100%;
-        max-height: 0; overflow: hidden;
-        padding: 0; margin: 0;
-        background: none; border: none; backdrop-filter: none;
-        transition: max-height 0.4s cubic-bezier(0.16,1,0.3,1);
-      }
-      .nav-item.open .dropdown-panel { max-height: 300px; padding-top: 6px; }
-      .dropdown-link { text-align: center; font-size: 13px; padding: 10px 0; }
-
-      .page-hero { padding: 130px 24px 72px; }
-      section.block { padding: 90px 24px; }
-      .section-head { margin-bottom: 44px; }
-      .cta-final { padding: 100px 24px; }
-      .cta-final .hero-actions, .page-hero .hero-actions { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; margin-left: auto; margin-right: auto; }
-      .btn { text-align: center; }
-
-      footer { padding: 48px 24px 32px; }
-      .footer-bottom { flex-direction: column; align-items: flex-start; }
-    }
-
-
-    /* ── Hero (index only) ── */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 150px 48px 110px;
-      overflow: hidden;
-    }
-    #particle-canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; }
-    .hero::after {
-      content: '';
-      position: absolute; inset: 0;
-      background: radial-gradient(circle at 50% 42%, transparent 30%, rgba(253,253,253,0.55) 100%);
-      pointer-events: none; z-index: 1;
-    }
-    .hero-content { position: relative; z-index: 2; max-width: 980px; }
-
-    .hero h1 {
-      font-family: var(--display); font-weight: 400;
-      font-size: clamp(40px, 6.4vw, 88px); letter-spacing: 3px;
-      color: var(--text); text-transform: uppercase; line-height: 1.02;
-      margin-bottom: 34px;
-    }
-    .hero h1 .line { display: block; opacity: 0; transform: translateY(26px); animation: heroLine 1s forwards; }
-    .hero h1 .line:nth-child(1) { animation-delay: 0.45s; }
-    .hero h1 .line:nth-child(2) { animation-delay: 0.60s; color: #4f4f4f; }
-    .hero h1 .line:nth-child(3) { animation-delay: 0.75s; }
-    @keyframes heroLine { to { opacity: 1; transform: none; } }
-
-    .hero-sub {
-      font-size: 15.5px; color: var(--text-dim); line-height: 1.85;
-      max-width: 620px; margin: 0 auto 44px;
-      opacity: 0; animation: fadeInUp 1s 0.95s forwards;
-    }
-
-    .hero-actions {
-      display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
-      opacity: 0; animation: fadeInUp 1s 1.25s forwards;
-    }
-
-    .scroll-indicator { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); z-index: 2; opacity: 0; animation: fadeInUp 1s 1.5s forwards; }
-    .scroll-indicator .line {
-      width: 1px; height: 50px;
-      background: linear-gradient(to bottom, rgba(10,10,10,0.24), transparent);
-      margin: 0 auto; position: relative; overflow: hidden;
-    }
-    .scroll-indicator .line::after {
-      content: ''; position: absolute; top: -50px; width: 1px; height: 50px;
-      background: linear-gradient(to bottom, transparent, var(--text));
-      animation: scrollLine 2.5s ease-in-out infinite;
-    }
-    @keyframes scrollLine { 0% { top: -50px; } 100% { top: 50px; } }
-
-    @media (max-width: 768px) {
-      .hero { padding: 130px 24px 90px; }
-      .hero h1 { font-size: clamp(24px, 7.6vw, 44px); letter-spacing: 1px; }
-    }
-
-    /* ── Leistungs-Karten ── */
-    .pillar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
-    .pillar-card { background: var(--bg); padding: 56px 52px; display: flex; flex-direction: column; }
-    .pillar-card p { font-size: 14px; color: var(--text-dim); line-height: 1.8; margin-bottom: 30px; }
-    .pillar-card .pillar-link { margin-top: auto; }
-    .pillar-card h3 {
-      font-family: var(--display); font-weight: 400;
-      font-size: clamp(24px, 2.8vw, 32px); letter-spacing: 1px; line-height: 1.1;
-      color: var(--text); margin-bottom: 24px;
-    }
-    .pillar-list { list-style: none; margin-bottom: 30px; }
-    .pillar-list li {
-      display: flex; align-items: flex-start; gap: 14px;
-      padding: 15px 0; border-top: 1px solid var(--border);
-      font-size: 13.5px; color: var(--text-soft); line-height: 1.6;
-    }
-    .pillar-list li:last-child { border-bottom: 1px solid var(--border); }
-    .pillar-list li svg { flex-shrink: 0; margin-top: 3px; color: var(--text-dim); }
-    .pillar-link {
-      display: inline-flex; align-items: center; gap: 8px;
-      font-size: 10.5px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
-      color: var(--text); text-decoration: none; transition: gap 0.3s ease;
-    }
-    .pillar-link:hover { gap: 12px; }
-
-    /* ── Use-case list ── */
-    .uc-list { border-top: 1px solid var(--border); }
-    .uc-row {
-      position: relative; display: flex; align-items: center; justify-content: space-between;
-      gap: 24px; padding: 28px 26px 28px 0; border-bottom: 1px solid var(--border);
-      overflow: hidden; transition: padding 0.55s cubic-bezier(0.16,1,0.3,1), background 0.5s ease;
-    }
-    .uc-row::before {
-      content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%);
-      width: 2px; height: 0; background: var(--text); transition: height 0.55s cubic-bezier(0.16,1,0.3,1);
-    }
-    .uc-row:hover, .uc-row:focus-within { background: rgba(10,10,10,0.03); padding-left: 26px; }
-    .uc-row:hover::before, .uc-row:focus-within::before { height: 64%; }
-    .uc-row:focus-visible { outline: none; }
-    .uc-main { display: flex; align-items: baseline; gap: 26px; position: relative; z-index: 2; min-width: 0; }
-    .uc-idx {
-      font-family: var(--display); font-size: 24px; letter-spacing: 1px;
-      color: var(--text-ghost); line-height: 1; min-width: 40px; flex-shrink: 0;
-      transition: color 0.5s ease;
-    }
-    .uc-row:hover .uc-idx, .uc-row:focus-within .uc-idx { color: var(--text); }
-    .uc-text { min-width: 0; }
-    .uc-tag {
-      display: block; font-size: 9.5px; font-weight: 700; letter-spacing: 2.5px;
-      text-transform: uppercase; color: var(--text-faint); margin-bottom: 10px; transition: color 0.5s ease;
-    }
-    .uc-row:hover .uc-tag, .uc-row:focus-within .uc-tag { color: var(--text-dim); }
-    .uc-text h3 {
-      font-family: var(--body); font-size: clamp(17px, 2vw, 22px); font-weight: 600;
-      letter-spacing: 0.2px; color: var(--text); line-height: 1.18;
-    }
-    .uc-desc {
-      font-size: 13.5px; color: var(--text-dim); line-height: 1.7; max-width: 560px;
-      max-height: 0; opacity: 0; overflow: hidden; margin-top: 0;
-      transition: max-height 0.6s cubic-bezier(0.16,1,0.3,1), opacity 0.5s ease, margin-top 0.5s ease;
-    }
-    .uc-row:hover .uc-desc, .uc-row:focus-within .uc-desc { max-height: 160px; opacity: 1; margin-top: 12px; }
-    .uc-security { display: block; margin-top: 8px; color: var(--text-faint); font-size: 12px; }
-    .uc-arrow { position: relative; z-index: 2; flex-shrink: 0; color: var(--text-faint); transition: color 0.45s ease, transform 0.55s cubic-bezier(0.16,1,0.3,1); }
-    .uc-row:hover .uc-arrow, .uc-row:focus-within .uc-arrow { color: var(--text); transform: translateX(7px); }
-
-    /* ── Situations-Karten (Interim) ── */
-    .sit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
-    .sit-card { background: var(--bg); padding: 40px 30px 44px; transition: background 0.4s ease; }
-    .sit-card:hover { background: rgba(10,10,10,0.028); }
-    .sit-card .eyebrow { margin-bottom: 18px; color: var(--text-faint); }
-    .sit-card h3 { font-family: var(--body); font-size: 15.5px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.3px; }
-    .sit-card p { font-size: 12.5px; color: var(--text-dim); line-height: 1.75; }
-
-    /* ── Security split ── */
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-    .sec-list { list-style: none; display: flex; flex-direction: column; }
-    .sec-list li { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; border-top: 1px solid var(--border); font-size: 14px; color: var(--text-soft); }
-    .sec-list li:last-child { border-bottom: 1px solid var(--border); }
-    .sec-list li svg { flex-shrink: 0; margin-top: 2px; color: var(--text-dim); }
-    .note { margin-top: 30px; font-size: 12.5px; color: var(--text-faint); line-height: 1.7; max-width: 460px; padding-left: 16px; border-left: 1px solid var(--border); }
-
-
-
-    /* ── Headline mask + split-stagger reveal ── */
-    .rt-word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.06em; margin-bottom: -0.06em; }
-    .rt-word > span { display: inline-block; transform: translateY(118%); transition: transform 0.75s cubic-bezier(0.16,1,0.3,1); }
-    .reveal-text.in .rt-word > span { transform: translateY(0); }
-
-    @media (max-width: 980px) {
-      .sit-grid { grid-template-columns: repeat(2, 1fr); }
-      .split { grid-template-columns: 1fr; gap: 48px; }
-    }
-    @media (max-width: 768px) {
-      .pillar-grid { grid-template-columns: 1fr; }
-      .pillar-card { padding: 40px 28px; }
-      .uc-row { padding: 22px 0; }
-      .uc-row:hover, .uc-row:focus-within { padding-left: 0; }
-      .uc-main { gap: 16px; }
-      .uc-idx { font-size: 19px; min-width: 30px; }
-      .uc-text h3 { font-size: 17px; }
-      .uc-desc { max-height: none; opacity: 1; margin-top: 10px; }
-      .uc-arrow { display: none; }
-      .sit-grid { grid-template-columns: 1fr; }
-      .sit-card { padding: 34px 26px; }
-    }
-
-  
-    /* ── Burger-Menue auch zwischen 769 und 1100px (Navigation passt dort nicht in eine Zeile) ── */
-    @media (min-width: 769px) and (max-width: 1100px) {
-      header, header.scrolled { padding: 16px 32px; }
-      #nav {
-        position: fixed; top: 0; right: 0; bottom: 0; left: 0;
-        width: 100%; height: 100vh; z-index: 1050;
-        flex-direction: column; justify-content: center; gap: 22px;
-        background: var(--bg); transform: translateX(100%);
-        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
-        overflow-y: auto; padding: 100px 24px 40px;
-      }
-      body.menu-open { overflow: hidden; }
-      body.menu-open #nav { transform: translateX(0); }
-      #nav a.nav-link { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
-      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
-      .menu-toggle { display: flex; }
-    }
-    /* ── Neupositionierung 2026-12 ── */
-    .pillar-grid.three { grid-template-columns: repeat(3, 1fr); }
-    .pillar-grid.three .pillar-card { padding: 48px 40px; }
-    .kpi-band { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .kpi { padding: 40px 28px 36px; border-left: 1px solid var(--border); }
-    .kpi:first-child { border-left: none; padding-left: 0; }
-    .kpi-num { display: block; font-family: var(--display); font-size: clamp(38px, 4.4vw, 60px); letter-spacing: 1px; line-height: 1; color: var(--text); margin-bottom: 14px; }
-    .kpi-label { font-size: 14px; color: var(--text-dim); line-height: 1.6; }
-    .kpi-note { margin-top: 26px; font-size: 12.5px; color: var(--text-faint); }
-    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
-    .step { background: var(--bg); padding: 40px 30px 44px; }
-    .step-num { font-family: var(--display); font-size: 30px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; margin-bottom: 20px; }
-    .step h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); margin-bottom: 12px; letter-spacing: 0.2px; line-height: 1.3; }
-    .step p { font-size: 13.5px; color: var(--text-dim); line-height: 1.75; }
-    .teaser { padding: 56px 48px; border-top: 1px solid var(--border); }
-    .teaser .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; flex-wrap: wrap; }
-    .teaser p { font-size: 14px; color: var(--text-dim); line-height: 1.7; max-width: 680px; }
-    .teaser p strong { color: var(--text-soft); font-weight: 600; }
-    @media (max-width: 980px) {
-      .pillar-grid.three { grid-template-columns: 1fr; }
-      .kpi-band { grid-template-columns: repeat(2, 1fr); }
-      .kpi:nth-child(3) { border-left: none; padding-left: 0; }
-      .kpi:nth-child(n+3) { border-top: 1px solid var(--border); }
-      .steps { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 768px) {
-      .kpi-band { grid-template-columns: 1fr; }
-      .kpi { border-left: none; padding: 28px 0; }
-      .kpi + .kpi { border-top: 1px solid var(--border); }
-      .steps { grid-template-columns: 1fr; }
-      .step { padding: 32px 26px; }
-      .teaser { padding: 44px 24px; }
-    }
-
-  </style>
-  <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interim IT-Leitung München und IT-Security-Check | Corelead</title>
+<meta name="description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
+<link rel="canonical" href="https://corelead.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Corelead">
+<meta property="og:title" content="Interim IT-Leitung München und IT-Security-Check | Corelead">
+<meta property="og:description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
+<meta property="og:url" content="https://corelead.org/">
+<meta property="og:image" content="https://corelead.org/og-image.png">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Interim IT-Leitung München und IT-Security-Check | Corelead">
+<meta name="twitter:description" content="Interim IT-Leitung, IT-Bestandsaufnahme und Security-Checks für Microsoft 365, Entra ID und Active Directory. IT-Führung und Sicherheit auf Zeit für den Mittelstand.">
+<meta name="twitter:image" content="https://corelead.org/og-image.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -724,369 +35,228 @@
     }
   }
   </script>
+<style>
+:root{--ink:#2d2e36;--txt:#353535;--mute:#77777f;--line:#e8e8e8;--foot:#101015;--warm:#f6f4f0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#fff;color:var(--txt);font:400 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2{font:400 clamp(36px,4vw,54px)/1.05 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1.5px;color:var(--ink);text-align:center;margin:0;text-wrap:balance}
+h1{text-transform:uppercase;letter-spacing:3px}
+h3{font:400 28px/1.1 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1px;color:var(--ink);margin:0}
+.cap{font:400 14px/1.3 Manrope,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#0a0a0a;text-decoration:none}
+.kicker{font:600 11.5px/1 Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:#0a0a0a;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:12px 24px;border-radius:4px;min-height:44px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover,.btn:focus-visible{outline:2px solid #0a0a0a;outline-offset:3px}
+.more{display:inline-block;margin-top:22px;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.lead{max-width:640px;margin:20px auto 0;text-align:center;color:var(--txt)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Logo 1:1 wie corelead.org: CORE #151515 + LEAD #999, Bebas Neue */
+.wm{font:400 34px/1 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:2px;text-decoration:none;white-space:nowrap}
+.wm .a{color:#151515}.wm .b{color:#999}
+
+/* Kopf */
+.hd{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(6px)}
+.hd .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:84px}
+.hd nav{display:flex;align-items:center;gap:clamp(12px,1.7vw,26px)}
+.hd nav.r{justify-content:flex-end}
+.hd nav a{font:600 11.5px/1 Manrope;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:10px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.hd nav a:hover,.hd nav a:focus-visible{border-color:var(--ink);outline:none}
+.hd nav a.cta{background:#151515;color:#fff;padding:13px 18px;border:0}
+.hd nav a.cta:hover,.hd nav a.cta:focus-visible{background:#3a3a3a}
+.logo{padding:0 28px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer;place-items:center}
+@media(max-width:1240px){
+  .hd .wrap{grid-template-columns:1fr auto;height:68px}
+  .hd nav{display:none}.logo{padding:0}.burger{display:grid}
+  .hd.open .wrap{height:auto;padding-block:12px}
+  .hd.open nav{display:flex;grid-column:1/-1;flex-direction:column;gap:0;align-items:flex-start}
+  .hd.open nav.l{order:3}.hd.open nav.r{order:4}
+  .hd.open nav.l{padding-top:8px}.hd.open nav.r{justify-content:flex-start;padding-bottom:10px}
+  .hd nav a{padding:14px 0}
+  .hd nav a.cta{padding:14px 16px;margin-top:6px;align-self:flex-start}
+}
+
+/* Hero */
+.hero{height:clamp(340px,72vh,760px);overflow:hidden;background:#0b0b0c}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+
+/* Intro */
+.intro{text-align:center;padding-block:60px 30px}
+.intro h1{font-size:clamp(46px,5.6vw,76px);line-height:1.02}
+.intro .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5}
+
+/* Leistungen */
+.svc{padding-block:60px 20px}
+.svc h2{margin-bottom:10px}
+.svc .lead{margin-bottom:40px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tile{display:grid;gap:18px;justify-items:center;align-content:start;text-decoration:none}
+.tile .im{width:100%;aspect-ratio:3/4;overflow:hidden;background:#ddd}
+.tile img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .8s}
+.tile:hover img,.tile:focus-visible img{filter:grayscale(0);transform:scale(1.03)}
+.tile p{margin:0;font-size:15px;color:var(--mute);text-align:center;max-width:36ch;line-height:1.5}
+.tile h3{font-size:30px;margin-top:-6px}
+.tile .lnk{font-size:14px;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
+.ctr{text-align:center;padding-block:56px 40px}
+@media(max-width:860px){.tiles{grid-template-columns:1fr;gap:44px}.tile .im{aspect-ratio:4/3}}
+
+/* Interim 2x2 */
+.proj{padding-block:50px 40px}
+.proj .lead{margin-bottom:40px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}
+.pj{display:grid;gap:12px;justify-items:center;text-align:center}
+.pj .im{width:100%;aspect-ratio:3/2;overflow:hidden;background:#ddd}
+.pj img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.pj:hover img{transform:scale(1.03)}
+.pj h3{font-size:21px}
+.pj p{margin:0;font-size:15px;color:var(--mute);max-width:46ch}
+.note{max-width:720px;margin:44px auto 0;text-align:center;font-size:15px;color:var(--mute)}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+
+/* Split-Bereiche */
+.me{background:var(--warm)}
+.me.white{background:#fff}
+.me .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,6vw,96px)}
+.me.rev .wrap{grid-template-columns:6fr 5fr}.me.rev .im{order:2}
+.me .im{aspect-ratio:4/5;overflow:hidden;background:#ccc}
+.me img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.me h2{text-align:left;font-size:clamp(28px,3vw,42px)}
+.me p{margin:18px 0 0;max-width:56ch}
+.me ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.me li{padding-left:24px;position:relative}.me li::before{content:"";position:absolute;left:0;top:.8em;width:14px;height:1px;background:var(--ink)}
+.me .fine{font-size:14.5px;color:var(--mute)}
+@media(max-width:800px){.me .wrap,.me.rev .wrap{grid-template-columns:1fr}.me.rev .im{order:0}.me .im{aspect-ratio:4/3}}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-top:30px}
+.stats div{border-top:1px solid var(--ink);padding-top:14px}
+.stats b{display:block;font:400 clamp(30px,3vw,40px)/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--ink)}
+.stats p{margin:8px 0 0;font-size:14.5px;color:var(--mute);line-height:1.45}
+.pj .n{font:400 30px/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--mute)}
+.more-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:60px}
+.more-band .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:30px}
+.more-band p{margin:0;max-width:70ch}.more-band strong{color:var(--ink);font-weight:600}
+.more-band a{font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap}
+.ea{position:relative;min-height:620px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.ea>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2}
+.ea::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,12,13,.92) 0,rgba(12,12,13,.78) 48%,rgba(12,12,13,.25) 100%)}
+.ea .wrap{width:100%;padding-block:90px;color:#eee}
+.ea .kicker{color:#9a9a9a}
+.ea blockquote{margin:0;max-width:18ch;font:400 clamp(44px,5.4vw,78px)/1.02 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1.5px;color:#fff;text-wrap:balance}
+.ea p.t{max-width:52ch;margin:26px 0 0;color:#cfcfcf}
+@media(max-width:700px){.ea{min-height:520px}.ea::before{background:linear-gradient(0deg,rgba(12,12,13,.94) 0,rgba(12,12,13,.8) 60%,rgba(12,12,13,.45) 100%)}}
+/* Automatisierung */
+.auto{padding-block:80px 40px}
+.auto .lead{margin-bottom:44px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.four article{border-top:1px solid var(--ink);padding-top:18px}
+.four .n{font:400 30px/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--mute)}
+.four .kicker{margin:14px 0 8px}
+.four p{margin:10px 0 0;font-size:15px}
+.four .sec{font-size:13.5px;color:var(--mute)}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.four{grid-template-columns:1fr}}
+
+/* Kontakt */
+.req{padding-block:80px;border-top:1px solid var(--line);margin-top:60px}
+.req .lead{margin-bottom:36px}
+.mailbox{text-align:center}
+.mailbox p{margin:22px 0 0;font-size:17px;line-height:1.8}
+.mailbox p a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.mailbox p a:hover,.mailbox p a:focus-visible{border-color:var(--ink)}
+
+/* Footer */
+.ft{background:var(--foot);color:#bababa;font-size:13.5px}
+.ft .wrap{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;padding-block:34px}
+.ft .wm{font-size:26px}.ft .wm .a{color:#fff}
+.ft a{text-decoration:none}.ft a:hover{color:#fff}
+.ft .c{text-align:center}.ft .r{text-align:right}
+.ft small{display:block;color:#77777f;font-size:12px;margin-top:6px}
+@media(max-width:760px){.ft .wrap{grid-template-columns:1fr;text-align:center}.ft .r{text-align:center}}
+</style>
 </head>
 <body>
 
-  <header id="header">
-    <a href="/" class="logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
-    <nav id="nav">
-      <a href="interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
-      <a href="it-bestandsaufnahme.html" class="nav-link">IT-Bestandsaufnahme</a>
-      <a href="informationssicherheit.html" class="nav-link">Informationssicherheit</a>
-      <a href="ueber-uns.html" class="nav-link">Über uns</a>
-      <a href="kontakt.html" class="nav-cta">Erstgespräch vereinbaren</a>
-    </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-  </header>
+<header class="hd" id="hd"><div class="wrap">
+  <nav class="l" aria-label="Navigation links"><a href="#interim">Interim IT-Leitung</a><a href="#bestandsaufnahme">Bestandsaufnahme</a><a href="#security">Security-Check</a></nav>
+  <a class="logo wm" href="#top" aria-label="Corelead – zur Startseite"><span class="a">CORE</span><span class="b">LEAD</span></a>
+  <button class="burger" id="bg" aria-label="Menü öffnen" aria-expanded="false"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <nav class="r" aria-label="Navigation rechts"><a href="#erfahrung">Erfahrung</a><a href="#vorgehen">Vorgehen</a><a class="cta" href="#kontakt">Erstgespräch vereinbaren</a></nav>
+</div></header>
 
+<main id="top">
   <section class="hero">
-    <canvas id="particle-canvas"></canvas>
-    <div class="hero-content">
-      <h1>
-        <span class="line">IT-Führung</span>
-        <span class="line">und Sicherheit</span>
-        <span class="line">auf <span id="heroWord">Zeit.</span></span>
-      </h1>
-      <p class="hero-sub">Für den Mittelstand. 15+ Jahre IT-Leitung in internationalen Unternehmensgruppen: Wir übernehmen Interim-Mandate, erstellen IT-Bestandsaufnahmen und führen Security-Checks durch.</p>
-      <div class="hero-actions">
-        <a href="kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
-        <a href="#leistungen" class="btn btn-ghost"><span>Leistungen ansehen</span></a>
-      </div>
-    </div>
-    <div class="scroll-indicator"><div class="line"></div></div>
+    <img data-slot="hero" width="1600" height="685" src="bilder/hero.jpg" alt="Dunkle, ruhige Architekturszene mit Stein, Glas und Metall">
   </section>
 
-  <!-- ── Leistungen ── -->
-  <section class="block" id="leistungen">
+  <section class="wrap intro">
+    <h1>IT-Führung und Sicherheit<br>auf Zeit.</h1>
+    <p class="lead">Für den Mittelstand. 15+ Jahre IT-Leitung in internationalen Unternehmensgruppen: Wir übernehmen Interim-Mandate, erstellen IT-Bestandsaufnahmen und führen Security-Checks durch.</p>
+  </section>
+
+  <section class="wrap svc" id="leistungen">
+    <p class="kicker" style="text-align:center">Leistungen</p>
+    <h2>Drei Leistungen, klar abgegrenzt.</h2>
+    <p class="lead">Jede Leistung lässt sich einzeln beauftragen. Umfang und Ergebnis stehen vor Beginn fest.</p>
+    <div class="tiles">
+      <a class="tile" id="interim" href="interim-it-leitung.html"><div class="im"><img width="1024" height="1536" src="bilder/leistung-interim.jpg" alt="Führungskraft im Gespräch mit dem Team in einem dunklen Besprechungsraum" loading="lazy"></div><span class="cap">Führung auf Zeit</span><h3>Interim IT-Leitung</h3><p>Befristete IT-Führung mit klarem Mandat, bei Vakanz, Umbau, M&amp;A-Integration oder Cloud-Migration. In Teilzeit oder als Kurzprojekt, mit geplanter Übergabe.</p><span class="lnk">Interim IT-Leitung ansehen</span></a>
+      <a class="tile" id="bestandsaufnahme" href="it-bestandsaufnahme.html"><div class="im"><img width="1200" height="1600" src="bilder/leistung-bestandsaufnahme-v2.jpg" alt="Netzplan einer IT-Bestandsaufnahme mit Status je Komponente (Beispieldaten)" loading="lazy"></div><span class="cap">Klarheit</span><h3>IT-Bestandsaufnahme</h3><p>Herstellerneutrale Erhebung von Infrastruktur, Microsoft 365, Netzwerk, Backup, Dienstleistern und Lizenzen. Ergebnis: Risikoregister, Quick Wins und ein Maßnahmenplan.</p><span class="lnk">IT-Bestandsaufnahme ansehen</span></a>
+      <a class="tile" id="security" href="informationssicherheit.html"><div class="im"><img width="1200" height="1600" src="bilder/leistung-security-v2.jpg" alt="Befundbericht eines Security-Checks auf einem Laptop (Beispieldaten)" loading="lazy"></div><span class="cap">Sicherheit</span><h3>Security-Check M365, Entra ID und Active Directory</h3><p>Kompakte Erstbewertung Ihrer Microsoft-Umgebung, danach Härtung. Auf Wunsch mit Nachweisen für den Fragebogen der Cyberversicherung.</p><span class="lnk">Security-Check ansehen</span></a>
+    </div>
+    <div class="ctr"><a class="btn" href="#kontakt">Erstgespräch vereinbaren</a></div>
+  </section>
+
+  <section class="ea" id="erfahrung">
+    <img width="1122" height="1402" src="bilder/erfahrung.jpg" alt="Fassade eines modernen Bürogebäudes aus Stein und Glas" loading="lazy">
     <div class="wrap">
-      <div class="section-head center reveal">
-        <span class="eyebrow">Leistungen</span>
-        <h2>Drei Leistungen, klar abgegrenzt.</h2>
-        <p>Jede Leistung lässt sich einzeln beauftragen. Umfang und Ergebnis stehen vor Beginn fest.</p>
-      </div>
-      <div class="pillar-grid three reveal reveal-delay-1">
-        <div class="pillar-card">
-          <span class="eyebrow">Führung auf Zeit</span>
-          <h3>Interim IT-Leitung</h3>
-          <p>Befristete IT-Führung mit klarem Mandat, bei Vakanz, Umbau, M&amp;A-Integration oder Cloud-Migration. In Teilzeit oder als Kurzprojekt, mit geplanter Übergabe.</p>
-          <a href="interim-it-leitung.html" class="pillar-link">Interim IT-Leitung ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="pillar-card">
-          <span class="eyebrow">Klarheit</span>
-          <h3>IT-Bestandsaufnahme</h3>
-          <p>Herstellerneutrale Erhebung von Infrastruktur, Microsoft 365, Netzwerk, Backup, Dienstleistern und Lizenzen. Ergebnis: Risikoregister, Quick Wins und ein Maßnahmenplan.</p>
-          <a href="it-bestandsaufnahme.html" class="pillar-link">IT-Bestandsaufnahme ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-        <div class="pillar-card">
-          <span class="eyebrow">Sicherheit</span>
-          <h3>Security-Check M365, Entra ID und Active Directory</h3>
-          <p>Kompakte Erstbewertung Ihrer Microsoft-Umgebung, danach Härtung. Auf Wunsch mit Nachweisen für den Fragebogen der Cyberversicherung.</p>
-          <a href="informationssicherheit.html" class="pillar-link">Security-Check ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-      </div>
+      <p class="kicker">Erfahrung</p>
+      <blockquote>Aus der IT-Leitung internationaler Gruppen – für den Mittelstand.</blockquote>
+      <p class="t">Wir bringen Struktur, Entscheidungssicherheit und Erfahrung aus Unternehmensgruppen mit, ohne Konzern-Overhead mitzubringen.</p>
     </div>
   </section>
 
-  <!-- ── Kennzahlen ── -->
-  <section class="block alt" id="erfahrung">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Erfahrung</span>
-        <h2>Aus der IT-Leitung internationaler Gruppen.</h2>
-      </div>
-      <div class="kpi-band reveal reveal-delay-1">
-        <div class="kpi"><span class="kpi-num">15+</span><p class="kpi-label">Jahre IT-Leitung</p></div>
-        <div class="kpi"><span class="kpi-num">46 / 12</span><p class="kpi-label">Verantwortung für Gruppen mit bis zu 46 Standorten in 12 Ländern</p></div>
-        <div class="kpi"><span class="kpi-num">4,5 Mio. €</span><p class="kpi-label">IT-Budgets bis zu dieser Höhe verantwortet</p></div>
-        <div class="kpi"><span class="kpi-num">M&amp;A</span><p class="kpi-label">IT-Integrationen nach Unternehmenskäufen</p></div>
-      </div>
+  <section class="wrap proj" id="vorgehen">
+    <p class="kicker" style="text-align:center">Vorgehen</p>
+    <h2>In vier Schritten von der Erhebung zur Umsetzung.</h2>
+    <p class="lead">So arbeiten wir in Bestandsaufnahmen, Security-Checks und zu Beginn jedes Interim-Mandats.</p>
+    <div class="grid2">
+      <article class="pj"><div class="im"><img width="1536" height="1024" src="bilder/vorgehen-01-erhebung-v2.jpg" alt="Bestandsliste einer IT-Bestandsaufnahme auf dunklem Stein (Beispieldaten)" loading="lazy"></div><span class="cap">Erhebung</span><p>Wir nehmen Systeme, Verträge, Dienstleister und Abläufe auf, im Gespräch mit den Beteiligten und mit Einsicht in die Systeme.</p></article>
+      <article class="pj"><div class="im"><img width="1536" height="1024" src="bilder/vorgehen-02-risikobewertung-v2.jpg" alt="Risikobewertung mit Risikomatrix und Top-Risiken (Beispieldaten)" loading="lazy"></div><span class="cap">Risikobewertung</span><p>Jedes Risiko wird nach Wahrscheinlichkeit und Auswirkung bewertet und in einem Risikoregister festgehalten.</p></article>
+      <article class="pj"><div class="im"><img width="1536" height="1024" src="bilder/vorgehen-03-massnahmenplan-v2.jpg" alt="Maßnahmenplan als Board mit Quick Wins, kurz- und mittelfristigen Maßnahmen (Beispieldaten)" loading="lazy"></div><span class="cap">Quick Wins und Maßnahmenplan</span><p>Was mit wenig Aufwand sofort wirkt, kommt zuerst. Alles Weitere steht priorisiert im Maßnahmenplan.</p></article>
+      <article class="pj"><div class="im"><img width="1536" height="1024" src="bilder/vorgehen-04-uebergabe-v2.jpg" alt="Unterzeichnetes Übergabeprotokoll mit abgehakter Checkliste (Beispieldaten)" loading="lazy"></div><span class="cap">Umsetzung oder Übergabe</span><p>Wir setzen den Plan selbst um oder übergeben ihn geordnet an Ihr Team oder Ihren Dienstleister.</p></article>
     </div>
   </section>
 
-  <!-- ── Vorgehen ── -->
-  <section class="block" id="vorgehen">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Vorgehen</span>
-        <h2>In vier Schritten von der Erhebung zur Umsetzung.</h2>
-        <p>So arbeiten wir in Bestandsaufnahmen, Security-Checks und zu Beginn jedes Interim-Mandats.</p>
-      </div>
-      <div class="steps reveal reveal-delay-1">
-        <div class="step"><div class="step-num">01</div><h3>Erhebung</h3><p>Wir nehmen Systeme, Verträge, Dienstleister und Abläufe auf, im Gespräch mit den Beteiligten und mit Einsicht in die Systeme.</p></div>
-        <div class="step"><div class="step-num">02</div><h3>Risikobewertung</h3><p>Jedes Risiko wird nach Wahrscheinlichkeit und Auswirkung bewertet und in einem Risikoregister festgehalten.</p></div>
-        <div class="step"><div class="step-num">03</div><h3>Quick Wins und Maßnahmenplan</h3><p>Was mit wenig Aufwand sofort wirkt, kommt zuerst. Alles Weitere steht priorisiert im Maßnahmenplan.</p></div>
-        <div class="step"><div class="step-num">04</div><h3>Umsetzung oder Übergabe</h3><p>Wir setzen den Plan selbst um oder übergeben ihn geordnet an Ihr Team oder Ihren Dienstleister.</p></div>
-      </div>
+  <section class="more-band"><div class="wrap">
+    <p><strong>Weitere Leistungen.</strong> Auf Anfrage unterstützen wir auch bei KI-Agenten, Workflow-Automatisierung und Individualsoftware.</p>
+    <a href="weitere-leistungen.html">Weitere Leistungen ansehen</a>
+  </div></section>
+
+  <section class="wrap req" id="kontakt">
+    <h2>Wo steht Ihre IT heute?</h2>
+    <p class="lead">In einem Erstgespräch klären wir Anlass, Umfang und den sinnvollen ersten Schritt: Interim-Mandat, Bestandsaufnahme oder Security-Check.</p>
+    <div class="mailbox">
+      <a class="btn" href="mailto:hello@corelead.solutions?subject=Erstgespr%C3%A4ch%20Corelead">Erstgespräch per E-Mail anfragen</a>
+      <p><a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a><br><a href="tel:+498920033313">+49 89 200 333 13</a></p>
     </div>
   </section>
+</main>
 
-  <!-- ── Closing CTA ── -->
-  <section class="cta-final" id="kontakt">
-    <h2 class="reveal">Wo steht Ihre IT heute?</h2>
-    <p class="reveal reveal-delay-1">
-      In einem Erstgespräch klären wir Anlass, Umfang und den sinnvollen ersten Schritt: Interim-Mandat, Bestandsaufnahme oder Security-Check.
-    </p>
-    <div class="hero-actions reveal reveal-delay-2">
-      <a href="kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
-      <a href="mailto:hello@corelead.solutions" class="btn btn-ghost"><span>E-Mail schreiben</span></a>
-    </div>
-  </section>
+<footer class="ft"><div class="wrap">
+  <div><a class="wm" href="#top" aria-label="Corelead – nach oben"><span class="a">CORE</span><span class="b">LEAD</span></a><small>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</small></div>
+  <div class="c"><a href="https://www.compliantdesk.de">CompliantDesk</a> / <a href="datenschutz.html">Datenschutz</a> / <a href="impressum.html">Impressum</a></div>
+  <div class="r"><a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a><small>© 2026 Corelead GmbH · München, Deutschland</small></div>
+</div></footer>
 
-  <!-- ── Weitere Leistungen (Teaser) ── -->
-  <section class="teaser" id="weitere-leistungen">
-    <div class="wrap">
-      <p><strong>Weitere Leistungen.</strong> Auf Anfrage unterstützen wir auch bei KI-Agenten, Workflow-Automatisierung und Individualsoftware.</p>
-      <a href="weitere-leistungen.html" class="pillar-link">Weitere Leistungen ansehen<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </section>
-
-  <footer>
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="/" class="footer-logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
-        <p>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</p>
-      </div>
-      <div class="footer-links">
-        <a href="interim-it-leitung.html">Interim IT-Leitung</a>
-        <a href="it-bestandsaufnahme.html">IT-Bestandsaufnahme</a>
-        <a href="informationssicherheit.html">Informationssicherheit</a>
-        <a href="ueber-uns.html">Über uns</a>
-        <a href="weitere-leistungen.html">Weitere Leistungen</a>
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="faq.html">FAQ</a>
-        <a href="kontakt.html">Kontakt</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="impressum.html">Impressum</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <small>&copy; <span id="year"></span> Corelead GmbH &middot; München, Deutschland</small>
-      <small>hello@corelead.solutions</small>
-    </div>
-  </footer>
-
-  <script>
-    // Particle network
-    (function() {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const canvas = document.getElementById('particle-canvas');
-      if (!canvas || reduce) return;
-      const ctx = canvas.getContext('2d');
-      let particles = [];
-      let mouse = { x: null, y: null };
-      function resize() {
-        canvas.width  = canvas.offsetWidth  * window.devicePixelRatio;
-        canvas.height = canvas.offsetHeight * window.devicePixelRatio;
-        ctx.setTransform(window.devicePixelRatio, 0, 0, window.devicePixelRatio, 0, 0);
-        init();
-      }
-      class Particle {
-        constructor() {
-          this.x = Math.random() * canvas.offsetWidth;
-          this.y = Math.random() * canvas.offsetHeight;
-          this.vx = (Math.random() - 0.5) * 0.32;
-          this.vy = (Math.random() - 0.5) * 0.32;
-          this.r = Math.random() * 1.2 + 0.4;
-        }
-        update() {
-          this.x += this.vx; this.y += this.vy;
-          if (this.x < 0 || this.x > canvas.offsetWidth) this.vx *= -1;
-          if (this.y < 0 || this.y > canvas.offsetHeight) this.vy *= -1;
-        }
-        draw() {
-          ctx.beginPath(); ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(10,10,10,0.14)'; ctx.fill();
-        }
-      }
-      function init() {
-        const n = Math.min(64, Math.floor((canvas.offsetWidth * canvas.offsetHeight) / 15000));
-        particles = Array.from({ length: n }, () => new Particle());
-      }
-      function connect() {
-        for (let i = 0; i < particles.length; i++) {
-          for (let j = i + 1; j < particles.length; j++) {
-            const dx = particles[i].x - particles[j].x, dy = particles[i].y - particles[j].y;
-            const d = Math.sqrt(dx*dx + dy*dy);
-            if (d < 140) {
-              ctx.beginPath(); ctx.strokeStyle = `rgba(10,10,10,${0.065 * (1 - d/140)})`; ctx.lineWidth = 0.5;
-              ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke();
-            }
-          }
-          if (mouse.x != null) {
-            const dx = particles[i].x - mouse.x, dy = particles[i].y - mouse.y;
-            const d = Math.sqrt(dx*dx + dy*dy);
-            if (d < 170) {
-              ctx.beginPath(); ctx.strokeStyle = `rgba(10,10,10,${0.13 * (1 - d/170)})`; ctx.lineWidth = 0.5;
-              ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke();
-            }
-          }
-        }
-      }
-      function animate() {
-        ctx.clearRect(0, 0, canvas.offsetWidth, canvas.offsetHeight);
-        particles.forEach(p => { p.update(); p.draw(); });
-        connect();
-        requestAnimationFrame(animate);
-      }
-      canvas.addEventListener('mousemove', e => {
-        const r = canvas.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
-      });
-      canvas.addEventListener('mouseleave', () => { mouse.x = null; mouse.y = null; });
-      window.addEventListener('resize', resize);
-      resize(); animate();
-    })();
-
-    // Hero word scramble-in
-    (function() {
-      const el = document.getElementById('heroWord');
-      if (!el) return;
-      const target = 'Zeit.';
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = target; return; }
-      const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-      const rc = () => CHARS[Math.floor(Math.random() * CHARS.length)];
-      const len = target.length;
-      let revealed = 0, acc = 0;
-      const RATE = 1 / 4.5;
-      function tick() {
-        let out = '';
-        for (let i = 0; i < len; i++) {
-          const ch = target[i];
-          if (i < revealed || ch === '.' || ch === ' ') out += ch; else out += rc();
-        }
-        el.textContent = out;
-        acc += RATE;
-        if (acc >= 1 && revealed < len) { revealed += Math.floor(acc); acc -= Math.floor(acc); }
-        if (revealed < len) requestAnimationFrame(tick); else el.textContent = target;
-      }
-      el.textContent = '';
-      setTimeout(() => requestAnimationFrame(tick), 850);
-    })();
-
-  </script>
-
-  <script>
-    // Sticky header
-    window.addEventListener('scroll', () => {
-      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
-    });
-
-    // Mobile menu
-    (function() {
-      const toggle = document.getElementById('menuToggle');
-      const nav = document.getElementById('nav');
-      function close() {
-        document.body.classList.remove('menu-open');
-        toggle.setAttribute('aria-expanded', 'false');
-        document.querySelectorAll('.nav-item.open').forEach(i => i.classList.remove('open'));
-      }
-      toggle.addEventListener('click', () => {
-        const open = document.body.classList.toggle('menu-open');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      nav.querySelectorAll(':scope > a').forEach(a => a.addEventListener('click', close));
-      nav.querySelectorAll('.dropdown-link').forEach(a => a.addEventListener('click', close));
-    })();
-
-    // Dropdown nav (hover on desktop via CSS; click/tap toggle for touch + mobile accordion)
-    (function() {
-      const items = Array.from(document.querySelectorAll('.nav-item.has-dropdown'));
-      items.forEach(item => {
-        const trigger = item.querySelector('.dropdown-trigger');
-        trigger.addEventListener('click', (e) => {
-          e.preventDefault();
-          const willOpen = !item.classList.contains('open');
-          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
-          if (willOpen) { item.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); }
-        });
-      });
-      document.addEventListener('click', (e) => {
-        if (!e.target.closest('.nav-item.has-dropdown')) {
-          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
-        }
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') {
-          items.forEach(i => { i.classList.remove('open'); i.querySelector('.dropdown-trigger').setAttribute('aria-expanded', 'false'); });
-        }
-      });
-    })();
-
-    // Scroll reveal
-    const revealObs = new IntersectionObserver(entries => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
-
-    // Year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Headline mask + split-stagger reveal
-    (function() {
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const targets = document.querySelectorAll('.section-head h2, .cta-final h2, .split h2');
-      targets.forEach(el => {
-        el.classList.add('reveal-text');
-        if (reduce) return;
-        const nodes = Array.from(el.childNodes);
-        el.innerHTML = '';
-        let idx = 0;
-        nodes.forEach(node => {
-          if (node.nodeName === 'BR') { el.appendChild(document.createElement('br')); return; }
-          (node.textContent || '').split(/(\s+)/).forEach(part => {
-            if (part === '') return;
-            if (/^\s+$/.test(part)) { el.appendChild(document.createTextNode(' ')); return; }
-            const w = document.createElement('span'); w.className = 'rt-word';
-            const inner = document.createElement('span');
-            inner.textContent = part;
-            inner.style.transitionDelay = (idx * 0.05) + 's';
-            w.appendChild(inner); el.appendChild(w); idx++;
-          });
-        });
-      });
-      if (reduce) { targets.forEach(el => el.classList.add('in')); return; }
-      const obs = new IntersectionObserver(es => {
-        es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); } });
-      }, { threshold: 0.3, rootMargin: '0px 0px -40px 0px' });
-      targets.forEach(el => obs.observe(el));
-    })();
-
-
-    // Clean URLs (no /index.html, no #hash in the address bar)
-    (function() {
-      function clean() { return location.pathname.replace(/index\.html$/, '') + location.search; }
-      function normalize() {
-        if (location.hash.length > 1) {
-          const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-          if (el) el.scrollIntoView({ block: 'start' });
-        }
-        history.replaceState(null, '', clean());
-      }
-      if (location.hash.length > 1) {
-        requestAnimationFrame(() => requestAnimationFrame(normalize));
-      } else {
-        history.replaceState(null, '', clean());
-      }
-      document.addEventListener('click', function(e) {
-        const a = e.target.closest('a[href]');
-        if (!a) return;
-        const href = a.getAttribute('href');
-        if (!href || href.indexOf('#') === -1) return;
-        const i = href.indexOf('#');
-        const path = href.slice(0, i);
-        const id = href.slice(i + 1);
-        const samePage = path === '' || path === '/' || path === 'index.html' || path === '/index.html' || path === location.pathname;
-        if (!samePage || !id) return;
-        const el = document.getElementById(id);
-        if (!el) return;
-        e.preventDefault();
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        history.replaceState(null, '', clean());
-        document.body.classList.remove('menu-open');
-      });
-    })();
-  </script>
+<script>
+{
+  const hd=document.getElementById('hd'),bg=document.getElementById('bg');
+  bg.addEventListener('click',()=>{const o=hd.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');});
+  hd.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');bg.setAttribute('aria-expanded','false');}));
+}
+</script>
 </body>
 </html>

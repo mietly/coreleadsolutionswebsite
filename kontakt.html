@@ -6,9 +6,7 @@
   <title>Kontakt und Erstgespräch | Corelead München</title>
   <meta name="description" content="Erstgespräch mit Corelead vereinbaren: Interim IT-Leitung, IT-Bestandsaufnahme oder IT-Security-Check für den Mittelstand. Per E-Mail, Telefon oder Kontaktformular.">
   <link rel="canonical" href="https://corelead.org/kontakt.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts/fonts.css">
   <style>
 
     :root {
@@ -589,27 +587,13 @@
       </div>
     </div>
     <div class="contact-form reveal reveal-delay-1">
-      <span class="contact-form-label">Anfrage senden</span>
-      <form id="contactForm">
-        <div class="form-group">
-          <label for="name">Name *</label>
-          <input type="text" id="name" name="name" placeholder="Ihr Name" required>
-        </div>
-        <div class="form-group">
-          <label for="email">E-Mail *</label>
-          <input type="email" id="email" name="email" placeholder="Ihre E-Mail-Adresse" required>
-        </div>
-        <div class="form-group">
-          <label for="message">Nachricht</label>
-          <textarea id="message" name="message" placeholder="Ihre Nachricht"></textarea>
-        </div>
-        <div class="consent">
-          <input type="checkbox" id="consent" required>
-          <label for="consent">Ich bin damit einverstanden, dass diese Daten zum Zwecke der Kontaktaufnahme gespeichert und verarbeitet werden. Mir ist bekannt, dass ich meine Einwilligung jederzeit widerrufen kann. *</label>
-        </div>
-        <button type="submit" class="submit-btn"><span>Nachricht senden</span></button>
-        <p class="form-message" id="formMessage"></p>
-      </form>
+      <span class="contact-form-label">Erstgespräch anfragen</span>
+      <a class="submit-btn" href="mailto:hello@corelead.solutions?subject=Erstgespr%C3%A4ch%20Corelead" style="text-decoration:none"><span>Erstgespräch per E-Mail anfragen</span></a>
+      <div class="contact-detail" style="margin-top:36px">
+        <span class="label">Oder direkt</span>
+        <a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a><br>
+        <a href="tel:+498920033313">+49 89 200 333 13</a>
+      </div>
     </div>
   </div>
 
@@ -638,16 +622,6 @@
       <small>hello@corelead.solutions</small>
     </div>
   </footer>
-
-  <script>
-    document.getElementById('contactForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const msg = document.getElementById('formMessage');
-      msg.style.display = 'block';
-      msg.textContent = 'Nachricht wurde erfolgreich gesendet.';
-      this.reset();
-    });
-  </script>
 
   <script>
     // Sticky header
