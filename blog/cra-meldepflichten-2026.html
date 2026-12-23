@@ -649,6 +649,24 @@
       .related-heading { margin: 50px 24px 20px; }
     }
 
+  
+    /* ── Burger-Menue auch zwischen 769 und 1100px (Navigation passt dort nicht in eine Zeile) ── */
+    @media (min-width: 769px) and (max-width: 1100px) {
+      header, header.scrolled { padding: 16px 32px; }
+      #nav {
+        position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+        width: 100%; height: 100vh; z-index: 1050;
+        flex-direction: column; justify-content: center; gap: 22px;
+        background: var(--bg); transform: translateX(100%);
+        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
+        overflow-y: auto; padding: 100px 24px 40px;
+      }
+      body.menu-open { overflow: hidden; }
+      body.menu-open #nav { transform: translateX(0); }
+      #nav a.nav-link { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
+      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
+      .menu-toggle { display: flex; }
+    }
   </style>
   <script type="application/ld+json">
 {
@@ -680,24 +698,11 @@
   <header id="header">
     <a href="../" class="logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
-      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="../interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
+      <a href="../it-bestandsaufnahme.html" class="nav-link">IT-Bestandsaufnahme</a>
       <a href="../informationssicherheit.html" class="nav-link">Informationssicherheit</a>
-      <div class="nav-item has-dropdown">
-        <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
-          Automatisierung
-          <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dropdown-panel">
-          <a href="../ki-agenten.html" class="dropdown-link">KI-Agenten</a>
-          <a href="../workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
-          <a href="../individualsoftware.html" class="dropdown-link">Individualsoftware</a>
-          <a href="../use-cases.html" class="dropdown-link">Use Cases</a>
-        </div>
-      </div>
-      <a href="../blog/index.html" class="nav-link active">Blog</a>
-      <a href="../kontakt.html" class="nav-link">Kontakt</a>
-      <a href="../kontakt.html" class="nav-cta">Projekt besprechen</a>
+      <a href="../ueber-uns.html" class="nav-link">Über uns</a>
+      <a href="../kontakt.html" class="nav-cta">Erstgespräch vereinbaren</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -751,7 +756,7 @@
 
     <h2>Warum sich Automatisierung und Compliance hier treffen</h2>
     <p>Ein Schwachstellenmanagement-Prozess, der nur auf Papier existiert, hilft im Ernstfall wenig. Monitoring, Meldewege und Dokumentation lassen sich zu großen Teilen automatisieren: von der Erfassung neuer Schwachstellen bis zur strukturierten Vorbereitung der Meldung. Genau das ist der Punkt, an dem Automatisierung und Informationssicherheit zusammengehören, statt getrennt betrachtet zu werden.</p>
-    <p>Für die strukturelle Seite, Nachweise, Richtlinien und Maßnahmenverfolgung, betreiben wir mit <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a> ein eigenes GRC-SaaS im laufenden Betrieb. Für die technische Seite, automatisierte Workflows für Monitoring und Meldewege, bauen wir passende <a href="../workflow-automatisierung.html">Workflow-Automatisierung</a>. Beides zusammengedacht, nicht als zwei getrennte Projekte: Ein Monitoring-Workflow, der eine neue Schwachstelle erkennt, kann direkt einen vordefinierten Meldeprozess in CompliantDesk anstoßen, inklusive Fristenüberwachung und Verantwortlichkeiten.</p>
+    <p>Für die technische Seite, automatisierte Workflows für Monitoring und Meldewege, unterstützen wir mit <a href="../weitere-leistungen.html#workflow-automatisierung">Workflow-Automatisierung</a>. Für die organisatorische Seite gilt dasselbe wie bei NIS2: erst die eigene Lage kennen, dann Zuständigkeiten und Meldewege festlegen.</p>
 
     <h2>Kein Grund zur Panik, aber auch kein Grund zu warten</h2>
     <p>Der CRA ist kein Regelwerk, das über Nacht vollständige Umsetzung verlangt. Er ist aber auch kein Thema, das sich kurz vor der Frist noch abarbeiten lässt. Wer jetzt beginnt, die eigene Betroffenheit zu klären und erste Prozesse aufzubauen, hat im September 2026 einen entscheidenden Vorsprung gegenüber Unternehmen, die erst dann anfangen.</p>
@@ -769,11 +774,11 @@
 
   <div class="wrap" style="max-width:720px;">
   <div class="article-cta reveal">
-    <h3>Compliance-Struktur statt Excel-Chaos</h3>
-    <p>CompliantDesk ist unser eigenes GRC-SaaS für ISO 27001, NIS2, DSGVO, DORA, TISAX und den EU AI Act, im laufenden Betrieb, mit unabhängiger Eignungsbewertung nach DIN EN ISO/IEC 27001:2024-01. Und wenn Sie zusätzlich Unterstützung beim Aufbau brauchen: Wir übernehmen auch die Umsetzung.</p>
+    <h3>NIS2 und Security-Check aus einer Hand</h3>
+    <p>Wir prüfen mit Ihnen, ob und wie weit NIS2 Sie betrifft, und bewerten die Sicherheit Ihrer Microsoft-Umgebung. Danach setzen wir die Maßnahmen praxisnah um.</p>
     <div class="hero-actions">
-      <a href="../kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="btn btn-ghost"><span>compliantdesk.de ansehen</span></a>
+      <a href="../kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
+      <a href="../informationssicherheit.html" class="btn btn-ghost"><span>Informationssicherheit ansehen</span></a>
     </div>
   </div>
   </div>
@@ -808,17 +813,15 @@
     <div class="footer-top">
       <div class="footer-brand">
         <a href="../" class="footer-logo"><img src="../logo-corelead-dark.svg" alt="Corelead"></a>
-        <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
+        <p>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</p>
       </div>
       <div class="footer-links">
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="../interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="../it-bestandsaufnahme.html">IT-Bestandsaufnahme</a>
         <a href="../informationssicherheit.html">Informationssicherheit</a>
-        <a href="../ki-agenten.html">KI-Agenten</a>
-        <a href="../workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="../individualsoftware.html">Individualsoftware</a>
-        <a href="../use-cases.html">Use Cases</a>
-        <a href="../eu-ai-act.html">EU AI Act</a>
+        <a href="../ueber-uns.html">Über uns</a>
+        <a href="../weitere-leistungen.html">Weitere Leistungen</a>
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="../blog/index.html">Blog</a>
         <a href="../faq.html">FAQ</a>
         <a href="../kontakt.html">Kontakt</a>

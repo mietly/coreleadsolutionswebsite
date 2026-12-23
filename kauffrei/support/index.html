@@ -551,6 +551,24 @@
       .vorgehen-strip .vs-item:first-child { border-top: none; }
     }
 
+  
+    /* ── Burger-Menue auch zwischen 769 und 1100px (Navigation passt dort nicht in eine Zeile) ── */
+    @media (min-width: 769px) and (max-width: 1100px) {
+      header, header.scrolled { padding: 16px 32px; }
+      #nav {
+        position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+        width: 100%; height: 100vh; z-index: 1050;
+        flex-direction: column; justify-content: center; gap: 22px;
+        background: var(--bg); transform: translateX(100%);
+        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
+        overflow-y: auto; padding: 100px 24px 40px;
+      }
+      body.menu-open { overflow: hidden; }
+      body.menu-open #nav { transform: translateX(0); }
+      #nav a.nav-link { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
+      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
+      .menu-toggle { display: flex; }
+    }
   </style>
 </head>
 <body>
@@ -558,24 +576,11 @@
   <header id="header">
     <a href="../../" class="logo"><img src="../../logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
-      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="../../interim-it-leitung.html" class="nav-link">Interim IT-Leitung</a>
+      <a href="../../it-bestandsaufnahme.html" class="nav-link">IT-Bestandsaufnahme</a>
       <a href="../../informationssicherheit.html" class="nav-link">Informationssicherheit</a>
-      <div class="nav-item has-dropdown">
-        <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
-          Automatisierung
-          <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dropdown-panel">
-          <a href="../../ki-agenten.html" class="dropdown-link">KI-Agenten</a>
-          <a href="../../workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
-          <a href="../../individualsoftware.html" class="dropdown-link">Individualsoftware</a>
-          <a href="../../use-cases.html" class="dropdown-link">Use Cases</a>
-        </div>
-      </div>
-      <a href="../../blog/index.html" class="nav-link">Blog</a>
-      <a href="../../kontakt.html" class="nav-link">Kontakt</a>
-      <a href="../../kontakt.html" class="nav-cta">Projekt besprechen</a>
+      <a href="../../ueber-uns.html" class="nav-link">Über uns</a>
+      <a href="../../kontakt.html" class="nav-cta">Erstgespräch vereinbaren</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -628,18 +633,16 @@
     <div class="footer-top">
       <div class="footer-brand">
         <a href="../../" class="footer-logo"><img src="../../logo-corelead-dark.svg" alt="Corelead"></a>
-        <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
+        <p>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</p>
       </div>
       <div class="footer-links">
         <a href="../datenschutz/index.html">Kauffrei Datenschutz</a>
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="../../interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="../../it-bestandsaufnahme.html">IT-Bestandsaufnahme</a>
         <a href="../../informationssicherheit.html">Informationssicherheit</a>
-        <a href="../../ki-agenten.html">KI-Agenten</a>
-        <a href="../../workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="../../individualsoftware.html">Individualsoftware</a>
-        <a href="../../use-cases.html">Use Cases</a>
-        <a href="../../eu-ai-act.html">EU AI Act</a>
+        <a href="../../ueber-uns.html">Über uns</a>
+        <a href="../../weitere-leistungen.html">Weitere Leistungen</a>
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="../../blog/index.html">Blog</a>
         <a href="../../faq.html">FAQ</a>
         <a href="../../kontakt.html">Kontakt</a>

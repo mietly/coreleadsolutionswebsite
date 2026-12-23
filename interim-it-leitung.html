@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interim IT-Leitung | Corelead München</title>
-  <meta name="description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <title>Interim IT-Leitung München für den Mittelstand | Corelead</title>
+  <meta name="description" content="Interim IT-Leitung mit klarem Mandat bei Vakanz, Umbau, M&amp;A-Integration, Cloud-Migration oder Dienstleister-Steuerung. In Teilzeit oder als Kurzprojekt, aus München.">
   <link rel="canonical" href="https://corelead.org/interim-it-leitung.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Corelead">
-  <meta property="og:title" content="Interim IT-Leitung | Corelead München">
-  <meta property="og:description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <meta property="og:title" content="Interim IT-Leitung München für den Mittelstand | Corelead">
+  <meta property="og:description" content="Interim IT-Leitung mit klarem Mandat bei Vakanz, Umbau, M&amp;A-Integration, Cloud-Migration oder Dienstleister-Steuerung. In Teilzeit oder als Kurzprojekt, aus München.">
   <meta property="og:url" content="https://corelead.org/interim-it-leitung.html">
   <meta property="og:image" content="https://corelead.org/og-image.png">
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Interim IT-Leitung | Corelead München">
-  <meta name="twitter:description" content="Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.">
+  <meta name="twitter:title" content="Interim IT-Leitung München für den Mittelstand | Corelead">
+  <meta name="twitter:description" content="Interim IT-Leitung mit klarem Mandat bei Vakanz, Umbau, M&amp;A-Integration, Cloud-Migration oder Dienstleister-Steuerung. In Teilzeit oder als Kurzprojekt, aus München.">
   <meta name="twitter:image" content="https://corelead.org/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -558,13 +558,49 @@
     .prose p { font-size: 15px; color: var(--text-dim); line-height: 1.85; max-width: 720px; margin-bottom: 18px; }
     .prose p strong { color: var(--text-soft); font-weight: 600; }
     @media (max-width: 768px) { .steps.two { grid-template-columns: 1fr; } }
+
+    /* ── Neupositionierung 2026-12: Zeilenliste, Porträt ── */
+    .rows { border-top: 1px solid var(--border); }
+    .rows .row { display: grid; grid-template-columns: 72px minmax(160px, 260px) 1fr; gap: 12px 32px; padding: 30px 0; border-bottom: 1px solid var(--border); align-items: baseline; }
+    .row-num { font-family: var(--display); font-size: 28px; letter-spacing: 2px; color: var(--text-ghost); line-height: 1; }
+    .rows h3 { font-family: var(--body); font-size: 16px; font-weight: 600; color: var(--text); letter-spacing: 0.2px; line-height: 1.35; }
+    .rows p { font-size: 14px; color: var(--text-dim); line-height: 1.8; max-width: 640px; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .prose ul { list-style: none; margin: 8px 0 18px; }
+    .cd-hint { margin-top: 36px; font-size: 14px; color: var(--text-dim); line-height: 1.8; max-width: 640px; }
+    .cd-hint a { color: var(--text-soft); text-decoration: underline; text-decoration-color: var(--border-hover); text-underline-offset: 3px; }
+    .cd-hint a:hover { color: var(--text); text-decoration-color: var(--text); }
+    .steps.three { --cols: 3; }
+    @media (max-width: 980px) { .split { grid-template-columns: 1fr; gap: 48px; } .steps.three { --cols: 1; } }
+    @media (max-width: 768px) {
+      .rows .row { grid-template-columns: 1fr; padding: 26px 0; }
+      .row-num { font-size: 22px; }
+    }
+  
+    /* ── Burger-Menue auch zwischen 769 und 1100px (Navigation passt dort nicht in eine Zeile) ── */
+    @media (min-width: 769px) and (max-width: 1100px) {
+      header, header.scrolled { padding: 16px 32px; }
+      #nav {
+        position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+        width: 100%; height: 100vh; z-index: 1050;
+        flex-direction: column; justify-content: center; gap: 22px;
+        background: var(--bg); transform: translateX(100%);
+        transition: transform 0.45s cubic-bezier(0.16,1,0.3,1);
+        overflow-y: auto; padding: 100px 24px 40px;
+      }
+      body.menu-open { overflow: hidden; }
+      body.menu-open #nav { transform: translateX(0); }
+      #nav a.nav-link { font-size: 14px; letter-spacing: 3px; color: var(--text-soft); }
+      .nav-cta { margin-top: 10px; padding: 14px 30px; font-size: 12px; }
+      .menu-toggle { display: flex; }
+    }
   </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Interim IT-Leitung",
-  "description": "Befristete Übernahme operativer IT-Führungsaufgaben bei Vakanz, Wachstum, Reorganisation oder Übergang. Mit definiertem Mandat und geplanter Übergabe.",
+  "description": "Befristete IT-Führung mit klarem Mandat bei Vakanz, Umbau, M&A-Integration, Cloud-Migration oder Dienstleister-Steuerung. In Teilzeit oder als Kurzprojekt, mit geplanter Übergabe.",
   "provider": {
     "@type": "Organization",
     "name": "Corelead GmbH",
@@ -595,7 +631,7 @@
       "name": "Wie lange läuft ein Mandat typischerweise?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Reorganisationsmandat mit dem Abschluss der Umstellung. Der Zeitraum wird zu Beginn festgelegt."
+        "text": "Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Kurzprojekt mit dem vereinbarten Ergebnis. Der Zeitraum wird zu Beginn festgelegt."
       }
     },
     {
@@ -603,7 +639,7 @@
       "name": "Mit welchem Zeitanteil sind Sie im Unternehmen?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Das hängt vom Mandat ab. Übliche Modelle reichen von zwei Tagen pro Woche bis zu einem nahezu vollen Einsatz in der Anfangsphase. Der Umfang wird vereinbart und nicht laufend nachverhandelt."
+        "text": "Das hängt vom Mandat ab. Üblich sind ein bis drei Tage pro Woche, in der Anfangsphase auch mehr. Der Umfang wird vereinbart und nicht laufend nachverhandelt."
       }
     },
     {
@@ -612,14 +648,6 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Fachliche Führung ja, im vereinbarten Rahmen. Disziplinarische Personalverantwortung bleibt bei der Geschäftsführung oder der dafür vorgesehenen internen Stelle. Wo die Grenze verläuft, halten wir vor Beginn fest."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Bauen Sie im Mandat auch ein ISMS auf?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nein. Wir übernehmen keinen ISMS-Aufbau als Dienstleistung und keine CISO-Funktion. Wenn Informationssicherheit Teil der IT-Führung ist, steuern wir das Thema und benennen die zuständigen Rollen. Die inhaltliche Ausarbeitung verantwortet Ihr Unternehmen oder Ihr Berater. Als Werkzeug dafür entwickeln wir CompliantDesk."
       }
     }
   ]
@@ -631,24 +659,11 @@
   <header id="header">
     <a href="/" class="logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
     <nav id="nav">
-      <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="nav-link nav-external">CompliantDesk<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a href="interim-it-leitung.html" class="nav-link active">Interim IT-Leitung</a>
+      <a href="it-bestandsaufnahme.html" class="nav-link">IT-Bestandsaufnahme</a>
       <a href="informationssicherheit.html" class="nav-link">Informationssicherheit</a>
-      <div class="nav-item has-dropdown">
-        <button class="dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
-          Automatisierung
-          <svg class="chev" width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dropdown-panel">
-          <a href="ki-agenten.html" class="dropdown-link">KI-Agenten</a>
-          <a href="workflow-automatisierung.html" class="dropdown-link">Workflow-Automatisierung</a>
-          <a href="individualsoftware.html" class="dropdown-link">Individualsoftware</a>
-          <a href="use-cases.html" class="dropdown-link">Use Cases</a>
-        </div>
-      </div>
-      <a href="blog/index.html" class="nav-link">Blog</a>
-      <a href="kontakt.html" class="nav-link">Kontakt</a>
-      <a href="kontakt.html" class="nav-cta">Projekt besprechen</a>
+      <a href="ueber-uns.html" class="nav-link">Über uns</a>
+      <a href="kontakt.html" class="nav-cta">Erstgespräch vereinbaren</a>
     </nav>
     <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -658,10 +673,10 @@
   <section class="page-hero">
     <span class="eyebrow reveal visible">Interim IT-Leitung</span>
     <h1>Interim IT-Leitung</h1>
-    <p>Befristete Übernahme operativer IT-Führungsaufgaben, mit definiertem Mandat, klarer Zuständigkeit und geplanter Übergabe.</p>
+    <p>Befristete IT-Führung mit klarem Mandat für den Mittelstand. In Teilzeit oder als Kurzprojekt, mit geplanter Übergabe.</p>
     <div class="hero-actions">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
-      <a href="informationssicherheit.html" class="btn btn-ghost"><span>Informationssicherheit ansehen</span></a>
+      <a href="kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
+      <a href="it-bestandsaufnahme.html" class="btn btn-ghost"><span>IT-Bestandsaufnahme ansehen</span></a>
     </div>
   </section>
 
@@ -699,35 +714,32 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Anlässe</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Vier Situationen, in denen ein Mandat trägt.</h2>
-        <p>Der Anlass bestimmt Zuschnitt und Dauer. Diese vier begegnen uns am häufigsten.</p>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Typische Anlässe für ein Mandat.</h2>
+        <p>Der Anlass bestimmt Zuschnitt und Dauer. Diese fünf begegnen uns am häufigsten.</p>
       </div>
-      <div class="steps two reveal reveal-delay-1">
-        <div class="step">
-          <div class="step-num">01</div>
-          <h3>Vakanz</h3>
-          <p>Die IT-Leitung ist unbesetzt und die Nachbesetzung dauert. In der Zwischenzeit laufen Betrieb, Verträge und Projekte weiter und brauchen Entscheidungen. Wir halten den Betrieb stabil, treffen die anstehenden Entscheidungen und dokumentieren sie so, dass die neue Leitung daran anknüpfen kann statt von vorn zu beginnen.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">02</div>
-          <h3>Wachstum</h3>
-          <p>Die Organisation wächst schneller als ihre Strukturen. Zuständigkeiten sind historisch gewachsen, Abläufe hängen an einzelnen Personen, Wissen steht in keinem Dokument. Wir ziehen Rollen, Prozesse und Dokumentation nach, ohne den laufenden Betrieb dafür anzuhalten.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">03</div>
-          <h3>Reorganisation</h3>
-          <p>Systemlandschaft, Dienstleister oder der Zuschnitt der Abteilung ändern sich. Solche Umstellungen scheitern selten an der Technik, sondern an fehlender Führung neben dem Tagesgeschäft. Genau die stellen wir für den Zeitraum bereit, mit klarer Priorisierung und belastbarem Statusbild.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">04</div>
-          <h3>Übergang</h3>
-          <p>Eine neue Führungskraft ist gefunden oder wird noch gesucht. Wir überbrücken den Zeitraum, halten offene Themen entscheidungsreif und bereiten die Übergabe so vor, dass die Nachfolge mit einem geordneten Stand einsteigt.</p>
-        </div>
+      <div class="rows reveal reveal-delay-1">
+        <div class="row"><span class="row-num">01</span><h3>Vakanz</h3><p>Die IT-Leitung ist unbesetzt und die Nachbesetzung dauert. Betrieb, Verträge und Projekte laufen weiter und brauchen Entscheidungen. Wir halten den Betrieb stabil, treffen die anstehenden Entscheidungen und dokumentieren sie so, dass die neue Leitung daran anknüpfen kann.</p></div>
+        <div class="row"><span class="row-num">02</span><h3>Umbau</h3><p>Struktur, Systemlandschaft oder der Zuschnitt der IT ändern sich. Solche Umstellungen scheitern selten an der Technik, sondern an fehlender Führung neben dem Tagesgeschäft. Die stellen wir für den Zeitraum, mit klarer Priorisierung und belastbarem Statusbild.</p></div>
+        <div class="row"><span class="row-num">03</span><h3>M&amp;A-Integration</h3><p>Nach einem Unternehmenskauf müssen Systeme, Verträge, Berechtigungen und Teams zusammengeführt werden. Wir planen die IT-Integration, steuern sie und halten dabei den Betrieb auf beiden Seiten stabil.</p></div>
+        <div class="row"><span class="row-num">04</span><h3>Cloud-Migration</h3><p>Der Umzug von Servern und Anwendungen in die Cloud braucht eine verantwortliche Person, die Reihenfolge, Risiken und Dienstleister im Blick hat. Wir steuern die Migration von der Planung bis zur Abnahme.</p></div>
+        <div class="row"><span class="row-num">05</span><h3>Dienstleister-Steuerung</h3><p>Mehrere IT-Dienstleister, unklare Zuständigkeiten, Verträge ohne messbare Leistung. Wir ordnen die Zuständigkeiten, steuern die Dienstleister und bereiten Wechsel oder Neuverhandlungen vor.</p></div>
       </div>
     </div>
   </section>
-
   <section class="block">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Modell</span>
+        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,44px);letter-spacing:1px;line-height:1.08;">Teilzeit oder Kurzprojekt.</h2>
+        <p>Wie viel Zeit ein Mandat braucht, hängt vom Anlass ab. Zwei Modelle haben sich bewährt.</p>
+      </div>
+      <div class="steps two reveal reveal-delay-1">
+        <div class="step"><div class="step-num">01</div><h3>Teilzeit-Mandat</h3><p>Zum Beispiel ein bis drei Tage pro Woche über mehrere Monate. Sie haben eine feste, verantwortliche Ansprechperson für die IT, ohne sofort eine volle Stelle zu besetzen.</p></div>
+        <div class="step"><div class="step-num">02</div><h3>Kurzprojekt</h3><p>Ein klar abgegrenztes Vorhaben mit festem Ende, etwa eine Integration, eine Migration oder die Neuordnung der Dienstleister. Umfang und Ergebnis stehen vor Beginn fest.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="block alt">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Leistungsumfang</span>
@@ -746,7 +758,7 @@
     </div>
   </section>
 
-  <section class="block alt">
+  <section class="block">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Ablauf</span>
@@ -761,7 +773,7 @@
     </div>
   </section>
 
-  <section class="block">
+  <section class="block alt">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Übergabe</span>
@@ -779,23 +791,6 @@
     </div>
   </section>
 
-  <section class="block alt">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Abgrenzung</span>
-        <h2 style="font-family:var(--display);font-weight:400;font-size:clamp(26px,3.2vw,38px);letter-spacing:1px;">Was nicht Teil eines Mandats ist.</h2>
-        <p>Wir sagen vorher, was wir nicht übernehmen, damit im Mandat keine Erwartung offen bleibt.</p>
-      </div>
-      <div class="prose reveal reveal-delay-1">
-        <p><strong>Kein ISMS-Aufbau als Dienstleistung.</strong> Wir bauen kein Informationssicherheits-Managementsystem für Sie auf und schreiben Ihre Richtlinien nicht. Steht das Thema im Mandat an, steuern wir es als Führungsaufgabe und benennen die zuständigen Rollen. Als Werkzeug dafür entwickeln wir CompliantDesk, den Aufbau verantwortet Ihr Unternehmen oder Ihr Berater.</p>
-        <p><strong>Keine CISO-Funktion.</strong> Wir übernehmen die Rolle des Informationssicherheitsbeauftragten nicht, weder benannt noch faktisch. Wo Informationssicherheit eine eigene Verantwortung braucht, gehört sie in eine eigene Rolle und nicht in ein Interim-Mandat für die IT-Leitung.</p>
-        <p class="note">
-          Hinweis: Corelead leistet keine Zertifizierung und keine Rechtsberatung. Bewertung und Zertifizierung erfolgen durch die zuständigen Stellen.
-        </p>
-      </div>
-    </div>
-  </section>
-
   <section class="block">
     <div class="wrap">
       <div class="section-head reveal">
@@ -804,31 +799,30 @@
       </div>
       <div class="faq-list reveal reveal-delay-1">
         <details class="faq-item"><summary>Ist Interim IT-Leitung dasselbe wie Personalüberlassung?</summary><p>Nein. Wir werden nicht in Ihre Aufbauorganisation eingegliedert, sondern übernehmen als Dienstleister befristet beschriebene Führungsaufgaben. Umfang, Befugnisse und Berichtswege stehen vor Beginn schriftlich fest. Die konkrete Vertragsgestaltung stimmen wir je Mandat ab.</p></details>
-        <details class="faq-item"><summary>Wie lange läuft ein Mandat typischerweise?</summary><p>Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Reorganisationsmandat mit dem Abschluss der Umstellung. Der Zeitraum wird zu Beginn festgelegt.</p></details>
-        <details class="faq-item"><summary>Mit welchem Zeitanteil sind Sie im Unternehmen?</summary><p>Das hängt vom Mandat ab. Übliche Modelle reichen von zwei Tagen pro Woche bis zu einem nahezu vollen Einsatz in der Anfangsphase. Der Umfang wird vereinbart und nicht laufend nachverhandelt.</p></details>
+        <details class="faq-item"><summary>Wie lange läuft ein Mandat typischerweise?</summary><p>Meist zwischen drei und zwölf Monaten, abhängig vom Anlass. Eine Vakanzüberbrückung endet mit der Besetzung, ein Kurzprojekt mit dem vereinbarten Ergebnis. Der Zeitraum wird zu Beginn festgelegt.</p></details>
+        <details class="faq-item"><summary>Mit welchem Zeitanteil sind Sie im Unternehmen?</summary><p>Das hängt vom Mandat ab. Üblich sind ein bis drei Tage pro Woche, in der Anfangsphase auch mehr. Der Umfang wird vereinbart und nicht laufend nachverhandelt.</p></details>
         <details class="faq-item"><summary>Übernehmen Sie auch Personalverantwortung für das IT-Team?</summary><p>Fachliche Führung ja, im vereinbarten Rahmen. Disziplinarische Personalverantwortung bleibt bei der Geschäftsführung oder der dafür vorgesehenen internen Stelle. Wo die Grenze verläuft, halten wir vor Beginn fest.</p></details>
-        <details class="faq-item"><summary>Bauen Sie im Mandat auch ein ISMS auf?</summary><p>Nein. Wir übernehmen keinen ISMS-Aufbau als Dienstleistung und keine CISO-Funktion. Wenn Informationssicherheit Teil der IT-Führung ist, steuern wir das Thema und benennen die zuständigen Rollen. Die inhaltliche Ausarbeitung verantwortet Ihr Unternehmen oder Ihr Berater. Als Werkzeug dafür entwickeln wir CompliantDesk.</p></details>
       </div>
     </div>
   </section>
-
   <section class="block alt">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow">Weiterlesen</span>
       </div>
       <div class="related-row reveal reveal-delay-1">
+        <a href="it-bestandsaufnahme.html" class="pillar-link">IT-Bestandsaufnahme<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="informationssicherheit.html" class="pillar-link">Informationssicherheit<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener" class="pillar-link">CompliantDesk<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="ueber-uns.html" class="pillar-link">Über uns<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
 
   <section class="cta-final">
     <h2 class="reveal">Ihre IT braucht Führung für einen begrenzten Zeitraum?</h2>
-    <p class="reveal reveal-delay-1">Dann lohnt sich ein kurzer Austausch über Anlass, Umfang und Zeitraum eines Mandats.</p>
+    <p class="reveal reveal-delay-1">Dann lohnt sich ein Erstgespräch über Anlass, Umfang und Zeitraum eines Mandats.</p>
     <div class="hero-actions reveal reveal-delay-2">
-      <a href="kontakt.html" class="btn btn-primary"><span>Projekt besprechen</span></a>
+      <a href="kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
       <a href="mailto:hello@corelead.solutions" class="btn btn-ghost"><span>E-Mail schreiben</span></a>
     </div>
   </section>
@@ -837,17 +831,15 @@
     <div class="footer-top">
       <div class="footer-brand">
         <a href="/" class="footer-logo"><img src="logo-corelead-dark.svg" alt="Corelead"></a>
-        <p>GRC-Software und IT-Führung auf Zeit. München, Deutschland.</p>
+        <p>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</p>
       </div>
       <div class="footer-links">
-        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="interim-it-leitung.html">Interim IT-Leitung</a>
+        <a href="it-bestandsaufnahme.html">IT-Bestandsaufnahme</a>
         <a href="informationssicherheit.html">Informationssicherheit</a>
-        <a href="ki-agenten.html">KI-Agenten</a>
-        <a href="workflow-automatisierung.html">Workflow-Automatisierung</a>
-        <a href="individualsoftware.html">Individualsoftware</a>
-        <a href="use-cases.html">Use Cases</a>
-        <a href="eu-ai-act.html">EU AI Act</a>
+        <a href="ueber-uns.html">Über uns</a>
+        <a href="weitere-leistungen.html">Weitere Leistungen</a>
+        <a href="https://www.compliantdesk.de" target="_blank" rel="noopener">CompliantDesk</a>
         <a href="blog/index.html">Blog</a>
         <a href="faq.html">FAQ</a>
         <a href="kontakt.html">Kontakt</a>
