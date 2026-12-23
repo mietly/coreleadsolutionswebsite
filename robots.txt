@@ -10,5 +10,6 @@ Disallow: /kauffrei/datenschutz/
 Disallow: /schulkind/datenschutz/
 Disallow: /babynamen/datenschutz/
 Disallow: /tiermappe/datenschutz/
+Disallow: /eingeloest/datenschutz/
 
 Sitemap: https://corelead.org/sitemap.xml
