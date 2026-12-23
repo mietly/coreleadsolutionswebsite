@@ -8,200 +8,29 @@
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://corelead.org/datenschutz.html">
 <link rel="stylesheet" href="fonts/fonts.css">
-<style>
-:root{--ink:#2d2e36;--txt:#353535;--mute:#77777f;--line:#e8e8e8;--foot:#101015;--warm:#f6f4f0}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:#fff;color:var(--txt);font:400 17px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-img{display:block;max-width:100%;height:auto}
-.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
-h1,h2{font:400 clamp(36px,4vw,54px)/1.05 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1.5px;color:var(--ink);text-align:center;margin:0;text-wrap:balance}
-h1{text-transform:uppercase;letter-spacing:3px}
-h3{font:400 28px/1.1 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1px;color:var(--ink);margin:0}
-.cap{font:400 14px/1.3 Manrope,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#0a0a0a;text-decoration:none}
-.kicker{font:600 11.5px/1 Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:#0a0a0a;color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:2.2px;text-transform:uppercase;padding:12px 24px;border-radius:4px;min-height:44px;border:0;cursor:pointer;font-family:inherit}
-.btn:hover,.btn:focus-visible{outline:2px solid #0a0a0a;outline-offset:3px}
-.more{display:inline-block;margin-top:22px;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:2px}
-.lead{max-width:640px;margin:20px auto 0;text-align:center;color:var(--txt)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-
-/* Logo 1:1 wie corelead.org: CORE #151515 + LEAD #999, Bebas Neue */
-.wm{font:400 34px/1 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:2px;text-decoration:none;white-space:nowrap}
-.wm .a{color:#151515}.wm .b{color:#999}
-
-/* Kopf */
-.hd{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(6px)}
-.hd .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:84px}
-.hd nav{display:flex;align-items:center;gap:clamp(12px,1.7vw,26px)}
-.hd nav.r{justify-content:flex-end}
-.hd nav a{font:600 11.5px/1 Manrope;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:10px 0;border-bottom:1px solid transparent;white-space:nowrap}
-.hd nav a:hover,.hd nav a:focus-visible{border-color:var(--ink);outline:none}
-.hd nav a.cta{background:#151515;color:#fff;padding:13px 18px;border:0}
-.hd nav a.cta:hover,.hd nav a.cta:focus-visible{background:#3a3a3a}
-.logo{padding:0 28px}
-.burger{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer;place-items:center}
-@media(max-width:1240px){
-  .hd .wrap{grid-template-columns:1fr auto;height:68px}
-  .hd nav{display:none}.logo{padding:0}.burger{display:grid}
-  .hd.open .wrap{height:auto;padding-block:12px}
-  .hd.open nav{display:flex;grid-column:1/-1;flex-direction:column;gap:0;align-items:flex-start}
-  .hd.open nav.l{order:3}.hd.open nav.r{order:4}
-  .hd.open nav.l{padding-top:8px}.hd.open nav.r{justify-content:flex-start;padding-bottom:10px}
-  .hd nav a{padding:14px 0}
-  .hd nav a.cta{padding:14px 16px;margin-top:6px;align-self:flex-start}
-}
-
-/* Hero */
-.hero{height:clamp(340px,72vh,760px);overflow:hidden;background:#0b0b0c}
-.hero img{width:100%;height:100%;object-fit:cover;object-position:72% 50%}
-
-/* Intro */
-.intro{text-align:center;padding-block:60px 30px}
-.intro h1{font-size:clamp(46px,5.6vw,76px);line-height:1.02}
-.intro .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5}
-
-/* Leistungen */
-.svc{padding-block:60px 20px}
-.svc h2{margin-bottom:10px}
-.svc .lead{margin-bottom:40px}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.tile{display:grid;gap:18px;justify-items:center;align-content:start;text-decoration:none}
-.tile .im{width:100%;aspect-ratio:3/4;overflow:hidden;background:#ddd}
-.tile img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .8s}
-.tile:hover img,.tile:focus-visible img{filter:grayscale(0);transform:scale(1.03)}
-.tile p{margin:0;font-size:15px;color:var(--mute);text-align:center;max-width:36ch;line-height:1.5}
-.tile h3{font-size:30px;margin-top:-6px}
-.tile .lnk{font-size:14px;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
-.ctr{text-align:center;padding-block:56px 40px}
-@media(max-width:860px){.tiles{grid-template-columns:1fr;gap:44px}.tile .im{aspect-ratio:4/3}}
-
-/* Interim 2x2 */
-.proj{padding-block:50px 40px}
-.proj .lead{margin-bottom:40px}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px}
-.pj{display:grid;gap:12px;justify-items:center;text-align:center}
-.pj .im{width:100%;aspect-ratio:3/2;overflow:hidden;background:#ddd}
-.pj img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
-.pj:hover img{transform:scale(1.03)}
-.pj h3{font-size:21px}
-.pj p{margin:0;font-size:15px;color:var(--mute);max-width:46ch}
-.note{max-width:720px;margin:44px auto 0;text-align:center;font-size:15px;color:var(--mute)}
-@media(max-width:700px){.grid2{grid-template-columns:1fr}}
-
-/* Split-Bereiche */
-.me{background:var(--warm)}
-.me.white{background:#fff}
-.me .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(56px,6vw,96px)}
-.me.rev .wrap{grid-template-columns:6fr 5fr}.me.rev .im{order:2}
-.me .im{aspect-ratio:4/5;overflow:hidden;background:#ccc}
-.me img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
-.me h2{text-align:left;font-size:clamp(28px,3vw,42px)}
-.me p{margin:18px 0 0;max-width:56ch}
-.me ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
-.me li{padding-left:24px;position:relative}.me li::before{content:"";position:absolute;left:0;top:.8em;width:14px;height:1px;background:var(--ink)}
-.me .fine{font-size:14.5px;color:var(--mute)}
-@media(max-width:800px){.me .wrap,.me.rev .wrap{grid-template-columns:1fr}.me.rev .im{order:0}.me .im{aspect-ratio:4/3}}
-
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-top:30px}
-.stats div{border-top:1px solid var(--ink);padding-top:14px}
-.stats b{display:block;font:400 clamp(30px,3vw,40px)/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--ink)}
-.stats p{margin:8px 0 0;font-size:14.5px;color:var(--mute);line-height:1.45}
-.pj .n{font:400 30px/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--mute)}
-.more-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:60px}
-.more-band .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:30px}
-.more-band p{margin:0;max-width:70ch}.more-band strong{color:var(--ink);font-weight:600}
-.more-band a{font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px;white-space:nowrap}
-.ea{position:relative;min-height:620px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
-.ea>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2}
-.ea::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(12,12,13,.92) 0,rgba(12,12,13,.78) 48%,rgba(12,12,13,.25) 100%)}
-.ea .wrap{width:100%;padding-block:90px;color:#eee}
-.ea .kicker{color:#9a9a9a}
-.ea blockquote{margin:0;max-width:18ch;font:400 clamp(44px,5.4vw,78px)/1.02 "Bebas Neue","Arial Narrow",sans-serif;letter-spacing:1.5px;color:#fff;text-wrap:balance}
-.ea p.t{max-width:52ch;margin:26px 0 0;color:#cfcfcf}
-@media(max-width:700px){.ea{min-height:520px}.ea::before{background:linear-gradient(0deg,rgba(12,12,13,.94) 0,rgba(12,12,13,.8) 60%,rgba(12,12,13,.45) 100%)}}
-/* Automatisierung */
-.auto{padding-block:80px 40px}
-.auto .lead{margin-bottom:44px}
-.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
-.four article{border-top:1px solid var(--ink);padding-top:18px}
-.four .n{font:400 30px/1 "Bebas Neue","Arial Narrow",sans-serif;color:var(--mute)}
-.four .kicker{margin:14px 0 8px}
-.four p{margin:10px 0 0;font-size:15px}
-.four .sec{font-size:13.5px;color:var(--mute)}
-@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.four{grid-template-columns:1fr}}
-
-/* Kontakt */
-.req{padding-block:80px;border-top:1px solid var(--line);margin-top:60px}
-.req .lead{margin-bottom:36px}
-form{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{display:grid;gap:6px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
-.full{grid-column:1/-1}
-input,select,textarea{font:16px Manrope,system-ui,sans-serif;padding:12px 14px;border:1px solid #cfcfcf;border-radius:3px;background:#fff;color:var(--txt);min-height:46px;width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:1px;border-color:var(--ink)}
-.chk{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:14px;color:var(--mute)}
-.chk input{width:20px;min-height:20px;margin-top:2px;flex:none}
-.send{grid-column:1/-1;text-align:center;margin-top:6px}
-#ok{grid-column:1/-1;text-align:center;margin:0;min-height:1.5em;font-size:15px}
-.alt{text-align:center;margin-top:22px;font-size:15px;color:var(--mute)}
-@media(max-width:640px){form{grid-template-columns:1fr}}
-
-/* Footer */
-.ft{background:var(--foot);color:#bababa;font-size:13.5px}
-.ft .wrap{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;padding-block:34px}
-.ft .wm{font-size:26px}.ft .wm .a{color:#fff}
-.ft a{text-decoration:none}.ft a:hover{color:#fff}
-.ft .c{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;max-width:560px;margin:0 auto;line-height:1.9}.ft .r{text-align:right}
-.ft .c a+a::before{content:"/";display:inline-block;margin:0 9px;color:#5f5f66}
-.ft small{display:block;color:#77777f;font-size:12px;margin-top:6px}
-@media(max-width:760px){.ft .wrap{grid-template-columns:1fr;text-align:center}.ft .r{text-align:center}.ft .c{gap:2px 18px}.ft .c a+a::before{display:none}}
-
-.lh{position:relative;height:clamp(260px,32vw,380px);overflow:hidden;background:#111}
-.lh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.45)}
-.lh .in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 24px}
-.lh .kicker{color:rgba(255,255,255,.7)}.lh h1{color:#fff}
-.lh .sub{margin:14px 0 0;font-size:15px;color:rgba(255,255,255,.75);letter-spacing:.02em}
-.lg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(32px,6vw,96px);padding-block:clamp(56px,7vw,96px)}
-.toc{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;gap:2px;border-left:1px solid var(--line,#e2e0dc)}
-.toc a{font:600 11px/1.3 Manrope;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--mute);padding:10px 0 10px 18px;margin-left:-1px;border-left:1px solid transparent}
-.toc a:hover,.toc a.on{color:var(--ink);border-color:var(--ink)}
-.sec{border-top:1px solid var(--line,#e2e0dc);padding:34px 0 40px;scroll-margin-top:110px}
-.sec:first-child{border-top:0;padding-top:0}
-.sec h2{text-align:left;font-size:clamp(28px,2.6vw,36px);margin:0 0 18px}
-.sec p,.sec li{font-size:16px;line-height:1.75;color:#3a3a3a;margin:0 0 12px;max-width:68ch}
-.sec ul{margin:0 0 14px;padding-left:18px}.sec li{margin:0 0 4px}
-.stand{font-size:14.5px;color:var(--mute);margin:8px 0 0;border-top:1px solid var(--line,#e2e0dc);padding-top:24px}
-.sec .lbl{display:block;font:600 11px/1 Manrope;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:18px 0 8px}
-.sec .lbl:first-of-type{margin-top:0}
-.sec a{color:var(--ink);text-underline-offset:3px}
-.stand{font-size:13px;color:var(--mute);margin-top:28px}
-@media(max-width:860px){.lg{grid-template-columns:1fr}.toc{position:static;flex-direction:row;flex-wrap:wrap;border-left:0;gap:6px 18px}.toc a{padding:6px 0;border:0}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="k-legal">
+
 <header class="hd" id="hd"><div class="wrap">
-  <nav class="l" aria-label="Navigation links"><a href="index.html#interim">Interim IT-Leitung</a><a href="index.html#bestandsaufnahme">Bestandsaufnahme</a><a href="index.html#security">Security-Check</a></nav>
-  <a class="logo wm" href="index.html" aria-label="Corelead – zur Startseite"><span class="a">CORE</span><span class="b">LEAD</span></a>
+  <nav class="l" aria-label="Navigation links"><a href="interim-it-leitung.html">Interim IT-Leitung</a><a href="it-bestandsaufnahme.html">IT-Bestandsaufnahme</a><a href="informationssicherheit.html">Security-Check</a></nav>
+  <a class="logo wm" href="/" aria-label="Corelead – zur Startseite"><span class="a">CORE</span><span class="b">LEAD</span></a>
   <button class="burger" id="bg" aria-label="Menü öffnen" aria-expanded="false"><svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22" stroke="currentColor" stroke-width="1.6"/></svg></button>
-  <nav class="r" aria-label="Navigation rechts"><a href="index.html#erfahrung">Erfahrung</a><a href="index.html#vorgehen">Vorgehen</a><a class="cta" href="index.html#kontakt">Erstgespräch vereinbaren</a></nav>
+  <nav class="r" aria-label="Navigation rechts"><a href="ueber-uns.html">Über uns</a><a href="blog/">Blog</a><a class="cta" href="kontakt.html">Erstgespräch vereinbaren</a></nav>
 </div></header>
+
 <main id="top">
   <section class="lh"><img width="1600" height="685" src="bilder/hero.jpg" alt=""><div class="in"><p class="kicker">Rechtliches</p><h1>Datenschutz</h1><p class="sub">Informationen zur Verarbeitung personenbezogener Daten</p></div></section>
   <div class="wrap lg"><nav class="toc" aria-label="Abschnitte"><a href="#verantwortlicher">Verantwortlicher</a><a href="#hosting">Hosting</a><a href="#logfiles">Server-Logfiles</a><a href="#kontaktaufnahme">Kontaktaufnahme</a><a href="#cookies">Cookies und Tracking</a><a href="#tls">TLS-Verschlüsselung</a><a href="#empfaenger">Empfänger von Daten</a><a href="#rechte">Ihre Rechte</a></nav><div><section class="sec" id="verantwortlicher"><h2>Verantwortlicher</h2><p>Corelead GmbH<br>Togostr. 6<br>81827 München<br>E-Mail: <a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a></p></section><section class="sec" id="hosting"><h2>Hosting</h2><p>Diese Website wird über GitHub Pages gehostet, einen Dienst der GitHub, Inc., San Francisco, USA. Die Auslieferung erfolgt über das Content Delivery Network der Fastly, Inc., USA. Beim Aufruf dieser Website werden durch den Hoster automatisch technische Daten erhoben und in sogenannten Server-Logfiles gespeichert. Dazu gehören:</p><ul><li>IP-Adresse des anfragenden Rechners</li><li>Datum und Uhrzeit des Zugriffs</li><li>Name und URL der abgerufenen Seite</li><li>Verwendeter Browser und Betriebssystem</li><li>Referrer-URL</li></ul><p>Die Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse besteht im sicheren und störungsfreien Betrieb der Website.</p><p>Dabei können Daten in die USA übermittelt werden. GitHub, Inc. und Fastly, Inc. sind unter dem EU-US Data Privacy Framework zertifiziert. Die Übermittlung erfolgt auf Grundlage des Angemessenheitsbeschlusses der Europäischen Kommission vom 10. Juli 2023 (Art. 45 DSGVO).</p></section><section class="sec" id="logfiles"><h2>Server-Logfiles</h2><p>Server-Logdateien werden ausschließlich für Fehleranalyse und Angriffsabwehr gespeichert. Eine Zusammenführung mit anderen Daten findet nicht statt. Die Speicherdauer richtet sich nach den Vorgaben von GitHub.</p></section><section class="sec" id="kontaktaufnahme"><h2>Kontaktaufnahme</h2><p>Bei der Kontaktaufnahme per E-Mail oder Telefon werden die von Ihnen übermittelten Daten (Name, E-Mail-Adresse bzw. Telefonnummer, Nachrichteninhalt) zum Zwecke der Bearbeitung Ihrer Anfrage verarbeitet und gespeichert.</p><p>Die Rechtsgrundlage hierfür ist Art. 6 Abs. 1 lit. b DSGVO bei vorvertraglichen Anfragen bzw. Art. 6 Abs. 1 lit. f DSGVO bei sonstigen Anfragen.</p><p>E-Mails werden über Microsoft 365 verarbeitet. Dabei ist eine Übermittlung in die USA nicht ausgeschlossen. Die Microsoft Corporation ist unter dem EU-US Data Privacy Framework zertifiziert; die Übermittlung erfolgt auf Grundlage des Angemessenheitsbeschlusses der Europäischen Kommission (Art. 45 DSGVO).</p></section><section class="sec" id="cookies"><h2>Cookies und Tracking</h2><p>Diese Website nutzt keine Analyse-Tools und kein Tracking.</p></section><section class="sec" id="tls"><h2>TLS-Verschlüsselung</h2><p>Diese Website nutzt aus Sicherheitsgründen eine TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie an dem „https://“ in der Adresszeile Ihres Browsers.</p></section><section class="sec" id="empfaenger"><h2>Empfänger von Daten</h2><p>Eine Übermittlung personenbezogener Daten erfolgt an folgende Empfänger:</p><ul><li>GitHub, Inc. als Hosting-Dienstleister (Auslieferung über das CDN der Fastly, Inc.)</li><li>Microsoft Ireland Operations Ltd. als E-Mail-Dienstleister (Microsoft 365)</li><li>IT-Dienstleister im Rahmen von Wartungsarbeiten</li></ul></section><section class="sec" id="rechte"><h2>Ihre Rechte</h2><p>Sie haben folgende Rechte hinsichtlich Ihrer personenbezogenen Daten:</p><ul><li>Auskunft nach Art. 15 DSGVO</li><li>Berichtigung nach Art. 16 DSGVO</li><li>Löschung nach Art. 17 DSGVO</li><li>Einschränkung der Verarbeitung nach Art. 18 DSGVO</li><li>Datenübertragbarkeit nach Art. 20 DSGVO</li><li>Widerspruchsrecht nach Art. 21 DSGVO</li></ul><p>Zur Ausübung Ihrer Rechte wenden Sie sich bitte an: <a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a></p></section><p class="stand">Stand: Dezember 2026</p></div></div>
 </main>
+
 <footer class="ft"><div class="wrap">
-  <div><a class="wm" href="index.html" aria-label="Corelead – nach oben"><span class="a">CORE</span><span class="b">LEAD</span></a><small>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</small></div>
+  <div><a class="wm" href="#top" aria-label="Corelead – nach oben"><span class="a">CORE</span><span class="b">LEAD</span></a><small>IT-Führung und Informationssicherheit auf Zeit für den Mittelstand. München, Deutschland.</small></div>
   <nav class="c" aria-label="Footer"><a href="ueber-uns.html">Über uns</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a><a href="blog/index.html">Blog</a><a href="https://www.compliantdesk.de">CompliantDesk</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
   <div class="r"><a href="mailto:hello@corelead.solutions">hello@corelead.solutions</a><small>© 2026 Corelead GmbH · München, Deutschland</small></div>
 </div></footer>
-<script>
-{const hd=document.getElementById('hd'),bg=document.getElementById('bg');
-bg.addEventListener('click',()=>{const o=hd.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Menü schließen':'Menü öffnen');});
-const links=[...document.querySelectorAll('.toc a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-40% 0px -55% 0px'});
-secs.forEach(s=>s&&io.observe(s));}
-</script>
+
+<script src="assets/site.js"></script>
+
 </body>
 </html>

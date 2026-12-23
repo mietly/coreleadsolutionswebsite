@@ -14,3 +14,6 @@ _backup_*/
 **/node_modules/
 preview-light/
 preview-v2/
+
+# Python
+__pycache__/
