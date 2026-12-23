@@ -1,0 +1,151 @@
+<!-- head -->
+  <title>n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen | Corelead Blog</title>
+  <meta name="description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
+  <link rel="canonical" href="https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Corelead">
+  <meta property="og:title" content="n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen">
+  <meta property="og:description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
+  <meta property="og:url" content="https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html">
+  <meta property="og:image" content="https://corelead.org/og-image.png">
+  <meta property="og:locale" content="de_DE">
+  <meta property="article:published_time" content="2026-06-05">
+  <meta property="article:author" content="David Oberholzner">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen">
+  <meta name="twitter:description" content="n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.">
+  <meta name="twitter:image" content="https://corelead.org/og-image.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen",
+  "description": "n8n, Power Automate oder individueller Code: Die Tool-Wahl ist selten die wichtigste Entscheidung. Worauf es wirklich ankommt.",
+  "author": {
+    "@type": "Person",
+    "name": "David Oberholzner"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Corelead GmbH",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://corelead.org/logo-corelead-dark.svg"
+    }
+  },
+  "datePublished": "2026-06-05",
+  "dateModified": "2026-06-05",
+  "mainEntityOfPage": "https://corelead.org/blog/n8n-power-automate-oder-eigenbau.html",
+  "image": "https://corelead.org/og-image.png"
+}
+  </script>
+<!-- /head -->
+<!-- main -->
+  <section class="lh page"><img width="1600" height="685" src="../bilder/hero.jpg" alt=""><div class="in">
+  <section class="article-hero">
+    <span class="eyebrow">KI-Automatisierung</span>
+    <h1>n8n, Power Automate oder Eigenbau? Workflow-Automatisierung sicher auswählen</h1>
+    <div class="article-meta-row">
+      <span>David Oberholzner</span>
+      <span>5. Juni 2026</span>
+      <span>5 Min. Lesezeit</span>
+    </div>
+  </section>
+</div></section>
+
+  <div class="article-body reveal">
+    <p>„Sollen wir n8n oder Power Automate nehmen?" ist meist die erste Frage in Automatisierungsprojekten, und fast immer die falsche erste Frage. Die Tool-Wahl folgt aus der Analyse, nicht umgekehrt. Wer sie vorschnell trifft, baut häufig auf der falschen Grundlage.</p>
+
+    <h2>Die drei Optionen im Überblick</h2>
+    <p><strong>n8n</strong> ist eine Open-Source-Automatisierungsplattform mit sehr breiter Integrationsbasis. Self-Hosting ist möglich, was volle Datenhoheit bedeutet: Die Workflow-Engine läuft auf einer selbst kontrollierten Infrastruktur, Daten verlassen diese Umgebung nur dort, wo es explizit vorgesehen ist. Das macht n8n besonders attraktiv, wenn Datenhoheit und Flexibilität im Vordergrund stehen.</p>
+    <p><strong>Power Automate</strong> ist Microsofts natives Automatisierungstool und spielt seine Stärken dort aus, wo ein Unternehmen bereits stark in die Microsoft-365-Welt eingebettet ist. Die Anbindung an Teams, Outlook und SharePoint ist unmittelbar, Lizenzierung und Governance lassen sich oft an bestehende M365-Strukturen anschließen.</p>
+    <p><strong>Individueller Code</strong>, etwa in Node oder Python, kommt dort ins Spiel, wo Standardplattformen an ihre Grenzen stoßen: sehr spezifische Geschäftslogik, hohe Performance-Anforderungen oder Integrationen, für die es keinen fertigen Konnektor gibt.</p>
+
+    <h2>Die eigentlichen Entscheidungskriterien</h2>
+    <p>Statt mit der Tool-Frage zu starten, lohnt sich der Blick auf fünf Kriterien:</p>
+    <ul>
+      <li><strong>Datenhoheit.</strong> Wie kritisch ist es, dass Daten eine bestimmte Umgebung nicht verlassen? Das spricht oft für self-hosted n8n.</li>
+      <li><strong>M365-Einbettung.</strong> Wie stark ist der Arbeitsalltag bereits in Microsoft 365 organisiert? Das spricht oft für Power Automate.</li>
+      <li><strong>Komplexität der Logik.</strong> Reicht eine visuelle Workflow-Engine, oder braucht es Code-Ebene für Sonderfälle?</li>
+      <li><strong>Langfristige Betreuung.</strong> Wer wartet das System in zwei Jahren, wenn die ursprünglich zuständige Person nicht mehr verfügbar ist?</li>
+      <li><strong>Sicherheitsanforderungen.</strong> Wie sieht das nötige Berechtigungskonzept aus, wie werden Zugangsdaten verwaltet, wie wird protokolliert?</li>
+    </ul>
+
+    <blockquote>Das größte Risiko liegt selten im gewählten Tool. Es liegt in dem, was um das Tool herum fehlt.</blockquote>
+
+    <h2>Eine grobe Orientierung</h2>
+    <p>Als erste Einordnung, ohne Anspruch auf Allgemeingültigkeit: Wer Datenhoheit und Self-Hosting priorisiert, landet häufig bei n8n. Wer stark in Microsoft 365 arbeitet und Automatisierung eng an Teams, Outlook und SharePoint anbinden will, ist mit Power Automate oft schneller am Ziel. Wer eine sehr spezifische Logik braucht, für die es in keiner Plattform einen passenden Baustein gibt, kommt an individuellem Code selten vorbei. In der Praxis ist auch eine Kombination üblich: Power Automate für M365-nahe Abläufe, n8n für alles, was mehr Flexibilität braucht.</p>
+
+    <h2>Das eigentliche Risiko: fehlende Absicherung</h2>
+    <p>Ob n8n, Power Automate oder Eigenbau: Alle drei Optionen können sicher oder unsicher betrieben werden. Die typischen Probleme sind toolunabhängig: API-Keys im Klartext statt in einem Secrets-Management, Workflows mit Vollzugriff statt einem abgestuften Berechtigungskonzept, keine Protokollierung, die im Ernstfall zeigt, was ein Workflow wann getan hat.</p>
+    <p>Ein Beispiel aus der Praxis, hier bewusst generisch beschrieben: Ein Unternehmen automatisiert die Übergabe von Rechnungsdaten an die Buchhaltungssoftware. Der Workflow funktioniert zuverlässig, technisch ist alles sauber gelöst. Erst bei genauerem Hinsehen zeigt sich, dass die Zugangsdaten zur Buchhaltungssoftware direkt im Workflow hinterlegt sind, für jeden mit Zugriff auf die Automatisierungsplattform einsehbar. Das ist unabhängig vom verwendeten Tool ein Risiko, das behoben werden muss, bevor der Workflow produktiv geht. Wäre an dieser Stelle von Anfang an ein Secrets-Management eingeplant gewesen, hätte sich der Nachbesserungsaufwand kurz vor dem Go-Live vollständig vermeiden lassen.</p>
+
+    <h2>Wie wir vorgehen</h2>
+    <p>Wir wählen die Plattform am Ende der Analysephase, nicht am Anfang. Erst wenn Prozess, Datenquellen, Rollen und Sicherheitsanforderungen klar sind, ergibt sich, ob n8n, Power Automate oder individueller Code die passende Grundlage ist. Unabhängig von der Wahl gehören für uns ein Berechtigungskonzept je Workflow, Secrets-Management statt Klartext-Zugangsdaten und vollständiges Logging jeder Ausführung zum Standardumfang, nicht zur Zusatzleistung.</p>
+    <p>Genauso wichtig wie die Einführung ist der Betrieb danach. Ein Workflow, der niemandem mehr gehört, sobald das Projekt abgeschlossen ist, wird über die Zeit zum Risiko: Integrationen ändern sich, Zugangsdaten laufen ab, Schnittstellen werden von den Anbietern angepasst. Wartung, Monitoring und regelmäßige Security-Checks gehören deshalb für uns zur Automatisierung dazu, nicht als optionale Zusatzbuchung danach.</p>
+    <p>Mehr zu unserem Ansatz für Workflow-Automatisierung, inklusive der typischen Integrationen in M365, CRM und Buchhaltungssysteme, finden Sie auf der Seite <a href="../weitere-leistungen.html#workflow-automatisierung">Workflow-Automatisierung</a>.</p>
+
+    <h2>Eine kurze Sicherheitscheckliste, unabhängig vom Tool</h2>
+    <p>Bevor ein Workflow produktiv geht, lohnt sich unabhängig von der gewählten Plattform ein kurzer Check:</p>
+    <ul>
+      <li>Sind alle Zugangsdaten in einem Secrets-Management hinterlegt, nicht im Klartext im Workflow selbst?</li>
+      <li>Hat jeder Workflow nur die Berechtigungen, die er tatsächlich braucht, statt eines pauschalen Vollzugriffs?</li>
+      <li>Wird protokolliert, welcher Workflow wann welche Aktion ausgeführt hat?</li>
+      <li>Ist dokumentiert, wer im Unternehmen für Wartung und Weiterentwicklung zuständig ist?</li>
+      <li>Gibt es eine Freigabelogik für Schritte mit größerer Tragweite, etwa Zahlungen oder Datenlöschungen?</li>
+    </ul>
+    <p>Wer diese fünf Punkte mit Ja beantworten kann, hat unabhängig vom gewählten Tool eine solide Grundlage. Wer bei mehreren Punkten ins Zögern kommt, sollte das vor dem nächsten größeren Automatisierungsprojekt nachholen, nicht danach.</p>
+
+    <h2>Fazit</h2>
+    <p>Die Tool-Frage lässt sich meist erst am Ende der Analyse sauber beantworten, nicht am Anfang. Wer stattdessen zuerst ein Tool festlegt und die Prozessanalyse danach ausrichtet, riskiert eine Lösung, die zwar funktioniert, aber an den eigentlichen Anforderungen vorbeigeht, sei es bei Datenhoheit, Sicherheit oder langfristiger Wartbarkeit. Nicht das Tool ist die Leistung, sondern der saubere, dokumentierte Prozess dahinter.</p>
+  </div>
+
+  <div class="author-box reveal">
+    <span class="author-avatar">DO</span>
+    <div class="author-info">
+      <div class="name">David Oberholzner</div>
+      <div class="role">Gründer Corelead GmbH &middot; 15+ Jahre IT-Leitung &middot; Autor „NIS2 Kompakt" &amp; „Compliance ohne Excel-Chaos"</div>
+    </div>
+  </div>
+
+  <div class="wrap" style="max-width:720px;">
+  <div class="article-cta reveal">
+    <h3>Ein Projekt, das dazu passt?</h3>
+    <p>Wir prüfen in einem kurzen Austausch, ob und wie sich Ihr Anwendungsfall sicher automatisieren lässt.</p>
+    <div class="hero-actions">
+      <a href="../kontakt.html" class="btn btn-primary"><span>Erstgespräch vereinbaren</span></a>
+      <a href="../weitere-leistungen.html#use-cases" class="btn btn-ghost"><span>Use Cases ansehen</span></a>
+    </div>
+  </div>
+  </div>
+
+  <section class="block">
+    <div class="related-heading"><span>Weitere Artikel</span></div>
+    <div class="wrap">
+      <div class="blog-grid reveal">
+        <a href="ki-agenten-eu-ai-act-checkliste.html" class="blog-card">
+        <span class="blog-card-cat">KI-Automatisierung</span>
+        <h3>KI-Agenten im Mittelstand: Warum der EU AI Act kein Blocker ist, sondern eine Checkliste</h3>
+        <p>Der EU AI Act klingt nach Blocker für KI-Projekte. Mit der richtigen Checkliste wird er zur Struktur, nicht zur Bremse.</p>
+        <div class="blog-card-meta"><span>20. Juni 2026</span><span>5 Min. Lesezeit</span></div>
+      </a>
+      <a href="ki-agent-vs-chatbot-vs-workflow.html" class="blog-card">
+        <span class="blog-card-cat">KI-Automatisierung</span>
+        <h3>KI-Agent vs. Chatbot vs. Workflow: Was Ihr Unternehmen wirklich braucht</h3>
+        <p>Drei Begriffe, ein Durcheinander: Chatbot, Workflow und Agent sind nicht dasselbe. Was für welchen Anwendungsfall passt.</p>
+        <div class="blog-card-meta"><span>10. Juli 2026</span><span>5 Min. Lesezeit</span></div>
+      </a>
+      <a href="cra-meldepflichten-2026.html" class="blog-card">
+        <span class="blog-card-cat">Informationssicherheit</span>
+        <h3>CRA-Meldepflichten ab 11. September 2026: Was Hersteller jetzt tun müssen</h3>
+        <p>Der Cyber Resilience Act bringt Meldepflichten für Sicherheitsvorfälle. Was Hersteller jetzt konkret vorbereiten sollten.</p>
+        <div class="blog-card-meta"><span>1. Juli 2026</span><span>6 Min. Lesezeit</span></div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- /main -->
+<!-- scripts -->
+<!-- /scripts -->
