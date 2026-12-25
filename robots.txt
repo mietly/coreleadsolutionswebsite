@@ -11,5 +11,7 @@ Disallow: /schulkind/datenschutz/
 Disallow: /babynamen/datenschutz/
 Disallow: /tiermappe/datenschutz/
 Disallow: /eingeloest/datenschutz/
+Disallow: /crazytoast/datenschutz/
+Disallow: /crazytoast/en/privacy/
 
 Sitemap: https://corelead.org/sitemap.xml

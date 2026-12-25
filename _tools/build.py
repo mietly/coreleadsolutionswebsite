@@ -12,7 +12,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.join(ROOT, '_tools')
 sys.path.insert(0, TOOLS)
-from site_config import APPS, app_of, kind_of, active_of  # noqa: E402
+from site_config import APPS, app_of, kind_of, active_of, lang_of  # noqa: E402
 
 ON = ' class="on" aria-current="page"'
 
@@ -42,13 +42,22 @@ def header(path, P):
     app = app_of(path)
     if app:
         name, has_support = APPS[app]
-        base = '/' + app + '/'
+        lang, other = lang_of(path)
+        en = lang == 'en'
+        base = '/' + app + '/' + ('en/' if en else '')
         sup = base + 'support/' if has_support else base
-        ds = base + 'datenschutz/'
-        in_ds = path.startswith(app + '/datenschutz/')
-        in_sup = (path == app + '/support/index.html') or (not in_ds and path == app + '/index.html' and
-                                                           (not has_support or app in ('schulkind', 'babynamen', 'tiermappe', 'eingeloest')))
+        ds = base + ('privacy/' if en else 'datenschutz/')
+        in_ds = path.startswith(app + ('/en/privacy/' if en else '/datenschutz/'))
+        in_sup = (path == app + ('/en' if en else '') + '/support/index.html') or (
+            not in_ds and path == app + '/index.html' and
+            (not has_support or app in ('schulkind', 'babynamen', 'tiermappe', 'eingeloest', 'crazytoast')))
+        switch = ''
+        if other:
+            href = '/' + other[:-len('index.html')]
+            switch = ('<a class="lang" href="%s" hreflang="de" lang="de">Deutsch</a>' % href if en else
+                      '<a class="lang" href="%s" hreflang="en" lang="en">English</a>' % href)
         return fill(tpl('header-app.html'), APPNAME=name, SUPPORT=sup, DS=ds,
+                    DS_LABEL='Privacy' if en else 'Datenschutz', NAV_LABEL='App', LANGSWITCH=switch,
                     ON_SUP=ON if in_sup else '', ON_DS=ON if in_ds else '')
     a = active_of(path)
     on = {k: (ON if a == k else '') for k in ('interim', 'bestand', 'security', 'ueber', 'blog')}
@@ -65,16 +74,20 @@ def build(path):
     app = app_of(path)
     applinks = section(text, 'applinks', path).strip() if '<!-- applinks -->' in text else ''
     body_cls = 'k-' + kind_of(path) + (' ff' if app == 'fristenfuchs' else '')
-    footer = fill(tpl('footer.html'), P=P, APPLINKS=applinks, FT_CLS='ft app' if app else 'ft')
+    lang = lang_of(path)[0]
+    # Footer-Firmenteil ist deutsch; auf englischen Seiten wird er als deutsch ausgezeichnet
+    footer = fill(tpl('footer.html'), P=P, APPLINKS=applinks, FT_CLS='ft app' if app else 'ft',
+                  FT_LANG=' lang="de"' if lang != 'de' else '')
     page = fill(tpl('page.html'),
                 HEAD=section(text, 'head', path).rstrip('\n'),
-                P=P, BODY_CLS=body_cls,
+                P=P, BODY_CLS=body_cls, LANG=lang,
                 HEADER=header(path, P).rstrip('\n'),
                 MAIN=section(text, 'main', path).rstrip('\n'),
                 FOOTER=footer.rstrip('\n'),
                 SCRIPTS=section(text, 'scripts', path).rstrip('\n'))
     page = re.sub(r'\n{3,}', '\n\n', page)
     out = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, 'w', encoding='utf-8') as f:
         f.write(page)
     return out

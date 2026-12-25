@@ -10,7 +10,21 @@ APPS = {
     'babynamen':    ('<span data-app-name>Namensfinale</span>', True),
     'tiermappe':    ('<span data-app-name>Tiermappe</span>', True),
     'eingeloest':   ('<span data-app-name>Eingelöst</span>', True),
+    'crazytoast':   ('<span data-app-name>Crazy Toast</span>', True),
 }
+
+# Zweisprachige Seiten: Pfad -> (Sprache, Pfad der anderen Fassung)
+LANG = {
+    'crazytoast/index.html':                ('de', 'crazytoast/en/support/index.html'),
+    'crazytoast/support/index.html':        ('de', 'crazytoast/en/support/index.html'),
+    'crazytoast/datenschutz/index.html':    ('de', 'crazytoast/en/privacy/index.html'),
+    'crazytoast/en/support/index.html':     ('en', 'crazytoast/support/index.html'),
+    'crazytoast/en/privacy/index.html':     ('en', 'crazytoast/datenschutz/index.html'),
+}
+
+
+def lang_of(path):
+    return LANG.get(path, ('de', None))
 
 # Banner je Seite (nur fuer Seiten, deren alter Kopfbereich in ein Banner uebernommen wird)
 BANNER = {
